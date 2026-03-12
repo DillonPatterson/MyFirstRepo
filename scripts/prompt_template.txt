@@ -1,0 +1,1 @@
+Legacy placeholder. Use scripts/prompt_template_web.txt.

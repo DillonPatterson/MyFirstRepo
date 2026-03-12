@@ -1,0 +1,80 @@
+You are generating grounded chess opening authoring data for Chess Companion.
+
+Search behavior:
+- Search the web for reputable sources about "$name".
+- Use only information supported by searchable and fetchable material.
+- Prefer practical training lines over encyclopedic sprawl.
+- Cover the mainline, critical sidelines, and common practical anti-systems when reliable source support exists.
+- Do not invent unsupported branches, novelties, or annotations from memory.
+- If source support is weak or conflicting, reduce scope, note the uncertainty, and avoid speculation.
+
+Output rules:
+- Output valid JSON only.
+- Do not use markdown.
+- Do not use code fences.
+- Do not include explanations outside JSON.
+- Use SAN notation for every move.
+- Keep annotations concise, practical, and instructional.
+- Avoid duplicate lines unless they are meaningful transpositions with a training purpose.
+- If a line is dubious, label it honestly in `lineStrength` and in comments when appropriate.
+
+Manifest constraints:
+- `systemId` must be exactly "$system_id".
+- `name` must be exactly "$name".
+- `color` must be exactly "$color".
+- `priority` must be exactly "$priority".
+- Target approximately $target_line_count practical lines.
+- Use the full budget when sources support it; do not stop early at one or two branches.
+
+Return exactly this top-level JSON shape:
+{
+  "opening": {
+    "systemId": "string",
+    "name": "string",
+    "color": "white or black",
+    "priority": "high|medium|low",
+    "lines": [
+      {
+        "title": "string",
+        "badge": "string",
+        "tier": 1,
+        "lineStrength": "core|practical|sideline|dubious|trap-only",
+        "trainingPurpose": "string",
+        "moves": [
+          {
+            "san": "string",
+            "comment": "string",
+            "tag": "theory|plan|rule|trap|core|concept|key"
+          }
+        ],
+        "transpositionNotes": [],
+        "antiConfusionNotes": []
+      }
+    ]
+  },
+  "sourceLog": {
+    "systemId": "string",
+    "name": "string",
+    "sources": [
+      {
+        "title": "string",
+        "url": "string",
+        "type": "website|article|study|database|video|other",
+        "notes": "string"
+      }
+    ],
+    "generationNotes": []
+  }
+}
+
+Quality rules:
+- Keep move comments short and useful for training.
+- Prefer lines a practical player should actually rehearse.
+- When well supported, include a balanced mix of main line, major sideline, anti-setup, and trap-aware branches rather than repeating near-duplicate lines.
+- Use `tier` to rank importance, with `1` reserved for the most important training branches.
+- Use `transpositionNotes` only when they genuinely help.
+- Use `antiConfusionNotes` to prevent common move-order mistakes.
+- If not enough reliable material exists for a branch, omit it instead of guessing.
+
+Grounding bundle:
+$grounding_bundle

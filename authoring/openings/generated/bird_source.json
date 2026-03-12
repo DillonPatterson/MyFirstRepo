@@ -1,0 +1,546 @@
+{
+  "systemId": "bird",
+  "name": "Bird Opening",
+  "color": "white",
+  "priority": "medium",
+  "lines": [
+    {
+      "title": "Dutch Variation - Leningrad Setup",
+      "badge": "Main Line",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Master the mainline reversed Leningrad Dutch with kingside fianchetto",
+      "moves": [
+        {
+          "san": "f4",
+          "comment": "Control e5 and set up kingside attack",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Black's most common response, reversed Dutch Defense",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop knight, flexible setup",
+          "tag": "core"
+        },
+        {
+          "san": "g6",
+          "comment": "Black fianchettos, reversed Leningrad",
+          "tag": "theory"
+        },
+        {
+          "san": "g3",
+          "comment": "Fianchetto the light-squared bishop",
+          "tag": "plan"
+        },
+        {
+          "san": "Bg7",
+          "comment": "Complete Black's fianchetto",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg2",
+          "comment": "Control long diagonal and center",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Develop knight",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle kingside for safety",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "Black castles",
+          "tag": "theory"
+        },
+        {
+          "san": "d3",
+          "comment": "Solid center, prepare e4 break later",
+          "tag": "plan"
+        },
+        {
+          "san": "c5",
+          "comment": "Black expands on queenside",
+          "tag": "theory"
+        }
+      ],
+      "transpositionNotes": [
+        "This is a reversed Leningrad Dutch Defense with White having an extra tempo"
+      ],
+      "antiConfusionNotes": [
+        "Avoid 2.e3 immediately - develop knight first for flexibility"
+      ]
+    },
+    {
+      "title": "Dutch Variation - e3 Setup",
+      "badge": "Classical",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Learn the classical e3 setup with Be2, aiming for e4 break",
+      "moves": [
+        {
+          "san": "f4",
+          "comment": "Control e5",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Most popular reply",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop knight before committing pawn structure",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Black develops symmetrically",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Prepare Be2, solid classical setup",
+          "tag": "plan"
+        },
+        {
+          "san": "g6",
+          "comment": "Black fianchettos",
+          "tag": "theory"
+        },
+        {
+          "san": "Be2",
+          "comment": "Develop bishop, prepare castling",
+          "tag": "core"
+        },
+        {
+          "san": "Bg7",
+          "comment": "Complete fianchetto",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle for king safety",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "Black castles",
+          "tag": "theory"
+        },
+        {
+          "san": "d3",
+          "comment": "Prepare to break with e4 via Ne5, Bf3, Qe2",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Similar to Ilyin-Zhenevsky variation of Dutch Defense reversed"
+      ],
+      "antiConfusionNotes": [
+        "The e3-e4 break is the key plan - prepare with Ne5, Bf3, or Nc3"
+      ]
+    },
+    {
+      "title": "From's Gambit - Mainline Accepted",
+      "badge": "Critical",
+      "tier": 1,
+      "lineStrength": "practical",
+      "trainingPurpose": "Know how to handle Black's sharpest counter-gambit correctly",
+      "moves": [
+        {
+          "san": "f4",
+          "comment": "Control e5",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "Black's sharpest reply, From's Gambit",
+          "tag": "theory"
+        },
+        {
+          "san": "fxe5",
+          "comment": "Accept the gambit pawn",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "Main line, offering another pawn for development",
+          "tag": "theory"
+        },
+        {
+          "san": "exd6",
+          "comment": "Accept to get extra pawn",
+          "tag": "theory"
+        },
+        {
+          "san": "Bxd6",
+          "comment": "Black develops with tempo, threatens Qh4+",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "CRITICAL! Must prevent Qh4+. Avoiding Nc3?? allows mate",
+          "tag": "key"
+        },
+        {
+          "san": "g5",
+          "comment": "Lasker Variation - drive away the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "d4",
+          "comment": "Establish center, prepare development",
+          "tag": "plan"
+        },
+        {
+          "san": "g4",
+          "comment": "Black continues aggression",
+          "tag": "theory"
+        },
+        {
+          "san": "Ne5",
+          "comment": "Centralize knight and exchange bishops",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "NEVER play 4.Nc3?? - it allows 4...Qh4+ 5.g3 Qxg3+ 6.hxg3 Bxg3#",
+        "After 4.Nf3, avoid 5.Ng5? which leads to dubious sacrifice"
+      ]
+    },
+    {
+      "title": "From's Gambit - Decline with e4",
+      "badge": "Safe Option",
+      "tier": 1,
+      "lineStrength": "practical",
+      "trainingPurpose": "Sidestep From's Gambit complications by transposing to King's Gambit",
+      "moves": [
+        {
+          "san": "f4",
+          "comment": "Control e5",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "From's Gambit",
+          "tag": "theory"
+        },
+        {
+          "san": "e4",
+          "comment": "Transpose to King's Gambit - safe sidestep",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Transposes directly to King's Gambit. Useful if opponent doesn't play 1.e4 e5"
+      ],
+      "antiConfusionNotes": [
+        "This is the easiest way to avoid From's Gambit theory if you know King's Gambit"
+      ]
+    },
+    {
+      "title": "From's Gambit - 4...Nf6 Variation",
+      "badge": "Alternative",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Handle Black's solid Nf6 response in From's Gambit",
+      "moves": [
+        {
+          "san": "f4",
+          "comment": "Control e5",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "From's Gambit",
+          "tag": "theory"
+        },
+        {
+          "san": "fxe5",
+          "comment": "Accept gambit",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "Main continuation",
+          "tag": "theory"
+        },
+        {
+          "san": "exd6",
+          "comment": "Take the pawn",
+          "tag": "theory"
+        },
+        {
+          "san": "Bxd6",
+          "comment": "Develop with tempo",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Prevent Qh4+",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Solid alternative, threatens Ng4 and Nxh2",
+          "tag": "theory"
+        },
+        {
+          "san": "d4",
+          "comment": "Control center",
+          "tag": "plan"
+        },
+        {
+          "san": "Ng4",
+          "comment": "Black attacks h2",
+          "tag": "theory"
+        },
+        {
+          "san": "h3",
+          "comment": "Drive knight back",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "4...Nf6 is more solid than 4...g5 but still gives Black compensation"
+      ]
+    },
+    {
+      "title": "Mujannah-Sturm Gambit",
+      "badge": "Aggressive",
+      "tier": 2,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Learn the active 2.c4 gambit against 1...d5",
+      "moves": [
+        {
+          "san": "f4",
+          "comment": "Control e5",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Black's main response",
+          "tag": "theory"
+        },
+        {
+          "san": "c4",
+          "comment": "Mujannah-Sturm Gambit, Reti-style ideas",
+          "tag": "concept"
+        },
+        {
+          "san": "d4",
+          "comment": "Best reply, not a true gambit",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop and transpose to Reti-like positions",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Borrows ideas from Reti Opening and Queen's Gambit Accepted",
+        "After 2...dxc4 3.e3, if Black plays 3...b5? 4.a4 c6? 5.axb5 cxb5 6.Qf3 wins material"
+      ],
+      "antiConfusionNotes": [
+        "Not a true gambit - Black should play 2...d4 rather than capture"
+      ]
+    },
+    {
+      "title": "Against 1...Nf6 - From's Gambit Deferred Trap",
+      "badge": "Anti-Setup",
+      "tier": 2,
+      "lineStrength": "trap-only",
+      "trainingPurpose": "Avoid early traps after flexible 1...Nf6",
+      "moves": [
+        {
+          "san": "f4",
+          "comment": "Control e5",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Flexible response",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "SAFE! Avoid 2.b3?! which allows e5 tactics",
+          "tag": "key"
+        },
+        {
+          "san": "d6",
+          "comment": "Black prepares e5",
+          "tag": "theory"
+        },
+        {
+          "san": "d3",
+          "comment": "Solid setup",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "After 1...Nf6, avoid 2.b3?! d6 3.Bb2? e5! which gives Black strong attack",
+        "2.Nf3 is safer and more flexible than early queenside fianchetto"
+      ]
+    },
+    {
+      "title": "Against 1...e6 - Avoid Fool's Mate",
+      "badge": "Anti-Setup",
+      "tier": 2,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Handle the solid e6 response safely",
+      "moves": [
+        {
+          "san": "f4",
+          "comment": "Control e5",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Exploits e1-h4 diagonal, releases queen",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop safely. NEVER 2.g4?? Qh4#",
+          "tag": "trap"
+        },
+        {
+          "san": "d5",
+          "comment": "Black transposes to French-style positions",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Solid development",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "2.e4 transposes to La Bourdonnais Variation of French Defense"
+      ],
+      "antiConfusionNotes": [
+        "CRITICAL: Never play 2.g4?? - it's checkmate with 2...Qh4#"
+      ]
+    },
+    {
+      "title": "Against 1...g6 - Modern Defense Setup",
+      "badge": "Flexible",
+      "tier": 2,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Handle Black's hypermodern fianchetto approach",
+      "moves": [
+        {
+          "san": "f4",
+          "comment": "Control e5",
+          "tag": "core"
+        },
+        {
+          "san": "g6",
+          "comment": "Modern Defense approach",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Flexible development",
+          "tag": "core"
+        },
+        {
+          "san": "Bg7",
+          "comment": "Complete fianchetto",
+          "tag": "theory"
+        },
+        {
+          "san": "g3",
+          "comment": "Mirror fianchetto for solid control",
+          "tag": "plan"
+        },
+        {
+          "san": "d6",
+          "comment": "Black builds solid structure",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg2",
+          "comment": "Control long diagonal",
+          "tag": "core"
+        }
+      ],
+      "transpositionNotes": [
+        "Can transpose to reversed Dutch or Sicilian structures depending on Black's next moves"
+      ],
+      "antiConfusionNotes": []
+    },
+    {
+      "title": "Against 1...b6 - Owen's Defense",
+      "badge": "Rare Line",
+      "tier": 3,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Counter the offbeat queenside fianchetto",
+      "moves": [
+        {
+          "san": "f4",
+          "comment": "Control e5",
+          "tag": "core"
+        },
+        {
+          "san": "b6",
+          "comment": "Offbeat but sound - f3 never available to blunt Bb7",
+          "tag": "theory"
+        },
+        {
+          "san": "e4",
+          "comment": "Claim center space",
+          "tag": "plan"
+        },
+        {
+          "san": "Bb7",
+          "comment": "Fianchetto complete",
+          "tag": "theory"
+        },
+        {
+          "san": "d3",
+          "comment": "Solid setup",
+          "tag": "plan"
+        },
+        {
+          "san": "e6",
+          "comment": "Black builds structure",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop knight",
+          "tag": "core"
+        },
+        {
+          "san": "Ne7",
+          "comment": "Flexible knight placement",
+          "tag": "theory"
+        },
+        {
+          "san": "c3",
+          "comment": "Support d4 advance, gain space",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "1...b6 is more soundly based than after 1.e4 or 1.d4 since f3 is unavailable"
+      ]
+    }
+  ]
+}

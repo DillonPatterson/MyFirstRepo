@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="no-referrer">
+<title>Chess Companion</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="icon192.png">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Code+Pro:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+</head>
+<body>
+
+<header id="topbar">
+  <div class="brand-top"><h1>CHESS COMPANION</h1></div>
+  <nav id="section-tabs">
+    <button class="tab-btn active" data-section="openings">♟ Openings</button>
+    <button class="tab-btn" data-section="tactics">⚔ Tactics</button>
+    <button class="tab-btn" data-section="middlegame">♛ Middlegame</button>
+    <button class="tab-btn" data-section="endgame">♚ Endgame</button>
+    <button class="tab-btn" data-section="principles">📚 Principles</button>
+    <button class="tab-btn" data-section="drills">🎯 Drills</button>
+    <button class="tab-btn" data-section="analysis">⚙ Analysis</button>
+    <button class="tab-btn" data-section="sandbox">⚔ Sandbox</button>
+  </nav>
+</header>
+
+<div id="section-openings" class="section-view active">
+  <div id="workspace">
+    <aside id="sidebar">
+      <div class="sidebar-top">
+        <label class="sidebar-label">Playing White</label>
+        <select id="sel-white" class="main-select">
+          <option value="" disabled selected>Choose opening...</option>
+          <option value="vienna">Vienna Gambit (1.e4)</option>
+          <option value="ruy_lopez">Ruy Lopez (1.e4)</option>
+          <option value="italian">Italian Game (1.e4)</option>
+            <option value="scotch">Scotch Game (1.e4)</option>
+            <option value="kings_gambit">King's Gambit (1.e4 e5 2.f4)</option>
+            <option value="queens_gambit">Queen's Gambit (1.d4)</option>
+            <option value="london">London System (1.d4)</option>
+            <option value="jobava">Jobava London (1.d4)</option>
+            <option value="colle_system">Colle System (1.d4 d5 2.Nf3)</option>
+            <option value="stonewall_attack">Stonewall Attack (1.d4 and e3/f4)</option>
+            <option value="trompowsky">Trompowsky Attack (1.d4 Nf6 2.Bg5)</option>
+            <option value="catalan">Catalan Opening (1.d4)</option>
+            <option value="english">English Opening (1.c4)</option>
+          <option value="reti">Reti Opening (1.Nf3)</option>
+          <option value="kia">King's Indian Attack (1.Nf3)</option>
+          <option value="bird">Bird Opening (1.f4)</option>
+          <option value="orangutan">Orangutan Opening (1.b4)</option>
+        </select>
+        <label class="sidebar-label" style="margin-top:8px;">Playing Black</label>
+        <select id="sel-black" class="main-select">
+          <option value="" disabled selected>Choose defense...</option>
+          <option value="sicilian">Sicilian Defense (vs 1.e4)</option>
+          <option value="french">French Defense (vs 1.e4)</option>
+            <option value="caro">Caro-Kann Defense (vs 1.e4)</option>
+            <option value="alekhine">Alekhine Defense (vs 1.e4)</option>
+            <option value="scandi">Scandinavian Defense (vs 1.e4)</option>
+            <option value="pirc_defense">Pirc Defense (vs 1.e4)</option>
+            <option value="philidor_defense">Philidor Defense (vs 1.e4)</option>
+            <option value="owens">Owen's Defense (1...b6)</option>
+            <option value="modern">Modern Defense (1...g6)</option>
+            <option value="benoni_defense">Benoni Defense (vs 1.d4)</option>
+            <option value="kid">King's Indian Defense (vs 1.d4)</option>
+          <option value="nimzo">Nimzo-Indian Defense (vs 1.d4)</option>
+          <option value="qgd">Queen's Gambit Declined (vs 1.d4)</option>
+          <option value="slav">Slav Defense (vs 1.d4)</option>
+          <option value="grunfeld">Grunfeld Defense (vs 1.d4)</option>
+          <option value="dutch">Dutch Defense (vs 1.d4)</option>
+        </select>
+      </div>
+      <div class="nav-header">Reference Branches</div>
+      <div class="nav-search-wrap"><input type="text" id="line-search" placeholder="Search lines..." autocomplete="off"></div>
+      <div class="nav-scroll" id="nav-lines"></div>
+    </aside>
+    <main id="stage">
+      <div class="eval-container"><div class="eval-bar" id="eval-bar"></div></div>
+      <div class="board-wrapper" id="board-container">
+        <div class="board" id="board"></div>
+        <div id="piece-layer"></div>
+        <svg id="svg-layer"><defs>
+          <marker id="arrow-red" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(239,68,68,0.9)"/></marker>
+          <marker id="arrow-gold" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(234,179,8,0.9)"/></marker>
+          <marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(59,130,246,0.9)"/></marker>
+        </defs></svg>
+        <canvas id="ray-canvas"></canvas>
+      </div>
+      <div class="board-controls">
+        <button class="btn" id="btn-prev">◄ Prev</button>
+        <button class="btn" id="btn-next">Next ►</button>
+        <button class="btn" id="btn-flip">⊙ Flip</button>
+      </div>
+      <div class="board-toggles">
+        <label class="toggle-chip active" data-toggle="coords">⊞ Coords</label>
+        <label class="toggle-chip" data-toggle="keysquares">⊕ Key Sq</label>
+        <label class="toggle-chip" data-toggle="hanging">⚠ Hanging</label>
+        <label class="toggle-chip" data-toggle="engine"><input type="checkbox" id="engine-toggle"> Engine</label>
+      </div>
+      <div class="vision-ray-bar">
+        <span class="ray-label">VISION RAYS:</span>
+        <label class="ray-chip" style="--rc:#3b82f6"><input type="checkbox" id="ray-B" checked> B</label>
+        <label class="ray-chip" style="--rc:#ef4444"><input type="checkbox" id="ray-R" checked> R</label>
+        <label class="ray-chip" style="--rc:#a855f7"><input type="checkbox" id="ray-Q" checked> Q</label>
+        <label class="ray-chip" style="--rc:#10b981"><input type="checkbox" id="ray-N" checked> N</label>
+      </div>
+    </main>
+    <aside id="theory-panel">
+      <div class="theory-header theory-header-scrollfix">
+        <div class="theory-title" id="ui-title">SELECT SYSTEM</div>
+        <div id="ui-system-source" class="opening-source-chip" style="display:none;"></div>
+        <div id="engine-status" class="engine-status" style="display:none;">Stockfish: Standby</div>
+        <button class="btn btn-primary" id="btn-train" style="width:100%;margin-top:12px;">▶ Train</button>
+        <button class="btn btn-danger" id="btn-stop-train" style="width:100%;margin-top:12px;display:none;">⏹ Stop Training</button>
+        <button class="btn btn-spar" id="btn-spar" style="width:100%;margin-top:8px;">⚔ Spar</button>
+        <button class="btn btn-danger" id="btn-stop-spar" style="width:100%;margin-top:8px;display:none;">⏹ Stop Spar</button>
+        <button class="btn btn-coach" id="btn-coach" style="width:100%;margin-top:8px;">🎓 Coach Game</button>
+        <button class="btn btn-danger" id="btn-stop-coach" style="width:100%;margin-top:8px;display:none;">⏹ Stop Coach</button>
+        <div id="spar-profile-bar" style="display:none;margin-top:10px;border-top:1px solid var(--border);padding-top:10px;">
+          <div class="sidebar-label">Opponent Profile</div>
+          <div class="spar-control-row spar-control-row-wrap">
+            <button class="btn btn-sm spar-profile-btn active" data-profile="mainlines" style="flex:1;min-width:60px;">Mainlines</button>
+            <button class="btn btn-sm spar-profile-btn" data-profile="classical" style="flex:1;min-width:60px;">Classical</button>
+            <button class="btn btn-sm spar-profile-btn" data-profile="mixed" style="flex:1;min-width:60px;">Mixed</button>
+            <button class="btn btn-sm spar-profile-btn" data-profile="tactical" style="flex:1;min-width:60px;">Tactical</button>
+            <button class="btn btn-sm spar-profile-btn" data-profile="chaotic" style="flex:1;min-width:60px;">Chaotic</button>
+          </div>
+          <div class="sidebar-label" style="margin-top:8px;">Difficulty</div>
+          <div class="spar-control-row spar-control-row-wrap">
+            <button class="btn btn-sm spar-diff-btn" data-diff="beginner" style="flex:1;">Beginner</button>
+            <button class="btn btn-sm spar-diff-btn active" data-diff="club" style="flex:1;">Club</button>
+            <button class="btn btn-sm spar-diff-btn" data-diff="advanced" style="flex:1;">Advanced</button>
+          </div>
+          <div class="sidebar-label" style="margin-top:8px;">Spar Type</div>
+          <div class="spar-control-row">
+            <button class="btn btn-sm spar-mode-btn active" data-mode="repertoire" style="flex:1;">Repertoire</button>
+            <button class="btn btn-sm spar-mode-btn" data-mode="random" style="flex:1;">Recognition</button>
+          </div>
+          <div class="sidebar-label" style="margin-top:8px;">Reveal</div>
+          <div class="spar-control-row">
+            <button class="btn btn-sm spar-reveal-btn active" data-reveal="live" style="flex:1;">Live</button>
+            <button class="btn btn-sm spar-reveal-btn" data-reveal="delayed" style="flex:1;">Delayed</button>
+            <button class="btn btn-sm spar-reveal-btn" data-reveal="hidden" style="flex:1;">Hidden</button>
+          </div>
+          <div id="opponent-opening-box" class="opponent-opening-box" style="display:none;">
+            <div class="sidebar-label" style="margin-top:8px;">Opponent Opening</div>
+            <div class="opponent-opening-row">
+              <span id="opp-opening-chip" class="move-tag tag-plan">Opening</span>
+              <button class="btn btn-sm" id="btn-study-opponent-opening" style="display:none;">Study This</button>
+            </div>
+            <div id="opp-opening-desc" class="opponent-opening-desc">Opening recognition will appear here.</div>
+          </div>
+          <div id="response-suggestion-box" class="response-suggestion-box" style="display:none;">
+            <div class="sidebar-label" style="margin-top:8px;">Best Response</div>
+            <div class="opponent-opening-row">
+              <span id="response-opening-chip" class="move-tag tag-core">Response</span>
+              <button class="btn btn-sm" id="btn-switch-response-system" style="display:none;">Switch To This</button>
+            </div>
+            <div id="response-opening-desc" class="opponent-opening-desc">The best repertoire match will appear here.</div>
+            <div id="response-opening-alts" class="response-opening-alts"></div>
+          </div>
+        </div>
+        <button class="btn btn-accent" id="btn-advisor" style="width:100%;margin-top:8px;">⚡ Opening Response</button>
+      </div>
+      <div class="moves-strip" id="ui-moves"></div>
+      <div class="theory-content">
+        <div id="normal-ui">
+          <div class="current-move-display">
+            <span id="ui-tag" class="move-tag tag-theory" style="display:none;"></span>
+            <span id="ui-current-move">--</span>
+          </div>
+          <div class="explanation" id="ui-desc">Select an opening system to begin.</div>
+        </div>
+        <div id="coaching-box" class="coaching-box" style="display:none;"></div>
+        <div style="margin-top:16px;">
+          <button class="btn btn-danger-outline" id="btn-reset" style="display:none;width:100%;">Return to Book Theory</button>
+        </div>
+      </div>
+      <div id="analysis-panel"></div>
+    </aside>
+  </div>
+</div>
+
+<div id="section-tactics" class="section-view">
+  <div class="section-workspace">
+    <aside class="section-sidebar"><div class="nav-scroll" id="tactics-nav"></div></aside>
+    <main class="section-stage">
+      <div class="board-wrapper" id="tactics-board-container">
+        <div class="board" id="tactics-board"></div>
+        <div id="tactics-piece-layer"></div>
+        <svg id="tactics-svg-layer"><defs>
+          <marker id="tactics-arrow-red" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(239,68,68,0.9)"/></marker>
+          <marker id="tactics-arrow-gold" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(234,179,8,0.9)"/></marker>
+          <marker id="tactics-arrow-blue" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(59,130,246,0.9)"/></marker>
+        </defs></svg>
+      </div>
+      <div class="board-controls">
+        <button class="btn" id="tactics-prev">◄ Prev</button>
+        <button class="btn" id="tactics-next">Next ►</button>
+        <button class="btn" id="tactics-flip">⊙ Flip</button>
+      </div>
+    </main>
+    <aside class="section-theory-panel">
+      <div class="theory-header"><div class="theory-title" id="tactics-title">TACTICS</div></div>
+      <div class="moves-strip" id="tactics-moves"></div>
+      <div class="theory-content">
+        <div class="current-move-display"><span id="tactics-current-move">--</span></div>
+        <div class="explanation" id="tactics-desc">Select a tactical theme from the sidebar.</div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<div id="section-middlegame" class="section-view">
+  <div class="section-workspace">
+    <aside class="section-sidebar"><div class="nav-scroll" id="middlegame-nav"></div></aside>
+    <main class="section-stage">
+      <div class="board-wrapper" id="mg-board-container">
+        <div class="board" id="mg-board"></div>
+        <div id="mg-piece-layer"></div>
+        <svg id="mg-svg-layer"><defs>
+          <marker id="mg-arrow-red" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(239,68,68,0.9)"/></marker>
+          <marker id="mg-arrow-gold" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(234,179,8,0.9)"/></marker>
+          <marker id="mg-arrow-blue" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(59,130,246,0.9)"/></marker>
+        </defs></svg>
+      </div>
+      <div class="board-controls">
+        <button class="btn" id="mg-prev">◄ Prev</button>
+        <button class="btn" id="mg-next">Next ►</button>
+        <button class="btn" id="mg-flip">⊙ Flip</button>
+      </div>
+    </main>
+    <aside class="section-theory-panel">
+      <div class="theory-header"><div class="theory-title" id="mg-title">MIDDLEGAME</div></div>
+      <div class="moves-strip" id="mg-moves"></div>
+      <div class="theory-content">
+        <div class="current-move-display"><span id="mg-current-move">--</span></div>
+        <div class="explanation" id="mg-desc">Select a middlegame concept from the sidebar.</div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<div id="section-endgame" class="section-view">
+  <div class="section-workspace">
+    <aside class="section-sidebar"><div class="nav-scroll" id="endgame-nav"></div></aside>
+    <main class="section-stage">
+      <div class="board-wrapper" id="eg-board-container">
+        <div class="board" id="eg-board"></div>
+        <div id="eg-piece-layer"></div>
+        <svg id="eg-svg-layer"><defs>
+          <marker id="eg-arrow-red" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(239,68,68,0.9)"/></marker>
+          <marker id="eg-arrow-gold" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(234,179,8,0.9)"/></marker>
+          <marker id="eg-arrow-blue" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(59,130,246,0.9)"/></marker>
+        </defs></svg>
+      </div>
+      <div class="board-controls">
+        <button class="btn" id="eg-prev">◄ Prev</button>
+        <button class="btn" id="eg-next">Next ►</button>
+        <button class="btn" id="eg-flip">⊙ Flip</button>
+      </div>
+    </main>
+    <aside class="section-theory-panel">
+      <div class="theory-header"><div class="theory-title" id="eg-title">ENDGAME</div></div>
+      <div class="moves-strip" id="eg-moves"></div>
+      <div class="theory-content">
+        <div class="current-move-display"><span id="eg-current-move">--</span></div>
+        <div class="explanation" id="eg-desc">Select an endgame position from the sidebar.</div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<div id="section-principles" class="section-view">
+  <div class="section-workspace">
+    <aside class="section-sidebar"><div class="nav-scroll" id="principles-nav"></div></aside>
+    <main class="section-stage">
+      <div class="board-wrapper" id="principles-board-container">
+        <div class="board" id="principles-board"></div>
+        <div id="principles-piece-layer"></div>
+        <svg id="principles-svg-layer"><defs>
+          <marker id="principles-arrow-red" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(239,68,68,0.9)"/></marker>
+          <marker id="principles-arrow-gold" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(234,179,8,0.9)"/></marker>
+          <marker id="principles-arrow-blue" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(59,130,246,0.9)"/></marker>
+        </defs></svg>
+      </div>
+      <div class="board-controls">
+        <button class="btn" id="principles-prev">◄ Prev</button>
+        <button class="btn" id="principles-next">Next ►</button>
+        <button class="btn" id="principles-flip">⊙ Flip</button>
+      </div>
+    </main>
+    <aside class="section-theory-panel">
+      <div class="theory-header"><div class="theory-title" id="principles-title">ENCYCLOPEDIA</div></div>
+      <div class="moves-strip" id="principles-moves"></div>
+      <div class="theory-content">
+        <div class="current-move-display"><span id="principles-current-move">--</span></div>
+        <div class="explanation" id="principles-desc">Select a theoretical concept from the sidebar.</div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<div id="section-drills" class="section-view">
+  <div class="section-workspace" style="flex-direction: column; align-items: center; justify-content: center; background: var(--bg-base);">
+    <div style="font-family:'Oswald',sans-serif; font-size:28px; color:var(--text-bright); text-transform:uppercase; letter-spacing:1px; margin-bottom:12px;">
+      Survival Matrix <span id="drill-streak" style="color:#10b981; margin-left:12px;">Streak: 0</span>
+    </div>
+    <div class="board-wrapper" id="drills-board-container" style="max-width: 500px; width: 100%;">
+      <div class="board" id="drills-board"></div>
+      <div id="drills-piece-layer"></div>
+      <svg id="drills-svg-layer"><defs>
+        <marker id="drills-arrow-red" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(239,68,68,0.9)"/></marker>
+        <marker id="drills-arrow-gold" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(234,179,8,0.9)"/></marker>
+        <marker id="drills-arrow-blue" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(59,130,246,0.9)"/></marker>
+      </defs></svg>
+    </div>
+    <div style="margin-top: 16px; display: flex; gap: 12px;">
+      <button class="btn btn-primary" id="btn-drill-solution">Show Solution</button>
+      <button class="btn btn-danger-outline" id="btn-drill-skip">Skip Pattern</button>
+    </div>
+    <div id="drill-status" style="margin-top:16px; font-family:'Source Code Pro', monospace; font-size:16px; font-weight:bold; color:var(--text-muted);">
+      Find the forcing move.
+    </div>
+  </div>
+</div>
+
+<div id="section-analysis" class="section-view">
+  <div class="section-workspace">
+    <aside class="section-sidebar analysis-sidebar">
+      <div class="nav-header">Piece Tray</div>
+      <div class="piece-tray" id="piece-tray">
+        <div class="tray-group">
+          <div class="tray-piece" data-piece="K" draggable="true"><img src="https://lichess1.org/assets/piece/cburnett/wK.svg" alt="K"></div>
+          <div class="tray-piece" data-piece="Q" draggable="true"><img src="https://lichess1.org/assets/piece/cburnett/wQ.svg" alt="Q"></div>
+          <div class="tray-piece" data-piece="R" draggable="true"><img src="https://lichess1.org/assets/piece/cburnett/wR.svg" alt="R"></div>
+          <div class="tray-piece" data-piece="B" draggable="true"><img src="https://lichess1.org/assets/piece/cburnett/wB.svg" alt="B"></div>
+          <div class="tray-piece" data-piece="N" draggable="true"><img src="https://lichess1.org/assets/piece/cburnett/wN.svg" alt="N"></div>
+          <div class="tray-piece" data-piece="P" draggable="true"><img src="https://lichess1.org/assets/piece/cburnett/wP.svg" alt="P"></div>
+        </div>
+        <div class="tray-group">
+          <div class="tray-piece" data-piece="k" draggable="true"><img src="https://lichess1.org/assets/piece/cburnett/bK.svg" alt="k"></div>
+          <div class="tray-piece" data-piece="q" draggable="true"><img src="https://lichess1.org/assets/piece/cburnett/bQ.svg" alt="q"></div>
+          <div class="tray-piece" data-piece="r" draggable="true"><img src="https://lichess1.org/assets/piece/cburnett/bR.svg" alt="r"></div>
+          <div class="tray-piece" data-piece="b" draggable="true"><img src="https://lichess1.org/assets/piece/cburnett/bB.svg" alt="b"></div>
+          <div class="tray-piece" data-piece="n" draggable="true"><img src="https://lichess1.org/assets/piece/cburnett/bN.svg" alt="n"></div>
+          <div class="tray-piece" data-piece="p" draggable="true"><img src="https://lichess1.org/assets/piece/cburnett/bP.svg" alt="p"></div>
+        </div>
+        <div class="tray-piece tray-eraser" data-piece="eraser" draggable="true">🗑</div>
+      </div>
+      <div class="nav-header" style="margin-top:8px;">Board State</div>
+      <div class="fen-area">
+        <textarea id="fen-input" placeholder="Paste FEN here..." rows="3"></textarea>
+        <div class="fen-btns">
+          <button class="btn btn-sm" id="fen-load">Load FEN</button>
+          <button class="btn btn-sm" id="fen-copy">Copy FEN</button>
+        </div>
+        <div style="margin-top:8px;">
+          <input type="file" id="board-image-upload" accept="image/*" style="display:none;">
+          <button class="btn btn-sm" id="btn-upload-trigger" style="width:100%;">Upload Image</button>
+        </div>
+      </div>
+      <div class="analysis-actions">
+        <button class="btn btn-accent" id="analysis-lock-btn" style="width:100%;">🔒 Lock Board (Play Mode)</button>
+        <button class="btn btn-primary" id="analysis-engine-btn" style="width:100%;">⚡ Analyze</button>
+        <button class="btn" id="analysis-reset-btn" style="width:100%;">↺ Starting Position</button>
+        <button class="btn btn-danger-outline" id="analysis-clear-btn" style="width:100%;">✕ Clear Board</button>
+      </div>
+    </aside>
+    <main class="section-stage">
+      
+      <div class="eval-container">
+        <div class="eval-bar" id="analysis-eval-bar"></div>
+      </div>
+      <div class="graph-container" style="width:100%; max-width:min(70vh,560px); height:40px; margin-bottom:8px;">
+        <canvas id="analysis-eval-graph" style="width:100%; height:100%; display:block;"></canvas>
+      </div>
+
+      <div class="board-wrapper" id="analysis-board-container">
+        <div class="board" id="analysis-board"></div>
+        <div id="analysis-piece-layer"></div>
+        <svg id="analysis-svg-layer"><defs>
+          <marker id="analysis-arrow-red" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(239,68,68,0.9)"/></marker>
+        </defs></svg>
+        <canvas id="analysis-ray-canvas" style="position:absolute; top:0; left:0; width:100%; height:100%; pointer-events:none; z-index:3;"></canvas>
+      </div>
+      
+      <div class="board-controls">
+        <button class="btn" id="analysis-prev">◄ Prev</button>
+        <button class="btn" id="analysis-next">Next ►</button>
+        <button class="btn" id="analysis-flip">⊙ Flip</button>
+        <div class="turn-toggle">
+          <span class="turn-label">Turn:</span>
+          <button class="btn btn-sm turn-btn active" id="turn-w">White</button>
+          <button class="btn btn-sm turn-btn" id="turn-b">Black</button>
+        </div>
+      </div>
+      
+      <div class="board-toggles">
+        <label class="toggle-chip active" data-toggle="coords-a">⊞ Coords</label>
+        <label class="toggle-chip" data-toggle="keysquares-a">⊕ Key Sq</label>
+        <label class="toggle-chip" data-toggle="hanging-a">⚠ Hanging</label>
+      </div>
+      
+      <div class="vision-ray-bar">
+        <span class="ray-label">RAYS:</span>
+        <label class="ray-chip" style="--rc:#3b82f6"><input type="checkbox" id="ray-B-a" checked> B</label>
+        <label class="ray-chip" style="--rc:#ef4444"><input type="checkbox" id="ray-R-a" checked> R</label>
+        <label class="ray-chip" style="--rc:#a855f7"><input type="checkbox" id="ray-Q-a" checked> Q</label>
+        <label class="ray-chip" style="--rc:#10b981"><input type="checkbox" id="ray-N-a" checked> N</label>
+      </div>
+    </main>
+    <aside class="section-theory-panel">
+      <div class="theory-header"><div class="theory-title">ANALYSIS BOARD</div></div>
+      <div class="theory-content">
+        <div class="current-move-display"><span id="analysis-status">Ready</span></div>
+        <div class="explanation" id="analysis-desc">Drag pieces onto the board, paste a FEN, or start from the initial position. Click Analyze for engine evaluation. Press 1, 2, or 3 to play the engine lines.</div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<div id="hover-tooltip" class="hover-tooltip" style="display:none; position:absolute; z-index:9999; pointer-events:none;"></div>
+
+<div id="section-sandbox" class="section-view">
+  <div class="section-workspace">
+
+    <!-- LEFT: settings + move list -->
+    <aside class="section-sidebar" id="sb-sidebar">
+      <div class="sidebar-top">
+        <span class="sidebar-label">Difficulty</span>
+        <div id="sb-diff-btns" style="display:flex;flex-direction:column;gap:4px;margin-top:6px;">
+          <button class="btn btn-sm sb-diff-btn" data-diff="beginner">Beginner</button>
+          <button class="btn btn-sm sb-diff-btn active" data-diff="club">Club Player</button>
+          <button class="btn btn-sm sb-diff-btn" data-diff="intermediate">Intermediate</button>
+          <button class="btn btn-sm sb-diff-btn" data-diff="strong">Strong</button>
+          <button class="btn btn-sm sb-diff-btn" data-diff="master">Master</button>
+        </div>
+      </div>
+      <div style="padding:10px 14px;border-bottom:1px solid var(--border);">
+        <span class="sidebar-label">Time Control</span>
+        <select id="sb-clock-select" class="main-select" style="margin-top:4px;"></select>
+      </div>
+      <div style="padding:10px 14px;border-bottom:1px solid var(--border);">
+        <span class="sidebar-label">Play As</span>
+        <div style="display:flex;gap:6px;margin-top:5px;">
+          <button class="btn btn-sm sb-color-btn active" data-color="w" style="flex:1;">♔ White</button>
+          <button class="btn btn-sm sb-color-btn" data-color="b" style="flex:1;">♚ Black</button>
+        </div>
+      </div>
+      <div style="padding:10px 14px;border-bottom:1px solid var(--border);">
+        <button class="btn btn-primary" id="sb-btn-new" style="width:100%;">▶ New Game</button>
+        <button class="btn btn-danger-outline" id="sb-btn-resign" style="width:100%;margin-top:6px;display:none;">⚑ Resign</button>
+      </div>
+      <div class="nav-header">Move History</div>
+      <div class="nav-scroll" id="sb-move-list" style="padding:4px 0;"></div>
+    </aside>
+
+    <!-- CENTER: clocks + board -->
+    <main class="section-stage" id="sb-stage">
+
+      <!-- Opponent clock (top) -->
+      <div class="sb-clock-bar" id="sb-clock-top">
+        <div class="sb-clock-name" id="sb-opp-label">COACH (Club Player)</div>
+        <div class="sb-clock-display" id="sb-clock-opp">--:--</div>
+      </div>
+
+      <div class="board-wrapper" id="sb-board-container">
+        <div class="board" id="sb-board"></div>
+        <div id="sb-piece-layer"></div>
+        <svg id="sb-svg-layer"><defs>
+          <marker id="sb-arrow-red"  markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(239,68,68,0.9)"/></marker>
+          <marker id="sb-arrow-gold" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(234,179,8,0.9)"/></marker>
+          <marker id="sb-arrow-blue" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="rgba(59,130,246,0.9)"/></marker>
+        </defs></svg>
+        <!-- Game-over overlay -->
+        <div id="sb-gameover" style="display:none;position:absolute;inset:0;background:rgba(0,0,0,.88);z-index:50;flex-direction:column;align-items:center;justify-content:center;border-radius:3px;">
+          <div id="sb-go-icon"  style="font-size:56px;margin-bottom:8px;"></div>
+          <div id="sb-go-title" style="font-family:'Oswald',sans-serif;font-size:32px;text-transform:uppercase;letter-spacing:2px;margin-bottom:8px;"></div>
+          <div id="sb-go-sub"   style="font-family:'Source Code Pro',monospace;font-size:12px;color:#9ca3af;margin-bottom:24px;text-align:center;padding:0 24px;line-height:1.7;max-width:320px;"></div>
+          <button id="sb-go-new" class="btn btn-primary" style="padding:10px 32px;font-size:13px;">▶ New Game</button>
+        </div>
+      </div>
+
+      <!-- Player clock (bottom) -->
+      <div class="sb-clock-bar" id="sb-clock-bot">
+        <div class="sb-clock-name">YOU</div>
+        <div class="sb-clock-display" id="sb-clock-player">--:--</div>
+      </div>
+
+      <div class="board-controls" style="margin-top:6px;">
+        <button class="btn" id="sb-btn-flip">⊙ Flip</button>
+        <button class="btn" id="sb-btn-takeback">↩ Takeback</button>
+        <button class="btn btn-accent" id="sb-btn-hint">💡 Hint</button>
+        <button class="btn" id="sb-btn-threat" style="border-color:#ef4444;color:#ef4444;">⚠ Threats?</button>
+      </div>
+    </main>
+
+    <!-- RIGHT: coaching panel -->
+    <aside class="section-theory-panel" id="sb-coach-panel">
+      <div class="theory-header">
+        <div class="theory-title" id="sb-status">SANDBOX</div>
+        <div class="engine-status" id="sb-engine-status">Engine: Standby</div>
+      </div>
+      <div class="moves-strip" id="sb-pill-strip"></div>
+      <div id="sb-coach-feed" style="flex:1;overflow-y:auto;padding:10px 14px;display:flex;flex-direction:column;gap:8px;">
+        <div style="color:var(--text-muted);font-size:12px;line-height:1.8;font-style:italic;">
+          Configure settings on the left, then click <strong style="color:var(--text-bright);">New Game</strong> to begin.
+        </div>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<script src="shared/utils.js"></script>
+<script src="shared/protocols.js"></script>
+<script src="stateStore.js"></script>
+<script src="state/actions.js"></script>
+<script src="state/reducers.js"></script>
+<script src="state/selectors.js"></script>
+<script src="state/store.js"></script>
+<script src="boardCache.js"></script>
+<script src="jsonLoaders.js"></script>
+<script src="services/gameService.js"></script>
+<script src="services/openingService.js"></script>
+<script src="engine/engineManager.js"></script>
+<script src="ui/boardRenderer.js"></script>
+<script src="RepertoireTree.js"></script>
+<script src="OpeningRuntime.js"></script>
+<script src="WeaknessModel.js"></script>
+<script src="features/openingsController.js"></script>
+<script src="features/sectionFeature.js"></script>
+<script src="features/analysisBoard.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

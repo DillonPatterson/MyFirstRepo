@@ -1,0 +1,135 @@
+Original prompt: Take full ownership of this codebase as the lead architect and senior implementation engineer. Transform this chess application from a large-controller prototype into a modular, professional-grade browser architecture inspired by platforms like Lichess / Chess.com, while keeping it lightweight and browser-native.
+
+- 2026-03-07: Began hard refactor from `app.js` god object into browser-native modules loaded directly from `index.html`.
+- Completed before this handoff:
+  - Async JSON loading for large content databases with legacy-script fallback.
+  - Opening graph compilation moved into `openingWorker.js`.
+  - Cached board squares via `boardCache.js`.
+  - Initial centralized store scaffold via `stateStore.js`.
+  - Repertoire tree hydration from serialized worker output.
+- Current focus:
+  - Finish real module ownership split for state, rendering, engine orchestration, section viewer, analysis board, and sandbox.
+  - Remove duplicated responsibilities from `app.js`.
+- Risks to verify after edits:
+  - Script load order from `index.html`.
+  - Feature modules still seeing shared globals in time.
+  - Engine worker lifecycle and stale response handling.
+- 2026-03-07: Recovered from a bad `app.js` truncation by moving opening-study ownership into `features/openingsController.js` instead of trying to rebuild the lost god object inline.
+- 2026-03-07: Added reducer-based state files, `shared` helpers/protocols, `engine/engineManager.js`, `ui/boardRenderer.js`, and compatibility exports from section/analysis feature modules so the remaining browser scripts still boot without a build step.
+- 2026-03-07: Syntax checks currently pass for `app.js`, `ui/boardRenderer.js`, `features/openingsController.js`, `features/sectionFeature.js`, and `features/analysisBoard.js`.
+- 2026-03-07: Browser smoke checks now pass after restoring empty shared/state files, exporting `RepertoireTree` globally, and switching boot to an idempotent immediate startup path.
+- Browser checks performed:
+  - Headless Chromium screenshot of the openings page after boot (`playwright-smoke-4.png`) shows the Vienna board and line sidebar rendered.
+  - Short interaction sweep across openings -> tactics -> analysis -> sandbox completed with zero console/page errors.
+- 2026-03-08: Added a web-grounded opening ingestion pipeline under `authoring/`, `scripts/`, and `docs/`.
+  - `authoring/openings/manifest.json` now contains 24 starter systems for automated generation.
+  - `scripts/generate_openings_from_web.py` uses Anthropic Claude, prefers official web search, optionally enables Anthropic web fetch beta, falls back to local search + fetch grounding, retries failures, validates before save, and writes per-opening source logs.
+  - `scripts/validate_openings.py` performs schema validation plus SAN legality playback via `python-chess`.
+  - `scripts/merge_openings.py` merges multiple generated files for a system, dedupes identical SAN sequences, and preserves merged source logs.
+  - `scripts/prompt_template_web.txt` contains the strict JSON-only grounded prompt used by the generator.
+  - `docs/README_opening_generator.md` documents installation, API key placement, usage, validation, merge behavior, and output locations.
+- 2026-03-08: Verified the new Python pipeline with `py_compile`, installed `anthropic`, `requests`, `beautifulsoup4`, and `python-chess`, and confirmed the generator/merge CLI help plus validator entry points run successfully.
+- 2026-03-08: Added `scripts/compile_openings_runtime.py` to compile validated `authoring/openings/generated/*.json` files into a future-facing runtime bundle under `data/openings/runtime/`.
+  - Bundle files: `manifest.json`, `systems.json`, `study_lines.json`, `graph.json`, `lookups.json`, and `build_report.json`.
+  - The compiler does not change the live app path yet; `database.js` / `data/database.json` still remain the active runtime opening source.
+  - The compiler emits both a study-oriented view and a FEN-indexed graph/lookup view so future migration can switch incrementally instead of rewriting the runtime in one step.
+- 2026-03-08: Verified `scripts/compile_openings_runtime.py` with `py_compile` and executed it successfully; the current bundle is empty because `authoring/openings/generated/` does not yet contain generated opening JSON files.
+- 2026-03-08: Implemented the first live mixed-source opening migration.
+  - Added `scripts/compile_legacy_openings_runtime.py` to compile the first batch from `data/database.json` into `data/openings/migrations/first_batch/`.
+  - Added an opening-service catalog layer that loads the compiled migration bundle, converts compiled study lines into legacy-compatible systems for the current UI, and exposes per-system source visibility plus automatic fallback.
+  - `features/openingsController.js` now prepares the effective opening DB through `OpeningService`, builds runtime assets from that effective DB, and shows the current system source in the theory panel.
+  - `jsonLoaders.js` now exposes `loadOpeningRuntimeBundle()`.
+  - `index.html` and `style.css` now include a small source chip in the openings theory header.
+- 2026-03-08: Current first-batch migration result:
+  - Compiled runtime active: `scotch`, `italian`, `queens_gambit`, `jobava`, `caro`, `french`
+  - Automatic fallback active: `vienna`, `sicilian`, `scandi`, `kid`
+  - Recorded fallback reasons in `data/openings/migrations/first_batch/build_report.json`
+- 2026-03-08: Browser smoke check passed on the mixed-source build.
+  - Verified `italian` and `caro` render with `COMPILED RUNTIME`.
+  - Verified `vienna` and `sicilian` render with `DATABASE.JS FALLBACK` plus per-system fallback reason in the source chip tooltip.
+  - No console or page errors surfaced during the targeted Playwright check.
+- 2026-03-08: Fixed opening lines panel rendering across compiled and fallback systems.
+  - Root cause was a render-path data-shape mismatch in `features/openingsController.js`: the sidebar line list only used `line.n`, while many legacy/fallback systems expose their human-readable line names as `line.title`.
+  - Added a small shared line adapter in `features/openingsController.js` so the UI reads titles, badges, and steps through one path for both compiled and fallback systems.
+  - `loadSystem()` now clears stale line-search text so a previous filter cannot leave the next opening looking blank.
+  - Added sidebar empty-state styling in `style.css`.
+  - Verified live with Playwright on `italian`, `caro`, `vienna`, and `sicilian`; line names, move strip, and annotations all render on screen with no console errors.
+- 2026-03-08: Proved the Claude opening-generation pipeline end-to-end with six new systems absent from the live DB/runtime catalogs.
+  - Added manifest entries for `bird`, `orangutan`, `trompowsky`, `alekhine`, `owens`, and `modern`.
+  - Claude API generation succeeded for all six via `scripts/generate_openings_from_web.py`, writing JSON to `authoring/openings/generated/` and per-opening source logs to `authoring/openings/sources/`.
+  - `scripts/validate_openings.py` passed for all six generated files.
+  - `scripts/compile_openings_runtime.py` emitted a new runtime bundle in `data/openings/runtime/` with 6 systems / 36 lines.
+  - `services/openingService.js` now overlays the generated runtime bundle into the effective opening DB before the legacy migration overlay and labels those systems as `generated runtime`.
+  - Added the six new systems to the white/black select lists in `index.html`.
+  - Browser verification passed:
+    - direct DOM proof for all six generated systems showed title, source chip, sidebar lines, move pills, and annotations
+    - actual `<select>` proof passed for `bird` (white) and `modern` (black)
+  - Evidence artifacts:
+    - `output/web-game/generated-openings-proof.png`
+    - `output/web-game/generated-openings-select-proof.png`
+- 2026-03-08: Fixed the real opening selection -> state -> render pipeline.
+  - Root cause was an async boot race: `initOpenings()` did the heavy DB/runtime build before attaching opening select handlers, so the dropdowns could become visually usable before the real controller binding existed. That left the select UI and controller state out of sync.
+  - Removed the inline/select fallback shims and restored one real source of truth: `selectOpeningSystem()` in `features/openingsController.js`.
+  - `initOpenings()` now binds opening events immediately, queues any early selection until openings are ready, and now fulfills the queued/default selection as soon as the effective opening catalog is ready, without waiting for the heavier repertoire-worker build.
+  - `app.js` no longer force-loads the default opening itself; that responsibility now lives in the openings controller after readiness.
+  - Verified in-browser with Playwright that `trompowsky`, `bird`, `orangutan`, `alekhine`, `owens`, and `modern` all load from the actual dropdowns and render title, source chip, nav lines, move pills, and description text.
+  - Verified board interaction after real selection by clicking board squares in `bird`, `trompowsky`, and `alekhine`; square selection works again, confirming opening mode interaction is live.
+- 2026-03-08: Fixed opening move play and line navigation after load.
+  - Root cause was a runtime exception in `handleManualMove()` because `getRuntimeSystemId` was missing after the refactor.
+  - That exception happened after the board move was applied, so the game state changed but the opening UI did not advance, making piece play and line stepping appear broken.
+  - Restored `getRuntimeSystemId()` and a small `setEvalBar()` wrapper in `features/openingsController.js`; added a safe `sparUpdateBookStateUI()` stub to avoid future missing-function crashes in related paths.
+  - Verified in-browser on Bird Opening that:
+    - moving `f2 -> f4` advances the current step to `f4`
+    - `#ui-current-move` updates to `f4`
+    - `#ui-desc` updates to the move comment
+    - `Next` advances to `d5`
+  - Added `launch_app.bat` so the app can be launched locally from the repo without typing the URL.
+- 2026-03-08: Added keyboard left/right arrow navigation for line progression.
+  - The Prev/Next buttons already worked, but `ArrowLeft` / `ArrowRight` did nothing in the live browser.
+  - `features/openingsController.js` now handles `keydown` on the document for the openings section and routes:
+    - `ArrowRight` -> `nextMove()`
+    - `ArrowLeft` -> `prevMove()`
+  - Guards prevent hijacking arrow keys inside inputs, textareas, selects, or contenteditable elements.
+  - Browser verification on Bird Opening passed:
+    - first `ArrowRight` advanced `--` -> `f4`
+    - second `ArrowRight` advanced `f4` -> `d5`
+    - `ArrowLeft` moved `d5` -> `f4`
+  - Evidence artifact: `output/web-game/bird-keyboard-arrows-proof.png`
+- 2026-03-08: Completed the overnight repair-and-expansion pass for core opening workflows.
+  - Added `PLAN.md` to track the pass phases and updated it as work progressed.
+  - Re-verified the current opening boot path in the live browser; default Vienna load populated title, source chip, lines, moves, and description with no console errors.
+  - Hardened `scripts/generate_openings_from_web.py` with explicit Anthropic rate-limit backoff so repeated overnight batches are less fragile.
+  - Added six genuinely absent openings to the authoring manifest and generated them through the Claude API pipeline:
+    - white: `kings_gambit`, `colle_system`, `stonewall_attack`
+    - black: `pirc_defense`, `philidor_defense`, `benoni_defense`
+  - Saved new generated files to `authoring/openings/generated/` and source logs to `authoring/openings/sources/`.
+  - `scripts/validate_openings.py` passed for all six new generated openings.
+  - Recompiled `data/openings/runtime/`; the generated runtime bundle now contains 12 systems, 72 lines, 582 nodes, and 947 steps.
+  - Added the six new systems to the live white/black dropdowns in `index.html`.
+  - Live browser proof passed for all six new openings:
+    - each selection populated `#ui-title`, `#ui-system-source`, `#nav-lines`, `#ui-moves`, and `#ui-desc`
+    - board interaction worked after selection via real square clicks
+    - source chip showed `generated runtime`
+  - Regression browser proof also passed for:
+    - generated runtime systems: `bird`, `trompowsky`, `alekhine`
+    - fallback systems: `vienna`, `sicilian`
+  - Evidence artifacts:
+    - `output/web-game/overnight-baseline.png`
+    - `output/web-game/overnight-new-openings-proof.png`
+  - Sparring/coaching assessment:
+    - clicking Spar sets active spar state without immediate errors
+    - clicking Coach sets coach flags but the coaching UI remains incomplete (`#coaching-box` stays hidden), so coaching is still not considered repaired in this pass
+- 2026-03-08: Ran a denser Claude regeneration pass to increase branch coverage per generated opening.
+  - Increased generator grounding breadth and prompt instructions so each call pulls from more fetched sources and uses the full practical line budget when the sources support it.
+  - Raised the generated-opening target line counts to 10 for the 12 live generated systems.
+  - Regenerated and revalidated:
+    - `bird`, `orangutan`, `trompowsky`, `alekhine`, `owens`, `modern`
+    - `kings_gambit`, `colle_system`, `stonewall_attack`, `pirc_defense`, `philidor_defense`, `benoni_defense`
+  - Resulting authoring line counts:
+    - 10 lines each for 11 systems
+    - 11 lines for `philidor_defense`
+  - Recompiled runtime bundle totals now stand at 12 systems, 121 lines, 809 nodes, and 1499 steps.
+  - Browser proof passed for the denser live UI:
+    - `bird`, `trompowsky`, `kings_gambit`, `alekhine`, `pirc_defense`, and `philidor_defense` all rendered with `generated runtime`
+    - sidebar line counts observed live: 10, 10, 10, 10, 10, and 11 respectively
+  - Evidence artifact: `output/web-game/more-lines-proof.png`

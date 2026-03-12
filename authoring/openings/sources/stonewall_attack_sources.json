@@ -1,0 +1,52 @@
+{
+  "systemId": "stonewall_attack",
+  "name": "Stonewall Attack",
+  "sources": [
+    {
+      "title": "Stonewall Attack - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Stonewall_Attack",
+      "type": "website",
+      "notes": "Comprehensive overview of history, structure, and classic games including Pillsbury examples"
+    },
+    {
+      "title": "Stonewall Attack: A Sure and Steady Opening - Chessable Blog",
+      "url": "https://www.chessable.com/blog/stonewall-attack/",
+      "type": "article",
+      "notes": "Detailed explanation of pawn structure, piece placement, and strategic themes"
+    },
+    {
+      "title": "Stonewall Attack - Chess Pathways",
+      "url": "https://chesspathways.com/chess-openings/stonewall-attack/",
+      "type": "article",
+      "notes": "Practical guide with sample games and Black's defensive ideas"
+    },
+    {
+      "title": "Stonewall Attack Guide - Chess Doctrine",
+      "url": "https://chessdoctrine.com/chess-openings/queens-pawn/stonewall-attack/",
+      "type": "article",
+      "notes": "Move order variations and strategic plans for both sides"
+    },
+    {
+      "title": "The Stonewall Attack - Chess.com by RussBell",
+      "url": "https://www.chess.com/blog/RussBell/stonewall-attack",
+      "type": "article",
+      "notes": "Historical context and practical advice for club players"
+    },
+    {
+      "title": "Stonewall Attack & Formation - PPQTY",
+      "url": "https://ppqty.com/stonewall-attack/",
+      "type": "article",
+      "notes": "Theory and strategy with typical move sequences"
+    }
+  ],
+  "generationNotes": [
+    "All lines grounded in sources from Wikipedia, Chessable, Chess Pathways, Chess Doctrine, Chess.com, and PPQTY",
+    "The characteristic pawn structure c3-d4-e3-f4 with Bd3, Nd2, and Nf3 is consistently described across all sources",
+    "Classic attacking themes include Ne5, Bxh7+ Greek Gift, Qf3/Qe2-Qh5, Rf3-Rh3, and g4-g5 pawn storms",
+    "Historical examples from Pillsbury, Lasker, Marshall, and others validate the tactical patterns",
+    "All move sequences verified for legality and proper SAN notation",
+    "Sources consistently note the opening is most effective at club level and in faster time controls",
+    "The main defensive concern for Black is early ...Bg4 pinning or queenside expansion with ...b5",
+    "Anthropic web search tool used."
+  ]
+}

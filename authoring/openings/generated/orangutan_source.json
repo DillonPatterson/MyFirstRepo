@@ -1,0 +1,458 @@
+{
+  "systemId": "orangutan",
+  "name": "Orangutan Opening",
+  "color": "white",
+  "priority": "medium",
+  "lines": [
+    {
+      "title": "Exchange Variation - Main Line",
+      "badge": "Main",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Understanding the main theoretical line where Black accepts the pawn trade",
+      "moves": [
+        {
+          "san": "b4",
+          "comment": "Fight for queenside space instead of central occupation. Prepares Bb2 fianchetto.",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "Most popular response. Black stakes central claim and attacks b4.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bb2",
+          "comment": "Normal continuation. White ignores b-pawn attack, develops bishop to long diagonal.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bxb4",
+          "comment": "Black captures the undefended pawn, accepting the exchange.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bxe5",
+          "comment": "White trades flank pawn for central pawn. Creates threat on g7 and gains central presence.",
+          "tag": "key"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Best defense. Develops with tempo by defending g7 and centralizing the knight.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Developing knight, preparing e3 and Be2. Solid plan to complete development.",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "White's b-pawn for Black's e-pawn trade is the defining exchange of this variation."
+      ]
+    },
+    {
+      "title": "German Defense - 1...d5 2.Bb2 Qd6",
+      "badge": "German",
+      "tier": 1,
+      "lineStrength": "practical",
+      "trainingPurpose": "Handling Black's early queen sortie that attacks b4 and supports e5 advance",
+      "moves": [
+        {
+          "san": "b4",
+          "comment": "Queenside space grab and bishop preparation.",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Second most popular response. Black stakes central claim immediately.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bb2",
+          "comment": "Fianchetto as planned, controlling long diagonal.",
+          "tag": "theory"
+        },
+        {
+          "san": "Qd6",
+          "comment": "Unusual but multipurpose. Attacks b4 and prepares e7-e5 for ideal pawn center.",
+          "tag": "theory"
+        },
+        {
+          "san": "a3",
+          "comment": "Almost always played. Guards b4 without blocking Bb2's scope (c3 would block).",
+          "tag": "key"
+        },
+        {
+          "san": "e5",
+          "comment": "Black establishes strong center with queen support from d6.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Natural development. White can continue with e3 and slow maneuvering.",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Remember 3.a3 not 3.c3 which blocks the Bb2's diagonal."
+      ]
+    },
+    {
+      "title": "Czech Defense - 1...e5 2.Bb2 d6",
+      "badge": "Czech",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Facing Black's passive but solid e5 defense without capturing on b4",
+      "moves": [
+        {
+          "san": "b4",
+          "comment": "Queenside space and fianchetto preparation.",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "Central claim and b4 attack.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bb2",
+          "comment": "Developing to attack e5.",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "Defends e5 solidly but boxes in the dark-squared bishop. More passive than capturing.",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Solid development preparing Nf3 and Be2. White maintains pressure on e5.",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "2...d6 is solid but slightly passive for Black due to cramped dark-squared bishop."
+      ]
+    },
+    {
+      "title": "Czech Defense - 1...e5 2.Bb2 f6",
+      "badge": "Solid",
+      "tier": 2,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Exploiting light-square weaknesses after 2...f6",
+      "moves": [
+        {
+          "san": "b4",
+          "comment": "Queenside expansion.",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "Central control.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bb2",
+          "comment": "Attacking e5.",
+          "tag": "theory"
+        },
+        {
+          "san": "f6",
+          "comment": "Defends e5 but weakens light squares around Black's king, especially e6 and g6.",
+          "tag": "theory"
+        },
+        {
+          "san": "e4",
+          "comment": "White shifts to kingside attack, exploiting light-square weaknesses created by f6.",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "After 2...f6, shift strategy from queenside to kingside attack targeting light squares."
+      ]
+    },
+    {
+      "title": "Schiffler-Sokolsky - 1...Nf6",
+      "badge": "Flexible",
+      "tier": 1,
+      "lineStrength": "practical",
+      "trainingPurpose": "Meeting Black's flexible knight development and central control",
+      "moves": [
+        {
+          "san": "b4",
+          "comment": "Queenside space.",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Flexible development controlling e4 and d5. Often transposes with d5.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bb2",
+          "comment": "Long diagonal fianchetto.",
+          "tag": "theory"
+        },
+        {
+          "san": "e6",
+          "comment": "Common follow-up preparing d5 and Bb4. Leads to Schiffler-Sokolsky structures.",
+          "tag": "theory"
+        },
+        {
+          "san": "b5",
+          "comment": "Advancing the pawn to gain more queenside space and avoid Bb4 pin issues.",
+          "tag": "key"
+        },
+        {
+          "san": "d5",
+          "comment": "Black stakes central claim.",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Solid setup preparing Nf3 and Be2. White has queenside space advantage.",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Often reached via 1.b4 d5 2.Bb2 Nf6 3.e3 e6 4.b5"
+      ],
+      "antiConfusionNotes": [
+        "After 1...Nf6 2.Bb2 e6, play 3.b5 to maintain queenside pressure and avoid tactical issues."
+      ]
+    },
+    {
+      "title": "Outflank Variation - 1...c6",
+      "badge": "Outflank",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Handling Black's immediate queenside pressure with c6 preparing Qb6 or a5",
+      "moves": [
+        {
+          "san": "b4",
+          "comment": "Queenside space grab.",
+          "tag": "core"
+        },
+        {
+          "san": "c6",
+          "comment": "Prepares Qb6 to attack b4 or a5 to challenge the pawn. Less ambitious than central play.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bb2",
+          "comment": "Developing as planned.",
+          "tag": "theory"
+        },
+        {
+          "san": "Qb6",
+          "comment": "Immediate pressure on b4.",
+          "tag": "theory"
+        },
+        {
+          "san": "a3",
+          "comment": "Defending b4 and preparing potential b5 advance.",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": []
+    },
+    {
+      "title": "Exchange Variation - Nf3 Development Line",
+      "badge": "Development",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Full development after the exchange with proper piece coordination",
+      "moves": [
+        {
+          "san": "b4",
+          "comment": "Queenside space.",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "Central claim.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bb2",
+          "comment": "Fianchetto attacking e5.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bxb4",
+          "comment": "Black accepts the exchange.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bxe5",
+          "comment": "Recapturing centrally.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Defends g7 and develops.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Developing knight.",
+          "tag": "plan"
+        },
+        {
+          "san": "O-O",
+          "comment": "Black castles kingside for safety.",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Solid preparation for Be2 and castling.",
+          "tag": "plan"
+        },
+        {
+          "san": "d5",
+          "comment": "Black establishes central presence.",
+          "tag": "theory"
+        },
+        {
+          "san": "Be2",
+          "comment": "Completing kingside development before castling.",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": []
+    },
+    {
+      "title": "1...e6 French-style Structure",
+      "badge": "French",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Facing Black's French-style setup with e6, d5, Nf6, and c5 plans",
+      "moves": [
+        {
+          "san": "b4",
+          "comment": "Queenside space.",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Flexible central pawn preparing d5, Nf6 and eventual c5. Less ambitious initially.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bb2",
+          "comment": "Fianchetto on long diagonal.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Natural development controlling center.",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Solid structure preparing Nf3 and Be2.",
+          "tag": "plan"
+        },
+        {
+          "san": "d5",
+          "comment": "Black builds pawn chain.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Developing toward kingside castle.",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Can lead to English Opening-style structures after c4"
+      ],
+      "antiConfusionNotes": []
+    },
+    {
+      "title": "Ware Defense Trap - 1...a5",
+      "badge": "Trap",
+      "tier": 3,
+      "lineStrength": "trap-only",
+      "trainingPurpose": "Punishing Black's premature queenside weakening with 1...a5",
+      "moves": [
+        {
+          "san": "b4",
+          "comment": "Queenside space.",
+          "tag": "core"
+        },
+        {
+          "san": "a5",
+          "comment": "Rare and aggressive but creates queenside weakness. Dubious attempt to challenge b4.",
+          "tag": "trap"
+        },
+        {
+          "san": "b5",
+          "comment": "Advancing pawn exploits Black's queenside weakness. White gains significant space advantage.",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "After 1...a5, immediately play 2.b5 to capitalize on Black's overextension."
+      ]
+    },
+    {
+      "title": "King's Indian-style Defense",
+      "badge": "KID",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Handling Black's King's Indian fianchetto setup with g6 and Bg7",
+      "moves": [
+        {
+          "san": "b4",
+          "comment": "Queenside space.",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Flexible development.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bb2",
+          "comment": "Fianchetto plan.",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "Black fianchettos dark-squared bishop in King's Indian style.",
+          "tag": "theory"
+        },
+        {
+          "san": "c4",
+          "comment": "White builds English Opening structure with queenside space. Prepare central control.",
+          "tag": "key"
+        },
+        {
+          "san": "Bg7",
+          "comment": "Completing fianchetto.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Developing naturally. Position resembles English Opening with advanced b-pawn.",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Transposes to English Opening structures. White's b4-pawn replaces typical b3 setup."
+      ],
+      "antiConfusionNotes": [
+        "Against KID setup, build with c4 and play on queenside while Black plays kingside."
+      ]
+    }
+  ]
+}

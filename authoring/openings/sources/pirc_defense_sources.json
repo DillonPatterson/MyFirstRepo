@@ -1,0 +1,61 @@
+{
+  "systemId": "pirc_defense",
+  "name": "Pirc Defense",
+  "sources": [
+    {
+      "title": "Pirc Defense - Chess.com Opening Guide",
+      "url": "https://www.chess.com/openings/Pirc-Defense",
+      "type": "website",
+      "notes": "Comprehensive coverage of main variations including Austrian Attack, Classical System, 150 Attack, and Byrne Variation with move orders"
+    },
+    {
+      "title": "Pirc Defence - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pirc_Defence",
+      "type": "website",
+      "notes": "Historical context, detailed theory on Austrian Attack, Classical System, 150 Attack origins, and third move alternatives including Czech Defence"
+    },
+    {
+      "title": "Pirc Defense Guide - 365Chess",
+      "url": "https://www.365chess.com/chess-openings/Pirc-Defense",
+      "type": "website",
+      "notes": "Move order sequences for all major variations with ECO codes and strategic descriptions"
+    },
+    {
+      "title": "Pirc Defense: Complete Guide for Black - TheChessWorld",
+      "url": "https://thechessworld.com/articles/openings/pirc-defense-complete-guide-for-black/",
+      "type": "article",
+      "notes": "Detailed coverage of Austrian Attack main lines, Classical System with ...c6, Fianchetto Variation, and practical examples from master games"
+    },
+    {
+      "title": "Pirc Defense (How To Play It, Attack It, And Counter It) - SimplifyChess",
+      "url": "https://simplifychess.com/pirc-defense/",
+      "type": "article",
+      "notes": "Strategic ideas for all four major variations including Austrian Attack, Classical, 150 Attack, and Byrne Variation with key planning concepts"
+    },
+    {
+      "title": "Pirc Defence, Austrian Attack - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pirc_Defence,_Austrian_Attack",
+      "type": "website",
+      "notes": "Detailed analysis of Austrian Attack strategy, historical games including Fischer-Spassky 1972 World Championship match"
+    },
+    {
+      "title": "Pirc Defense - How to Play (as White & Black) - Chessable Blog",
+      "url": "https://www.chessable.com/blog/pirc-defense/",
+      "type": "article",
+      "notes": "Strategic concepts for Black including pawn breaks ...e5 and ...c5, dark square strategy, and flexibility advantages"
+    }
+  ],
+  "generationNotes": [
+    "All 10 lines grounded in source material from Chess.com, Wikipedia, 365Chess, TheChessWorld, and SimplifyChess",
+    "Covered the three most critical White systems: Austrian Attack (most aggressive), Classical System (positional), and 150 Attack (dangerous queenside castle attack)",
+    "Included practical training branches for Czech Defense, Byrne Variation, Sveshnikov System, and anti-premature e5 push",
+    "Main strategic themes confirmed across sources: hypermodern control from distance, kingside fianchetto, counterattack with ...e5 or ...c5, queenside expansion against opposite-side castling",
+    "Move orders and continuation verified against multiple sources to ensure accuracy",
+    "Distinguished Pirc (2...Nf6) from Modern Defense (delayed ...Nf6) per source material",
+    "Included transposition notes for King's Indian and Sicilian Dragon where relevant per source documentation",
+    "Austrian Attack Weiss Variation (6.Bd3) and Dragon Formation (5...c5) both confirmed as critical lines",
+    "Classical System most popular responses: ...c6 preparing ...e5, and active ...Bg4 both documented",
+    "150 Attack response with ...c6 and ...b5 queenside expansion confirmed across sources",
+    "Anthropic web search tool used."
+  ]
+}

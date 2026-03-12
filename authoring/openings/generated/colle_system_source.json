@@ -1,0 +1,1015 @@
+{
+  "systemId": "colle_system",
+  "name": "Colle System",
+  "color": "white",
+  "priority": "medium",
+  "lines": [
+    {
+      "title": "Colle-Koltanowski Main Line",
+      "badge": "core",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Learn the standard setup and e4 break",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Begin with d4, controlling the center",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Black stakes a claim in the center",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop the knight to f3",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Black develops symmetrically",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Key move defining the Colle - supporting d4 and preparing Bd3",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Black plays a QGD-type setup",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Develop the light-squared bishop, aiming at h7",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Black challenges the center immediately",
+          "tag": "theory"
+        },
+        {
+          "san": "c3",
+          "comment": "The Colle triangle: c3-d4-e3 shores up the center",
+          "tag": "core"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Natural development",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd2",
+          "comment": "Prepare to support e4 with the knight",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Black develops, mirroring White's bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle kingside for safety",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "Black castles",
+          "tag": "theory"
+        },
+        {
+          "san": "dxc5",
+          "comment": "Deflect the bishop from d6 to prepare e4 or b4",
+          "tag": "plan"
+        },
+        {
+          "san": "Bxc5",
+          "comment": "Black recaptures",
+          "tag": "theory"
+        },
+        {
+          "san": "e4",
+          "comment": "The key central break, defended by Bd3, Nd2, and potentially Re1",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Play c3 only after Black plays ...c5 to control the center",
+        "The e4 break is White's main strategic goal in the Colle System"
+      ]
+    },
+    {
+      "title": "Colle-Zukertort System",
+      "badge": "practical",
+      "tier": 1,
+      "lineStrength": "practical",
+      "trainingPurpose": "Learn the b3/Bb2 fianchetto variation for kingside attack",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Start with d4",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Black controls the center",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop the knight",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Symmetrical development",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Colle setup",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Black prepares ...Bd6",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Develop the light-squared bishop",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Challenge the center",
+          "tag": "theory"
+        },
+        {
+          "san": "b3",
+          "comment": "Zukertort variation - fianchetto the dark-squared bishop instead of c3",
+          "tag": "key"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Natural development",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle kingside",
+          "tag": "core"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Black develops the bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "Bb2",
+          "comment": "Complete the fianchetto, aiming at the long diagonal",
+          "tag": "plan"
+        },
+        {
+          "san": "O-O",
+          "comment": "Black castles",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd2",
+          "comment": "Prepare Ne5 or support e4",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Can transpose to similar structures after various move orders"
+      ],
+      "antiConfusionNotes": [
+        "In Colle-Zukertort, play b3 instead of c3",
+        "Avoid dxc5 too early as it reduces control of e5"
+      ]
+    },
+    {
+      "title": "Anti-Colle: Early ...Bf5",
+      "badge": "anti-system",
+      "tier": 1,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Combat Black's attempt to develop the light-squared bishop outside the pawn chain",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Start with d4",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Black controls the center",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop the knight",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Symmetrical development",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "The Colle move",
+          "tag": "core"
+        },
+        {
+          "san": "Bf5",
+          "comment": "The Anti-Colle - developing the bishop outside the pawn chain before ...e6",
+          "tag": "key"
+        },
+        {
+          "san": "c4",
+          "comment": "Transition to a more active Queen's Gambit structure to challenge Black's setup",
+          "tag": "plan"
+        },
+        {
+          "san": "e6",
+          "comment": "Black supports d5",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc3",
+          "comment": "Develop and prepare cxd5",
+          "tag": "theory"
+        },
+        {
+          "san": "c6",
+          "comment": "Black supports d5 again",
+          "tag": "theory"
+        },
+        {
+          "san": "Qb3",
+          "comment": "Put pressure on b7 and d5",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "This transposes away from pure Colle territory into Queen's Gambit lines"
+      ],
+      "antiConfusionNotes": [
+        "Against ...Bf5, avoid the standard Colle setup - play c4 instead",
+        "White adapts the plan to fight for an edge"
+      ]
+    },
+    {
+      "title": "Main Line with ...Nbd7",
+      "badge": "practical",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Handle Black's alternative knight development on d7",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Begin the Colle",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Black controls the center",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop the knight",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Symmetrical development",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "The Colle move",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Black prepares ...Bd6",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Develop the light-squared bishop",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Challenge the center",
+          "tag": "theory"
+        },
+        {
+          "san": "c3",
+          "comment": "Shore up the center",
+          "tag": "core"
+        },
+        {
+          "san": "Nbd7",
+          "comment": "Black develops the knight to d7 instead of c6",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd2",
+          "comment": "Mirror knight development, preparing e4",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Black develops the bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle for safety",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "Black castles",
+          "tag": "theory"
+        },
+        {
+          "san": "Re1",
+          "comment": "Support the e4 break with the rook",
+          "tag": "plan"
+        },
+        {
+          "san": "Qc7",
+          "comment": "Black prepares counterplay",
+          "tag": "theory"
+        },
+        {
+          "san": "e4",
+          "comment": "The central break, now triple-supported",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "With ...Nbd7, Black's knight does not pressure d4 from c6",
+        "Re1 adds extra support for the e4 push"
+      ]
+    },
+    {
+      "title": "Greek Gift Sacrifice Pattern",
+      "badge": "tactic",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Learn the famous Bxh7+ sacrifice when conditions are right",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Begin the Colle",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Black controls the center",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop the knight",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Symmetrical development",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "The Colle move",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Black challenges early",
+          "tag": "theory"
+        },
+        {
+          "san": "c3",
+          "comment": "Support the center",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Black prepares development",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Aim at h7",
+          "tag": "core"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Black develops",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd2",
+          "comment": "Support e4",
+          "tag": "plan"
+        },
+        {
+          "san": "Nbd7",
+          "comment": "Black develops",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle kingside",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "Black castles - now both kings are on the kingside",
+          "tag": "theory"
+        },
+        {
+          "san": "Re1",
+          "comment": "Add support for e4",
+          "tag": "plan"
+        },
+        {
+          "san": "Re8",
+          "comment": "Black adds central pressure",
+          "tag": "theory"
+        },
+        {
+          "san": "e4",
+          "comment": "Central break",
+          "tag": "key"
+        },
+        {
+          "san": "dxe4",
+          "comment": "Black accepts the challenge",
+          "tag": "theory"
+        },
+        {
+          "san": "Nxe4",
+          "comment": "Recapture with the knight",
+          "tag": "plan"
+        },
+        {
+          "san": "Nxe4",
+          "comment": "Black trades knights",
+          "tag": "theory"
+        },
+        {
+          "san": "Bxe4",
+          "comment": "Recapture with the bishop, aiming at h7",
+          "tag": "plan"
+        },
+        {
+          "san": "cxd4",
+          "comment": "Black opens the center",
+          "tag": "theory"
+        },
+        {
+          "san": "Bxh7+",
+          "comment": "The Greek Gift - classic bishop sacrifice when the f6 knight is gone",
+          "tag": "trap"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "The Greek Gift works when Black's f6 knight is removed and the king is on g8",
+        "Look for this pattern when you have e4-e5 or the knight trade"
+      ]
+    },
+    {
+      "title": "e4-e5 Pawn Advance Theme",
+      "badge": "plan",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Learn to push e5 to displace the Nf6 and weaken h7",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Start with d4",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Black controls the center",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop the knight",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Symmetrical development",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "The Colle move",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Black prepares ...Bd6",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Develop the light-squared bishop",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Challenge the center",
+          "tag": "theory"
+        },
+        {
+          "san": "c3",
+          "comment": "Shore up the center",
+          "tag": "core"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Natural development",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd2",
+          "comment": "Prepare to support e4",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Black develops the bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle kingside",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "Black castles",
+          "tag": "theory"
+        },
+        {
+          "san": "dxc5",
+          "comment": "Deflect the bishop to prepare e4",
+          "tag": "plan"
+        },
+        {
+          "san": "Bxc5",
+          "comment": "Black recaptures",
+          "tag": "theory"
+        },
+        {
+          "san": "e4",
+          "comment": "Central break",
+          "tag": "key"
+        },
+        {
+          "san": "Qc7",
+          "comment": "Black prevents e5 and develops the queen",
+          "tag": "theory"
+        },
+        {
+          "san": "Qe2",
+          "comment": "Reinforce e4 and prepare e5",
+          "tag": "plan"
+        },
+        {
+          "san": "h6",
+          "comment": "Prophylactic move against e5-Ng5",
+          "tag": "theory"
+        },
+        {
+          "san": "e5",
+          "comment": "Push e5 to drive the knight and weaken h7",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "e5 is strong when you can follow with Ng5 or simply drive the Nf6",
+        "The e5 push weakens Black's control of h7"
+      ]
+    },
+    {
+      "title": "Queenside Expansion with b4",
+      "badge": "plan",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Learn the alternative plan of b4 queenside expansion",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Start with d4",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Black controls the center",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop the knight",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Symmetrical development",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "The Colle move",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Black prepares ...Bd6",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Develop the light-squared bishop",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Challenge the center",
+          "tag": "theory"
+        },
+        {
+          "san": "c3",
+          "comment": "Shore up the center",
+          "tag": "core"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Natural development",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd2",
+          "comment": "Prepare to support e4 or b4",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Black develops the bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle kingside",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "Black castles",
+          "tag": "theory"
+        },
+        {
+          "san": "dxc5",
+          "comment": "Deflect the bishop to prepare b4",
+          "tag": "plan"
+        },
+        {
+          "san": "Bxc5",
+          "comment": "Black recaptures",
+          "tag": "theory"
+        },
+        {
+          "san": "b4",
+          "comment": "Queenside expansion, gaining tempo on the bishop",
+          "tag": "key"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Bishop retreats",
+          "tag": "theory"
+        },
+        {
+          "san": "Bb2",
+          "comment": "Develop the dark-squared bishop on the long diagonal",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "b4 is a good alternative to e4, especially if you want queenside play",
+        "After dxc5 Bxc5, b4 gains tempo on the bishop"
+      ]
+    },
+    {
+      "title": "Colle vs ...Bg4 Development",
+      "badge": "sideline",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Handle Black's alternative light-squared bishop development to g4",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Start with d4",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Black controls the center",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop the knight",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Symmetrical development",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "The Colle move",
+          "tag": "core"
+        },
+        {
+          "san": "Bg4",
+          "comment": "Black develops the bishop to g4, pinning the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Continue development",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Black supports the center",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd2",
+          "comment": "Develop the knight",
+          "tag": "plan"
+        },
+        {
+          "san": "Nbd7",
+          "comment": "Black develops",
+          "tag": "theory"
+        },
+        {
+          "san": "c3",
+          "comment": "Form the Colle triangle",
+          "tag": "core"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Black develops the bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "Qe2",
+          "comment": "Prepare to castle and support e4; also unpins the knight",
+          "tag": "plan"
+        },
+        {
+          "san": "O-O",
+          "comment": "Black castles",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "White castles",
+          "tag": "core"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Against ...Bg4, continue with normal development",
+        "Qe2 supports e4 and unpins the Nf3"
+      ]
+    },
+    {
+      "title": "Trap: Double Attack on a8 and h7",
+      "badge": "trap",
+      "tier": 2,
+      "lineStrength": "trap-only",
+      "trainingPurpose": "Exploit Black's careless capture on e4 with the knight",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Start with d4",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Black controls the center",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop the knight",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Symmetrical development",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "The Colle move",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Black prepares ...Bd6",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Develop the light-squared bishop",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Challenge the center",
+          "tag": "theory"
+        },
+        {
+          "san": "c3",
+          "comment": "Shore up the center",
+          "tag": "core"
+        },
+        {
+          "san": "Nbd7",
+          "comment": "Black develops the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd2",
+          "comment": "Prepare to support e4",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Black develops the bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle kingside",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "Black castles",
+          "tag": "theory"
+        },
+        {
+          "san": "Qe2",
+          "comment": "Support e4 and set the trap",
+          "tag": "plan"
+        },
+        {
+          "san": "b6",
+          "comment": "Black prepares ...Bb7, but this move order is slow",
+          "tag": "theory"
+        },
+        {
+          "san": "e4",
+          "comment": "The central break",
+          "tag": "key"
+        },
+        {
+          "san": "dxe4",
+          "comment": "Black captures",
+          "tag": "theory"
+        },
+        {
+          "san": "Nxe4",
+          "comment": "Recapture with the knight",
+          "tag": "plan"
+        },
+        {
+          "san": "Nxe4",
+          "comment": "Blunder - Black captures with the knight",
+          "tag": "trap"
+        },
+        {
+          "san": "Qxe4",
+          "comment": "Double attack! White threatens Qxh7# and attacks the Ra8",
+          "tag": "trap"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "This trap works when Black has played ...b6 but not ...Bb7 yet",
+        "After Qxe4, Black cannot defend both h7 and the rook on a8"
+      ]
+    },
+    {
+      "title": "Flexible Move Order",
+      "badge": "practical",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Learn the flexible move order for the Colle setup",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Start with d4",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Black develops the knight first",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop the knight",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Black prepares ...d5",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "The Colle move, flexible and solid",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Black stakes a claim in the center",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Develop the light-squared bishop",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Challenge the center",
+          "tag": "theory"
+        },
+        {
+          "san": "c3",
+          "comment": "Form the Colle triangle",
+          "tag": "core"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Natural development",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd2",
+          "comment": "Develop the knight",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Black develops the bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle kingside",
+          "tag": "core"
+        }
+      ],
+      "transpositionNotes": [
+        "This move order can transpose to standard Colle positions",
+        "Useful when Black starts with 1...Nf6 instead of 1...d5"
+      ],
+      "antiConfusionNotes": [
+        "The Colle setup (d4, Nf3, e3, Bd3, c3, Nbd2, O-O) can be reached in many move orders",
+        "Flexibility is one of the Colle System's main advantages"
+      ]
+    }
+  ]
+}

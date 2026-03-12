@@ -1,0 +1,923 @@
+{
+  "systemId": "benoni_defense",
+  "name": "Benoni Defense",
+  "color": "black",
+  "priority": "medium",
+  "lines": [
+    {
+      "title": "Modern Benoni - Classical Main Line",
+      "badge": "Main Line",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Learn the fundamental Modern Benoni structure with ...e6 exchange and typical fianchetto development, creating queenside pawn majority and central pressure",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Develop knight and prepare ...c5",
+          "tag": "core"
+        },
+        {
+          "san": "c4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Strike at White's center immediately",
+          "tag": "theory"
+        },
+        {
+          "san": "d5",
+          "comment": "White gains space",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Challenge the pawn chain - Modern Benoni starts",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "exd5",
+          "comment": "Trade e-pawn for d-pawn, create queenside majority",
+          "tag": "plan"
+        },
+        {
+          "san": "cxd5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d6",
+          "comment": "Prevent d6 advance and prepare fianchetto",
+          "tag": "plan"
+        },
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "g6",
+          "comment": "Fianchetto the king's bishop on the long diagonal",
+          "tag": "key"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bg7",
+          "comment": "The soul of Black's position - active dark-squared bishop",
+          "tag": "concept"
+        },
+        {
+          "san": "Be2",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle into safety",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Re8",
+          "comment": "Pressure the e4-pawn and control the semi-open e-file",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Can transpose from King's Indian Defense if Black plays ...c5 followed by ...e6 and ...exd5"
+      ],
+      "antiConfusionNotes": [
+        "Playing ...e6 before White plays e4 is critical to avoid White recapturing exd5, which denies Black the queenside pawn majority"
+      ]
+    },
+    {
+      "title": "Modern Benoni - Taimanov Attack Defense",
+      "badge": "Critical",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Defend against White's most dangerous weapon - the Taimanov Bb5+ which caused theoretical crisis in the 1980s. Black must retreat the knight to d7",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "exd5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "cxd5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "f4",
+          "comment": "White stakes out space and threatens e5",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bb5+",
+          "comment": "Taimanov Attack - most critical test of Modern Benoni",
+          "tag": "key"
+        },
+        {
+          "san": "Nfd7",
+          "comment": "Only move! 8...Bd7 or 8...Nbd7 allow 9.e5 with advantage",
+          "tag": "theory"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Do NOT play 8...Bd7 or 8...Nbd7 - both allow 9.e5! winning material as the Nf6 cannot retreat to d7",
+        "This variation caused many GMs to abandon the Benoni in the 1980s-90s"
+      ]
+    },
+    {
+      "title": "Modern Benoni - Fianchetto Variation",
+      "badge": "Positional",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Handle White's solid fianchetto setup where White avoids giving Black a central e4 target. More positional, less forcing than main lines",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "exd5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "cxd5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf3",
+          "comment": "White develops without e4, denying target",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "g3",
+          "comment": "Fianchetto variation - more positional approach",
+          "tag": "plan"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bg2",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Re8",
+          "comment": "Active piece play compensates for White's solid setup",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Can arise from Catalan move order: 1.d4 Nf6 2.c4 e6 3.g3 c5 4.d5 exd5 5.cxd5 d6"
+      ],
+      "antiConfusionNotes": [
+        "Without e4 on the board, Black should be patient and not rush ...a6 and ...b5"
+      ]
+    },
+    {
+      "title": "Modern Benoni - Bf4 System",
+      "badge": "Practical",
+      "tier": 1,
+      "lineStrength": "practical",
+      "trainingPurpose": "Counter White's Bf4 system which puts early pressure on d6. Black plays ...a6 first to avoid Qa4+ tactics",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "exd5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "cxd5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bf4",
+          "comment": "White develops and pressures d6 immediately",
+          "tag": "theory"
+        },
+        {
+          "san": "a6",
+          "comment": "Most precise - prevents Qa4+ tactics",
+          "tag": "key"
+        },
+        {
+          "san": "a4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "Black develops normally with adequate counterplay",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "After 7.Bf4 Bg7? 8.Qa4+ Bd7 9.Qb3 is favorable for White, attacking b7 and d6",
+        "Playing 7...a6 first is the modern approach"
+      ]
+    },
+    {
+      "title": "Czech Benoni - Solid Alternative",
+      "badge": "Solid",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Learn the Czech (Hromadka) Benoni with ...e5, blocking the center. More solid and positional than Modern Benoni, with slower play",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "Czech Benoni - block the center for slower play",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d6",
+          "comment": "Support e5 and prepare development",
+          "tag": "plan"
+        },
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "g6",
+          "comment": "Fianchetto remains strong plan",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle and prepare ...f5 or ...b5 breaks",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Can transpose from King's Indian Defense pawn structures",
+        "More solid than Modern Benoni but also more passive"
+      ],
+      "antiConfusionNotes": [
+        "White should NOT capture en passant after 3...e5 as it gives Black a nice center",
+        "Black's bishop on e7 or g7 - both setups are viable here"
+      ]
+    },
+    {
+      "title": "Old Benoni Defense",
+      "badge": "Classical",
+      "tier": 2,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Handle the Old Benoni (1.d4 c5) - less sound but easier to learn and good for surprise value at club level",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Old Benoni - immediate challenge without ...Nf6",
+          "tag": "theory"
+        },
+        {
+          "san": "d5",
+          "comment": "White gains space (2.dxc5 e6 gives nothing)",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Develop knight",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d6",
+          "comment": "Support the center",
+          "tag": "plan"
+        },
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "g6",
+          "comment": "Prepare fianchetto",
+          "tag": "plan"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bg7",
+          "comment": "Complete fianchetto",
+          "tag": "core"
+        }
+      ],
+      "transpositionNotes": [
+        "After 2.d5 Black still has transposition options to Czech or Modern Benoni"
+      ],
+      "antiConfusionNotes": [
+        "Not as common as Modern Benoni - players prefer developing Nf6 before ...c5",
+        "Main difference from Modern: e-pawn stays on e7 instead of being traded"
+      ]
+    },
+    {
+      "title": "Snake Benoni - Surprise Weapon",
+      "badge": "Tricky",
+      "tier": 2,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Learn the Snake Benoni with ...Bd6 instead of fianchetto - bishop can maneuver to e5 or c7-a5 for kingside pressure",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "exd5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "cxd5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Snake Benoni - bishop controls e5 from d6",
+          "tag": "theory"
+        },
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bc7",
+          "comment": "Maneuver toward a5 via c7 is most popular plan",
+          "tag": "plan"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d6",
+          "comment": "Support the center and prepare castling",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Invented by Rolf Olav Martens in 1982, named for the sinuous bishop movement"
+      ],
+      "antiConfusionNotes": [
+        "Less common than fianchetto setup but serves as a surprise weapon",
+        "Bishop can go Bd6-c7-a5 or sometimes to e5"
+      ]
+    },
+    {
+      "title": "Avoiding Benoni with 3.Nf3 - Nimzo Transposition",
+      "badge": "Flexible",
+      "tier": 1,
+      "lineStrength": "practical",
+      "trainingPurpose": "Handle White's 3.Nf3 which avoids sharp Benoni theory. Black can transpose to Nimzo-Indian or enter a favorable Benoni without Taimanov",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Play ...e6 first to threaten Nimzo-Indian",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "White develops early to avoid sharp theory",
+          "tag": "theory"
+        },
+        {
+          "san": "c5",
+          "comment": "Now play ...c5, avoiding Taimanov and Modern Main Line",
+          "tag": "key"
+        },
+        {
+          "san": "d5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "exd5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "cxd5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d6",
+          "comment": "Enter Benoni structure with White's knight on f3",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "This move order was preferred by Topalov and many GMs after the Taimanov crisis",
+        "If White plays 3.Nc3 instead of 3.Nf3, Black can play 3...Bb4 for Nimzo-Indian"
+      ],
+      "antiConfusionNotes": [
+        "Playing 2...e6 3.Nf3 c5 rules out the dangerous Taimanov Attack (which requires f4)",
+        "Also avoids the Modern Main Line - a key practical move order"
+      ]
+    },
+    {
+      "title": "Modern Benoni - Classical Nd2 System",
+      "badge": "Main System",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Handle White's Nd2 maneuver planning Nc4 to pressure d6. Black counters with ...Nbd7 and ...Nb6 to challenge the c4 knight",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "exd5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "cxd5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Be2",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "a6",
+          "comment": "Prepare ...b5 queenside expansion",
+          "tag": "plan"
+        },
+        {
+          "san": "a4",
+          "comment": "Prevent ...b5",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg4",
+          "comment": "Attack the knight to provoke exchanges",
+          "tag": "plan"
+        },
+        {
+          "san": "Nd2",
+          "comment": "Knight heads to c4 to pressure d6",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd7",
+          "comment": "Counter with ...Nbd7-b6 to challenge Nc4",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "In Benoni positions, Nd2 is almost always well met by ...Nbd7 planning ...Nb6",
+        "The knight on f6 supports the e4-pawn and can reroute if needed"
+      ]
+    },
+    {
+      "title": "Jobava's Benoni - 3...g6 Move Order",
+      "badge": "Modern",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Learn Jobava's flexible 3...g6 move order, delaying ...e6 to avoid heavy theory while maintaining dynamic potential",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "g6",
+          "comment": "Jobava's move order - delay ...e6 commitment",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d6",
+          "comment": "Complete setup",
+          "tag": "plan"
+        },
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "Transpose to Benoni structures based on position",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "By playing 3...g6 instead of 3...e6, Black avoids committing early and sidesteps the most forcing theoretical lines",
+        "Can transpose to Modern Benoni with later ...e6 if needed"
+      ],
+      "antiConfusionNotes": [
+        "This flexible move order reduces memorization burden - ideas matter more than exact sequences",
+        "Favored by GM Jobava as a practical repertoire weapon"
+      ]
+    }
+  ]
+}

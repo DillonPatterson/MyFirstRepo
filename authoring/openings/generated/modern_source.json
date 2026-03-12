@@ -1,0 +1,696 @@
+{
+  "systemId": "modern",
+  "name": "Modern Defense",
+  "color": "black",
+  "priority": "medium",
+  "lines": [
+    {
+      "title": "Main Line: 150 Attack with ...a6",
+      "badge": "Core",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Black's most flexible main line against White's aggressive 150 Attack setup, preparing queenside expansion while delaying committal moves",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "White claims the center",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "Modern Defense: fianchetto the dark-squared bishop",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "White establishes full center control",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "Completing the fianchetto, pressure on the long diagonal",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "Most popular, developing and defending e4",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "Solidifying, preparing counterplay with ...e5 or ...c5",
+          "tag": "core"
+        },
+        {
+          "san": "Be3",
+          "comment": "150 Attack: preparing Qd2 and long castle with kingside assault",
+          "tag": "key"
+        },
+        {
+          "san": "a6",
+          "comment": "Flexible waiting move, prepares ...b5 queenside expansion",
+          "tag": "plan"
+        },
+        {
+          "san": "Qd2",
+          "comment": "Continuing the 150 plan",
+          "tag": "theory"
+        },
+        {
+          "san": "b5",
+          "comment": "Counterattacking on the queenside before White castles long",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Can transpose to Pirc Defense if ...Nf6 is played early"
+      ],
+      "antiConfusionNotes": [
+        "Delay ...Nf6 to avoid e4-e5 push; ...a6 and ...b5 are thematic"
+      ]
+    },
+    {
+      "title": "Standard Line: 4.f4 with ...a6",
+      "badge": "Main",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Handling White's Pseudo-Austrian Attack while staying in Modern territory without transposing to Pirc",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "f4",
+          "comment": "Pseudo-Austrian: aggressive, preparing e5 advance",
+          "tag": "key"
+        },
+        {
+          "san": "a6",
+          "comment": "Staying flexible, avoiding ...Nf6 which transposes to Pirc",
+          "tag": "plan"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Natural development",
+          "tag": "theory"
+        },
+        {
+          "san": "b5",
+          "comment": "Queenside counterplay before White consolidates",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Supporting the center",
+          "tag": "theory"
+        },
+        {
+          "san": "Nd7",
+          "comment": "Flexible knight placement, prepares ...c5 strike",
+          "tag": "concept"
+        },
+        {
+          "san": "e5",
+          "comment": "White pushes forward",
+          "tag": "theory"
+        },
+        {
+          "san": "c5",
+          "comment": "Classic counterstrike against White's center",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "4...a6 keeps the Modern character; 4...Nf6 transposes to Pirc"
+      ]
+    },
+    {
+      "title": "Averbakh System: 3.c4 d6 4.Nc3 e5",
+      "badge": "KID-like",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Black's best response to White's space-grabbing Averbakh System, avoiding King's Indian transpositions",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c4",
+          "comment": "Averbakh System: maximum center occupation",
+          "tag": "key"
+        },
+        {
+          "san": "d6",
+          "comment": "Solid central anchor",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "e5",
+          "comment": "Best move to avoid transpositions and equalize",
+          "tag": "key"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Defending d4",
+          "tag": "theory"
+        },
+        {
+          "san": "Nd7",
+          "comment": "Flexible development, prepares piece coordination",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "4...Nf6 transposes to King's Indian; 4...e5 keeps Modern character"
+      ],
+      "antiConfusionNotes": [
+        "Avoid 4...Nf6 if you want to stay in Modern theory"
+      ]
+    },
+    {
+      "title": "150 Attack: 5...b5 6.f3 mainline",
+      "badge": "Sharp",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Critical continuation when White plays f3 to stabilize the center after 150 Attack setup",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Be3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "a6",
+          "comment": "",
+          "tag": "plan"
+        },
+        {
+          "san": "Qd2",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "b5",
+          "comment": "",
+          "tag": "plan"
+        },
+        {
+          "san": "f3",
+          "comment": "Most popular: stabilizing center, preparing kingside storm",
+          "tag": "key"
+        },
+        {
+          "san": "Nd7",
+          "comment": "Continuing development",
+          "tag": "plan"
+        },
+        {
+          "san": "h4",
+          "comment": "Aggressive pawn storm begins",
+          "tag": "theory"
+        },
+        {
+          "san": "h5",
+          "comment": "Stopping h5 advance in its tracks",
+          "tag": "rule"
+        },
+        {
+          "san": "Nh3",
+          "comment": "Knight to the rim aims for g5",
+          "tag": "theory"
+        },
+        {
+          "san": "Bb7",
+          "comment": "Developing the light-squared bishop, preparing ...c5",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "After White's h4, meet it with ...h5 to stop the pawn storm"
+      ]
+    },
+    {
+      "title": "Against 3.Nf3",
+      "badge": "Flexible",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Handling White's quiet development, attacking the center quickly with ...e5",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Logical developing move, different from 3.Nc3",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Activating queenside knight, supporting ...e5",
+          "tag": "plan"
+        },
+        {
+          "san": "Be2",
+          "comment": "Solid development",
+          "tag": "theory"
+        },
+        {
+          "san": "e5",
+          "comment": "Thematic break to challenge White's center",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [
+        "This often transposes to Pirc if Black plays ...Nf6 early"
+      ],
+      "antiConfusionNotes": []
+    },
+    {
+      "title": "Against 3.c3",
+      "badge": "Solid",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Countering White's attempt to blunt the g7-bishop with c3 support for d4",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c3",
+          "comment": "Supporting d4, blunting the g7-bishop diagonal",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Developing with tempo on d4",
+          "tag": "plan"
+        },
+        {
+          "san": "Be2",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "e5",
+          "comment": "Don't let White consolidate the blockade",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Attack center quickly with ...e5 to prevent White's consolidation"
+      ]
+    },
+    {
+      "title": "Pterodactyl Variation: 3...c5",
+      "badge": "Ambitious",
+      "tier": 3,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Immediate central counter, similar to Accelerated Dragon, but requires precision",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "c5",
+          "comment": "Pterodactyl: immediate strike, not very common",
+          "tag": "concept"
+        },
+        {
+          "san": "d5",
+          "comment": "Critical response, gaining space",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "Benoni-like structure emerges",
+          "tag": "plan"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Developing, preparing ...0-0",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Transposes to Benoni Defense structures after 4.d5"
+      ],
+      "antiConfusionNotes": [
+        "Not recommended for players unfamiliar with Benoni structures"
+      ]
+    },
+    {
+      "title": "Against Bobby Fischer's 3.h4",
+      "badge": "Anti-Modern",
+      "tier": 3,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Defending against Fischer's aggressive anti-hypermodern idea to pry open the kingside",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "h4",
+          "comment": "Fischer's aggressive try, planning h5 to crack the kingside",
+          "tag": "key"
+        },
+        {
+          "san": "d6",
+          "comment": "Solid response",
+          "tag": "core"
+        },
+        {
+          "san": "h5",
+          "comment": "White continues the plan",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Developing, ready to castle after ...0-0",
+          "tag": "plan"
+        },
+        {
+          "san": "hxg6",
+          "comment": "Opening the h-file",
+          "tag": "theory"
+        },
+        {
+          "san": "hxg6",
+          "comment": "Recapturing, keeping structure sound",
+          "tag": "rule"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Don't panic when White plays h4-h5; solidify and castle"
+      ]
+    },
+    {
+      "title": "Gurgenidze Variation: 3.Nc3 c6 4.f4 d5",
+      "badge": "Counter-gambit",
+      "tier": 3,
+      "lineStrength": "practical",
+      "trainingPurpose": "Sharp counterpunching line when White plays 4.f4 after 3...c6",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "c6",
+          "comment": "Preparing queenside expansion or ...d5 counterblow",
+          "tag": "plan"
+        },
+        {
+          "san": "f4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d5",
+          "comment": "Gurgenidze: immediate central strike",
+          "tag": "key"
+        },
+        {
+          "san": "e5",
+          "comment": "White maintains tension",
+          "tag": "theory"
+        },
+        {
+          "san": "h5",
+          "comment": "Stopping White's kingside expansion",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Sharp line requiring accurate play; know your tactics"
+      ]
+    },
+    {
+      "title": "Norwegian Defense Sideline: 2...Nf6 3.e5",
+      "badge": "Offbeat",
+      "tier": 3,
+      "lineStrength": "dubious",
+      "trainingPurpose": "Handling rare early ...Nf6 that allows White's e5; useful to know but not recommended as main repertoire",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Early knight development: Norwegian Defense territory",
+          "tag": "concept"
+        },
+        {
+          "san": "e5",
+          "comment": "White gains space",
+          "tag": "theory"
+        },
+        {
+          "san": "Nh5",
+          "comment": "Knight retreat to h5, the cork-screw maneuver",
+          "tag": "plan"
+        },
+        {
+          "san": "Be2",
+          "comment": "Developing solidly",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "Challenging the center",
+          "tag": "plan"
+        },
+        {
+          "san": "exd6",
+          "comment": "Accepting the pawn sacrifice",
+          "tag": "theory"
+        },
+        {
+          "san": "exd6",
+          "comment": "Recapturing, opening e-file for play",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Distinct from Modern; rare in practice"
+      ],
+      "antiConfusionNotes": [
+        "If playing 2...Nf6, be prepared for e5; better to delay ...Nf6"
+      ]
+    }
+  ]
+}

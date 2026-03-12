@@ -1,0 +1,67 @@
+{
+  "systemId": "philidor_defense",
+  "name": "Philidor Defense",
+  "sources": [
+    {
+      "title": "Philidor Defence - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Philidor_Defence",
+      "type": "article",
+      "notes": "Comprehensive encyclopedia coverage of all major variations, historical context, and modern assessment"
+    },
+    {
+      "title": "Philidor Defense - Chess.com",
+      "url": "https://www.chess.com/openings/Philidor-Defense",
+      "type": "article",
+      "notes": "Practical overview of main lines, Exchange and Hanham variations, move order considerations"
+    },
+    {
+      "title": "Philidor Defense Guide - 365Chess",
+      "url": "https://www.365chess.com/chess-openings/Philidor-Defense",
+      "type": "article",
+      "notes": "Detailed variation listing including Antoshin, Hanham, Larsen, Nimzowitsch lines"
+    },
+    {
+      "title": "Philidor Defense Complete Guide - TheChessWorld",
+      "url": "https://thechessworld.com/articles/openings/philidor-defense-complete-guide/",
+      "type": "article",
+      "notes": "Practical plans, typical pawn breaks (d6-d5), piece placement schemes"
+    },
+    {
+      "title": "Chess Opening Basics: The Philidor Defense - Chessable",
+      "url": "https://www.chessable.com/blog/chess-opening-basics-the-philidor-defense/",
+      "type": "article",
+      "notes": "Move order issues, modern 1.e4 d6 approach, f7 weakness warnings"
+    },
+    {
+      "title": "Philidor Defense - Play the Antoshin Variation - Modern Chess",
+      "url": "https://www.modern-chess.com/philidor-defence-play-the-antoshin-variation-236",
+      "type": "study",
+      "notes": "Detailed Antoshin theory including 6.Bf4, 6.Be2 main lines, typical plans and maneuvers"
+    },
+    {
+      "title": "Philidor Defense: How You Should Play It - Pawnbreak",
+      "url": "https://pawnbreak.com/how-you-should-play-the-philidor-defense/",
+      "type": "article",
+      "notes": "Hanham variation difficulties, modern Pirc move order advantages, Larsen variation assessment"
+    },
+    {
+      "title": "Lessons in Philidor's Defence - Exeter Chess Club",
+      "url": "https://exeterchessclub.org.uk/content/lessons-philidors-defence",
+      "type": "article",
+      "notes": "Tactical patterns, Antoshin and Counter-Gambit lines, Opera Game trap analysis"
+    }
+  ],
+  "generationNotes": [
+    "Created 10 practical training lines covering Exchange/Antoshin (main), Hanham variations, Nimzowitsch critical line, Larsen sideline, Philidor Countergambit (dubious), Steinitz/Italian setup, Legal's Mate trap awareness, and modern Pirc move order",
+    "All lines grounded in reputable sources: Wikipedia, Chess.com, 365Chess, TheChessWorld, Chessable, Modern Chess database, and instructional articles",
+    "Emphasized practical training value over encyclopedic coverage: included move order tricks, trap awareness, and common confusions",
+    "Marked dubious lines (3...f5 Countergambit) honestly per instructions",
+    "Highlighted that 3...Bg4?? is the Opera Game trap to avoid",
+    "Noted that f7 is a persistent tactical weakness in the Philidor",
+    "Included modern move order via 1.e4 d6 to avoid some critical White tries",
+    "Balanced coverage: 1 main line (Antoshin), 3 tier-1 practical lines (Antoshin 6.Be2, Improved Hanham, Nimzowitsch critical), 4 tier-2 sidelines, 2 tier-3 trap/dubious awareness lines",
+    "All variations supported by search results with concrete move sequences and strategic themes",
+    "Sources generally agree: Philidor is solid but passive, Exchange/Antoshin most common, Hanham hard to reach by force, 3...Nf6 4.dxe5 is critical test, modern 1...d6 move order gaining popularity",
+    "Anthropic web search tool used."
+  ]
+}

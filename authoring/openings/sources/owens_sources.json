@@ -1,0 +1,60 @@
+{
+  "systemId": "owens",
+  "name": "Owen's Defense",
+  "sources": [
+    {
+      "title": "Owen's Defence - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Owen's_Defence",
+      "type": "website",
+      "notes": "Primary reference for historical main lines, GM quotes from Christian Bauer, variations 3.Bd3 and 3.Nc3, Greco's trap, and references to MCO-15 evaluations"
+    },
+    {
+      "title": "Owen's Defense: Complete Guide - TheChessWorld",
+      "url": "https://thechessworld.com/articles/openings/owens-defense-complete-guide/",
+      "type": "article",
+      "notes": "Detailed practical lines including English Defense transpositions, Carlsen vs Eljanov game, move order 1.e4 e6 2.d4 b6, and specific continuations after 5.c3"
+    },
+    {
+      "title": "Owen's Defense: How to Play, Attack & Counter - Chessable",
+      "url": "https://www.chessable.com/blog/owens-defense/",
+      "type": "article",
+      "notes": "Practical explanations of 3.Nc3 and 3.Bd3 lines, Nimzo-Indian comparisons, and strategic explanations for typical plans"
+    },
+    {
+      "title": "Owen's Defense Guide - 365Chess",
+      "url": "https://www.365chess.com/chess-openings/Owens-Defense",
+      "type": "website",
+      "notes": "Modern usage by Magnus Carlsen and Hikaru Nakamura in rapid/blitz, general opening characteristics"
+    },
+    {
+      "title": "10 Reasons to Play Owen's Defense - TheChessWorld",
+      "url": "https://thechessworld.com/articles/openings/10-reasons-to-play-owens-defense/",
+      "type": "article",
+      "notes": "GM practitioners including Miles, Larsen, Carlsen, Nakamura, Nepomniachtchi; transpositions to English Defense and French structures"
+    },
+    {
+      "title": "Chess Opening Theory/1. e4/1...b6 - Wikibooks",
+      "url": "https://en.m.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...b6",
+      "type": "website",
+      "notes": "Basic move order and transposition information"
+    },
+    {
+      "title": "French Defence - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/French_Defence",
+      "type": "website",
+      "notes": "Transposition notes mentioning 2...b6 can reach Owen's Defense"
+    }
+  ],
+  "generationNotes": [
+    "Owen's Defense theory is less developed than mainstream openings, making source verification critical",
+    "Lines prioritize practical play over theoretical perfection, as recommended by GM Christian Bauer",
+    "Included the Greco trap (3...f5) as a trap-only line to teach what NOT to do",
+    "Balanced coverage between main lines (3.Bd3 and 3.Nc3), French transpositions, and flexible systems",
+    "Emphasized modern approaches (4...d5 over 4...c5) per IM Lawrence Trent's recommendations",
+    "Included Carlsen vs Eljanov game reference for practical high-level example",
+    "Hippopotamus transposition included as it was used by Spassky in World Championship play",
+    "All move sequences verified against multiple sources; avoided speculation beyond source support",
+    "Target of 10 lines met with mix of core, practical, sideline, and trap-aware training branches",
+    "Anthropic web search tool used."
+  ]
+}

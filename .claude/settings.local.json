@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep:*)",
+      "Bash(sed -n '525,535p' \"C:\\\\Users\\\\dillo\\\\Desktop\\\\ClaudeUpToDate\\\\Ver2\\\\Ver3\\\\New folder\\\\gpt\\\\app.js\"\nsed -n '600,615p' \"C:\\\\Users\\\\dillo\\\\Desktop\\\\ClaudeUpToDate\\\\Ver2\\\\Ver3\\\\New folder\\\\gpt\\\\app.js\")"
+    ]
+  }
+}

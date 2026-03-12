@@ -1,0 +1,832 @@
+{
+  "systemId": "alekhine",
+  "name": "Alekhine Defense",
+  "color": "black",
+  "priority": "medium",
+  "lines": [
+    {
+      "title": "Modern Variation - Main Line with Bg4",
+      "badge": "Most Common",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Learn Black's most popular response in the Modern Variation, pinning White's knight to undermine e5",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "White opens with the king's pawn",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Alekhine Defense: attacking e4 immediately, provoking White's center",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "White chases the knight and gains space",
+          "tag": "theory"
+        },
+        {
+          "san": "Nd5",
+          "comment": "Knight retreats to central square, inviting further pawn advances",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "White builds a strong pawn center",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "Challenging the e5 pawn immediately",
+          "tag": "core"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Modern Variation: White develops instead of pushing more pawns",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg4",
+          "comment": "Pinning the knight that defends e5, Black's key thematic move",
+          "tag": "key"
+        },
+        {
+          "san": "Be2",
+          "comment": "White unpins the knight calmly",
+          "tag": "theory"
+        },
+        {
+          "san": "e6",
+          "comment": "Solidifying the knight and preparing piece development",
+          "tag": "plan"
+        },
+        {
+          "san": "O-O",
+          "comment": "White castles kingside for safety",
+          "tag": "theory"
+        },
+        {
+          "san": "Be7",
+          "comment": "Black develops and prepares to castle",
+          "tag": "plan"
+        },
+        {
+          "san": "c4",
+          "comment": "White expands in the center, forcing the knight to move again",
+          "tag": "concept"
+        },
+        {
+          "san": "Nb6",
+          "comment": "Knight retreats to a safe square, eyeing d5 and c4",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "After 4.Nf3, 4...Bg4 is more popular than 4...g6, though both are fully playable"
+      ]
+    },
+    {
+      "title": "Modern Variation - Alburt (Fianchetto) System",
+      "badge": "Flexible",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Fianchetto the bishop to pressure e5 from the long diagonal, a flexible and solid setup",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "White opens with the king's pawn",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Alekhine Defense begins",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "White chases the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Nd5",
+          "comment": "Knight to the center",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "White consolidates the center",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "Black immediately challenges e5",
+          "tag": "core"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Modern Variation",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "Alburt Variation: preparing to fianchetto the dark-squared bishop",
+          "tag": "key"
+        },
+        {
+          "san": "Bc4",
+          "comment": "White develops actively, targeting the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Nb6",
+          "comment": "Knight moves away from the bishop's attack",
+          "tag": "plan"
+        },
+        {
+          "san": "Bb3",
+          "comment": "Bishop retreats but stays active",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "Fianchetto complete, bishop pressures the center and e5",
+          "tag": "key"
+        },
+        {
+          "san": "O-O",
+          "comment": "White castles",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Black castles, ready to challenge White's center with ...dxe5 or ...f6",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "The fianchetto setup is named after GM Lev Alburt who championed it throughout his career"
+      ]
+    },
+    {
+      "title": "Modern Variation - Larsen Variation",
+      "badge": "Dynamic",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Immediately capture on e5 for a simplified but active position with piece play",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "White opens",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Alekhine Defense",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "White advances",
+          "tag": "theory"
+        },
+        {
+          "san": "Nd5",
+          "comment": "Knight centralizes",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "White builds center",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "Challenging e5",
+          "tag": "core"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Modern Variation",
+          "tag": "theory"
+        },
+        {
+          "san": "dxe5",
+          "comment": "Larsen Variation: Black captures immediately, simplifying",
+          "tag": "key"
+        },
+        {
+          "san": "Nxe5",
+          "comment": "White recaptures with the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "Preparing fianchetto; Black aims for active piece play",
+          "tag": "plan"
+        },
+        {
+          "san": "Bc4",
+          "comment": "White develops and attacks the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Nb6",
+          "comment": "Knight retreats but stays centralized",
+          "tag": "plan"
+        },
+        {
+          "san": "Bb3",
+          "comment": "Bishop maintains pressure",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "Fianchetto complete, dynamic piece play with simplified center",
+          "tag": "concept"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Don't confuse this with declining to take on e5 - the immediate capture is Larsen's idea"
+      ]
+    },
+    {
+      "title": "Four Pawns Attack - Main Line with dxe5",
+      "badge": "Critical Test",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Face White's most aggressive setup; learn to undermine the massive pawn center",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "White opens",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Alekhine Defense",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "White attacks the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Nd5",
+          "comment": "Knight to d5",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "White builds the center",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "Black challenges immediately",
+          "tag": "core"
+        },
+        {
+          "san": "c4",
+          "comment": "White chases the knight again",
+          "tag": "theory"
+        },
+        {
+          "san": "Nb6",
+          "comment": "Knight retreats to b6",
+          "tag": "core"
+        },
+        {
+          "san": "f4",
+          "comment": "Four Pawns Attack! White establishes a massive but overextended center",
+          "tag": "key"
+        },
+        {
+          "san": "dxe5",
+          "comment": "Black strikes at the center immediately, the main continuation",
+          "tag": "core"
+        },
+        {
+          "san": "fxe5",
+          "comment": "White recaptures, maintaining the pawn mass",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Developing with tempo, preparing to attack d4",
+          "tag": "plan"
+        },
+        {
+          "san": "Be3",
+          "comment": "White develops and defends c4 and d4",
+          "tag": "theory"
+        },
+        {
+          "san": "Bf5",
+          "comment": "Active bishop development, eyeing the weak e5 pawn",
+          "tag": "key"
+        },
+        {
+          "san": "Nc3",
+          "comment": "White develops",
+          "tag": "theory"
+        },
+        {
+          "san": "e6",
+          "comment": "Solid pawn structure, preparing to castle queenside and attack",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "The Four Pawns Attack is the critical test of the entire Alekhine Defense - if White had a clear advantage here, the opening would be dubious"
+      ]
+    },
+    {
+      "title": "Four Pawns Attack - Trifunovic Variation",
+      "badge": "Sharp",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Deploy 5...Bf5 before capturing on e5, keeping more tension and scoring well in practice",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "White opens",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Alekhine Defense",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "White chases the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Nd5",
+          "comment": "Knight centralizes",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "White builds center",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "Black challenges e5",
+          "tag": "core"
+        },
+        {
+          "san": "c4",
+          "comment": "White attacks the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Nb6",
+          "comment": "Knight retreats",
+          "tag": "core"
+        },
+        {
+          "san": "f4",
+          "comment": "Four Pawns Attack",
+          "tag": "key"
+        },
+        {
+          "san": "Bf5",
+          "comment": "Trifunovic Variation: developing the bishop actively before taking on e5",
+          "tag": "key"
+        },
+        {
+          "san": "Nc3",
+          "comment": "White develops, defending e5",
+          "tag": "theory"
+        },
+        {
+          "san": "e6",
+          "comment": "Solid setup, Black will capture on e5 at the right moment",
+          "tag": "plan"
+        },
+        {
+          "san": "Nf3",
+          "comment": "White completes development",
+          "tag": "theory"
+        },
+        {
+          "san": "Be7",
+          "comment": "Bishop develops, preparing to castle and then strike the center",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "5...Bf5 scores better than the immediate 5...dxe5 according to statistics, though both are playable"
+      ]
+    },
+    {
+      "title": "Four Pawns Attack - Fianchetto Variation",
+      "badge": "Solid",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Meet the Four Pawns with a flexible fianchetto setup, pressuring White's center from the long diagonal",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "White opens",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Alekhine Defense",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "White advances",
+          "tag": "theory"
+        },
+        {
+          "san": "Nd5",
+          "comment": "Knight to center",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "White builds center",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "Black challenges e5",
+          "tag": "core"
+        },
+        {
+          "san": "c4",
+          "comment": "Attacking the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Nb6",
+          "comment": "Knight retreats",
+          "tag": "core"
+        },
+        {
+          "san": "f4",
+          "comment": "Four Pawns Attack",
+          "tag": "key"
+        },
+        {
+          "san": "g6",
+          "comment": "Fianchetto Variation: preparing to pressure the center from g7",
+          "tag": "key"
+        },
+        {
+          "san": "Nc3",
+          "comment": "White develops",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "Fianchetto complete, the bishop aims at White's center",
+          "tag": "plan"
+        },
+        {
+          "san": "Be3",
+          "comment": "White develops and defends pawns",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle safely, then plan ...dxe5 to undermine White's pawns",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "The fianchetto approach is considered solid and flexible against the aggressive Four Pawns Attack"
+      ]
+    },
+    {
+      "title": "Exchange Variation - Recapture with cxd6",
+      "badge": "Imbalanced",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Learn the more combative recapture creating an imbalanced pawn structure with counterplay",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "White opens",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Alekhine Defense",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "White chases the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Nd5",
+          "comment": "Knight to d5",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "White builds center",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "Black challenges e5",
+          "tag": "core"
+        },
+        {
+          "san": "c4",
+          "comment": "White attacks the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Nb6",
+          "comment": "Knight retreats",
+          "tag": "core"
+        },
+        {
+          "san": "exd6",
+          "comment": "Exchange Variation: White trades pawns for a modest space advantage",
+          "tag": "key"
+        },
+        {
+          "san": "cxd6",
+          "comment": "More combative recapture creating central pawn majority",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "White develops",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "Black prepares fianchetto, typical Alekhine setup",
+          "tag": "plan"
+        },
+        {
+          "san": "Nf3",
+          "comment": "White develops the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "Bishop fianchettoed, Black will target d4 and create counterplay",
+          "tag": "key"
+        },
+        {
+          "san": "Be2",
+          "comment": "White develops modestly",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle safely; plan includes ...Nc6, ...Bg4, and pressure on d4",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "5...cxd6 is the more ambitious choice compared to 5...exd6, which leads to more symmetrical and drawish positions"
+      ]
+    },
+    {
+      "title": "Exchange Variation - Solid exd6 Recapture",
+      "badge": "Solid",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Understand the symmetrical structure after 5...exd6, aiming for a strategic battle",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "White opens",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Alekhine Defense",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "White advances",
+          "tag": "theory"
+        },
+        {
+          "san": "Nd5",
+          "comment": "Knight centralizes",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "White builds center",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "Black challenges e5",
+          "tag": "core"
+        },
+        {
+          "san": "c4",
+          "comment": "White attacks the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Nb6",
+          "comment": "Knight retreats",
+          "tag": "core"
+        },
+        {
+          "san": "exd6",
+          "comment": "Exchange Variation",
+          "tag": "key"
+        },
+        {
+          "san": "exd6",
+          "comment": "Solid recapture creating symmetrical structure",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "White develops",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Developing and preventing White's ideal Nc3-Bd3-Nge2 setup",
+          "tag": "key"
+        },
+        {
+          "san": "Nf3",
+          "comment": "White develops the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Be7",
+          "comment": "Preparing to maneuver ...Be7-f6 to pressure d4",
+          "tag": "plan"
+        },
+        {
+          "san": "Be2",
+          "comment": "White develops",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle safely; plan includes ...Bf6, then ...d5 at the right moment",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "This leads to more draws (31%) due to symmetry but Black can still create imbalances with accurate play"
+      ]
+    },
+    {
+      "title": "Two Knights Variation - Scandinavian Line",
+      "badge": "Sideline",
+      "tier": 2,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Meet 2.Nc3 (a common anti-theory try) with the independent 2...d5 Scandinavian approach",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "White opens",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Alekhine Defense",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "Two Knights Variation: White avoids theory and defends e4",
+          "tag": "key"
+        },
+        {
+          "san": "d5",
+          "comment": "Scandinavian Variation: Black strikes at the center immediately",
+          "tag": "core"
+        },
+        {
+          "san": "exd5",
+          "comment": "White captures",
+          "tag": "theory"
+        },
+        {
+          "san": "Nxd5",
+          "comment": "Black recaptures with the knight",
+          "tag": "plan"
+        },
+        {
+          "san": "Bc4",
+          "comment": "White develops with tempo, attacking the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Nb6",
+          "comment": "Knight retreats, roughly equal position",
+          "tag": "plan"
+        },
+        {
+          "san": "Bb3",
+          "comment": "Bishop maintains activity",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Developing naturally; Black has easy equality",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "2.Nc3 can transpose to Vienna Game after 2...e5 or to Pirc Defense after 2...d6"
+      ],
+      "antiConfusionNotes": [
+        "Many White players use 2.Nc3 to avoid theory but may not know the resulting positions well - this is Black's opportunity"
+      ]
+    },
+    {
+      "title": "Chase Variation - Early c4 Sideline",
+      "badge": "Anti-Theory",
+      "tier": 3,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Handle White's immediate 3.c4 chase attempt without 3.d4 first",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "White opens",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Alekhine Defense",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "White chases the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Nd5",
+          "comment": "Knight to d5",
+          "tag": "core"
+        },
+        {
+          "san": "c4",
+          "comment": "Chase Variation: White chases the knight immediately without d4",
+          "tag": "key"
+        },
+        {
+          "san": "Nb6",
+          "comment": "Knight retreats",
+          "tag": "plan"
+        },
+        {
+          "san": "d4",
+          "comment": "White builds the center anyway",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "Black challenges the center",
+          "tag": "plan"
+        },
+        {
+          "san": "exd6",
+          "comment": "White may exchange or play f4 for Four Pawns",
+          "tag": "concept"
+        },
+        {
+          "san": "cxd6",
+          "comment": "Black recaptures, transposing to Exchange Variation ideas",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Often transposes to Four Pawns Attack after 5.f4 or Exchange Variation after 5.exd6"
+      ],
+      "antiConfusionNotes": [
+        "The move order 3.c4 instead of 3.d4 doesn't change much, but be ready to transpose"
+      ]
+    }
+  ]
+}

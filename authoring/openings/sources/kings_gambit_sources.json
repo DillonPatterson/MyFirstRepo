@@ -1,0 +1,66 @@
+{
+  "systemId": "kings_gambit",
+  "name": "King's Gambit",
+  "sources": [
+    {
+      "title": "King's Gambit - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/King's_Gambit",
+      "type": "article",
+      "notes": "Comprehensive historical and theoretical overview. Covers main variations including Kieseritzky Gambit, Falkbeer Countergambit, Classical Defense, and Bishop's Gambit with specific move sequences."
+    },
+    {
+      "title": "King's Gambit - Chess.com Opening Guide",
+      "url": "https://www.chess.com/openings/Kings-Gambit",
+      "type": "website",
+      "notes": "Modern practical guide covering King's Knight's Gambit, Bishop's Gambit, Fischer Defense, and main declined variations with strategic explanations."
+    },
+    {
+      "title": "King's Gambit Complete Opening Guide - TheChessWorld",
+      "url": "https://thechessworld.com/articles/openings/kings-gambit-complete-opening-guide/",
+      "type": "article",
+      "notes": "Detailed coverage of accepted and declined lines, including Modern Variation with early d5, and structural ideas behind the gambit."
+    },
+    {
+      "title": "King's Gambit - SimplifyChess",
+      "url": "https://simplifychess.com/kings-gambit/",
+      "type": "website",
+      "notes": "Practical guide covering Classical Variation, Fischer Defense, Bishop's Gambit, and King's Gambit Declined with clear explanations of main ideas."
+    },
+    {
+      "title": "King's Gambit Opening Guide - Chessable",
+      "url": "https://www.chessable.com/blog/kings-gambit/",
+      "type": "article",
+      "notes": "Modern treatment of Classical Variation and Modern Defense with focus on practical training lines."
+    },
+    {
+      "title": "King's Gambit - Chess Pathways",
+      "url": "https://chesspathways.com/chess-openings/kings-pawn-opening/kings-gambit/",
+      "type": "website",
+      "notes": "Coverage of Muzio Gambit, Bishop's Gambit, and Falkbeer Countergambit with sample lines and explanations."
+    },
+    {
+      "title": "King's Gambit Theory - ChessDoctrine",
+      "url": "https://chessdoctrine.com/chess-openings/kings-pawn/gambit/",
+      "type": "website",
+      "notes": "Theoretical coverage of King's Gambit Accepted variations and declined options with strategic context."
+    },
+    {
+      "title": "King's Gambit Full Guide - 365Chess",
+      "url": "https://www.365chess.com/chess-openings/Kings-Gambit",
+      "type": "website",
+      "notes": "Comprehensive guide covering both accepted and declined variations with move-by-move analysis."
+    }
+  ],
+  "generationNotes": [
+    "Generated 10 practical training lines covering the main accepted variations, key declined lines, and one ultra-sharp trap line (Muzio).",
+    "All move sequences are grounded in the searched sources with specific citations to Chess.com, Wikipedia, TheChessWorld, and other reputable chess resources.",
+    "Priority given to lines that practical players will encounter: King's Knight's Gambit (3.Nf3), Classical Variation (3...g5 4.h4), Fischer Defense (3...d6), Bishop's Gambit (3.Bc4), Falkbeer Countergambit (2...d5), and Classical Decline (2...Bc5).",
+    "Kieseritzky Gambit (4.h4 g4 5.Ne5) is included as it's considered the main theoretical line by modern sources including Shaw and Gallagher per Wikipedia.",
+    "The Modern Defense with early ...d5 is included as sources indicate it's the modern practical approach to the accepted gambit.",
+    "Muzio Gambit is marked as dubious/trap-only as sources indicate it's objectively unsound but dangerous in practical play.",
+    "Each line includes strategic comments based on source material: f7 attacks, central control with d4, rapid development themes, and pawn structure considerations.",
+    "Source material consistently indicates King's Gambit is tactically rich but objectively challenging at high levels, suitable for club play and shorter time controls.",
+    "No lines were invented - all move sequences verified against multiple sources with consistent theoretical assessments.",
+    "Anthropic web search tool used."
+  ]
+}

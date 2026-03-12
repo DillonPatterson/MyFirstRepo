@@ -1,0 +1,108 @@
+{
+  "bundleVersion": 1,
+  "compilerVersion": "1.0.0",
+  "generatedAt": "2026-03-08T09:33:41.360364+00:00",
+  "inputCount": 12,
+  "systems": [
+    {
+      "systemId": "alekhine",
+      "name": "Alekhine Defense",
+      "inputFile": "alekhine_source.json",
+      "sourceLogFile": "alekhine_sources.json",
+      "lineCount": 10,
+      "sourceCount": 6
+    },
+    {
+      "systemId": "benoni_defense",
+      "name": "Benoni Defense",
+      "inputFile": "benoni_defense_source.json",
+      "sourceLogFile": "benoni_defense_sources.json",
+      "lineCount": 10,
+      "sourceCount": 10
+    },
+    {
+      "systemId": "modern",
+      "name": "Modern Defense",
+      "inputFile": "modern_source.json",
+      "sourceLogFile": "modern_sources.json",
+      "lineCount": 10,
+      "sourceCount": 10
+    },
+    {
+      "systemId": "owens",
+      "name": "Owen's Defense",
+      "inputFile": "owens_source.json",
+      "sourceLogFile": "owens_sources.json",
+      "lineCount": 10,
+      "sourceCount": 7
+    },
+    {
+      "systemId": "philidor_defense",
+      "name": "Philidor Defense",
+      "inputFile": "philidor_defense_source.json",
+      "sourceLogFile": "philidor_defense_sources.json",
+      "lineCount": 11,
+      "sourceCount": 8
+    },
+    {
+      "systemId": "pirc_defense",
+      "name": "Pirc Defense",
+      "inputFile": "pirc_defense_source.json",
+      "sourceLogFile": "pirc_defense_sources.json",
+      "lineCount": 10,
+      "sourceCount": 7
+    },
+    {
+      "systemId": "bird",
+      "name": "Bird Opening",
+      "inputFile": "bird_source.json",
+      "sourceLogFile": "bird_sources.json",
+      "lineCount": 10,
+      "sourceCount": 7
+    },
+    {
+      "systemId": "colle_system",
+      "name": "Colle System",
+      "inputFile": "colle_system_source.json",
+      "sourceLogFile": "colle_system_sources.json",
+      "lineCount": 10,
+      "sourceCount": 8
+    },
+    {
+      "systemId": "kings_gambit",
+      "name": "King's Gambit",
+      "inputFile": "kings_gambit_source.json",
+      "sourceLogFile": "kings_gambit_sources.json",
+      "lineCount": 10,
+      "sourceCount": 8
+    },
+    {
+      "systemId": "orangutan",
+      "name": "Orangutan Opening",
+      "inputFile": "orangutan_source.json",
+      "sourceLogFile": "orangutan_sources.json",
+      "lineCount": 10,
+      "sourceCount": 10
+    },
+    {
+      "systemId": "stonewall_attack",
+      "name": "Stonewall Attack",
+      "inputFile": "stonewall_attack_source.json",
+      "sourceLogFile": "stonewall_attack_sources.json",
+      "lineCount": 10,
+      "sourceCount": 6
+    },
+    {
+      "systemId": "trompowsky",
+      "name": "Trompowsky Attack",
+      "inputFile": "trompowsky_source.json",
+      "sourceLogFile": "trompowsky_sources.json",
+      "lineCount": 10,
+      "sourceCount": 10
+    }
+  ],
+  "warnings": [],
+  "inputDir": "authoring\\openings\\generated",
+  "sourceDir": "authoring\\openings\\sources",
+  "outputDir": "data\\openings\\runtime"
+}

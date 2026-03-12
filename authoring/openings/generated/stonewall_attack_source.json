@@ -1,0 +1,1034 @@
+{
+  "systemId": "stonewall_attack",
+  "name": "Stonewall Attack",
+  "color": "white",
+  "priority": "medium",
+  "lines": [
+    {
+      "title": "Main Line - Classical Setup vs d5",
+      "badge": "Core",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Master the fundamental Stonewall structure with ideal piece placement and kingside attacking themes",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Control the center and prepare the Stonewall structure",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Black stakes a claim in the center",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Support the d4 pawn and prepare Bd3",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Natural development",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Light-squared bishop aims at the kingside",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Black strikes at the center",
+          "tag": "theory"
+        },
+        {
+          "san": "c3",
+          "comment": "Support d4 and complete the stone wall base",
+          "tag": "core"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Develop and pressure d4",
+          "tag": "theory"
+        },
+        {
+          "san": "f4",
+          "comment": "Complete the Stonewall pawn structure c3-d4-e3-f4",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Solid central pawn chain",
+          "tag": "theory"
+        },
+        {
+          "san": "Nd2",
+          "comment": "Develop with flexibility, preparing Ngf3 and Ne5",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Develop the bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "Ngf3",
+          "comment": "Complete minor piece development",
+          "tag": "plan"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle to safety",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle kingside, ready to launch an attack",
+          "tag": "plan"
+        },
+        {
+          "san": "Qc7",
+          "comment": "Connect rooks and eye the kingside",
+          "tag": "theory"
+        },
+        {
+          "san": "Ne5",
+          "comment": "Occupy the key e5 outpost",
+          "tag": "key"
+        },
+        {
+          "san": "b6",
+          "comment": "Prepare Bb7",
+          "tag": "theory"
+        },
+        {
+          "san": "Qf3",
+          "comment": "Queen joins the kingside, eyeing h3 or e2 squares",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Can arise from 1.d4 Nf6 2.e3 d5 3.Bd3 or other move orders"
+      ],
+      "antiConfusionNotes": [
+        "Always play e3 before f4 to avoid tactical issues on the long diagonal"
+      ]
+    },
+    {
+      "title": "Kingside Attack - Greek Gift Sacrifice Pattern",
+      "badge": "Tactical",
+      "tier": 1,
+      "lineStrength": "practical",
+      "trainingPurpose": "Learn the classic Bxh7+ sacrifice pattern when Black castles too early without adequate defense",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Start building the Stonewall",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Mirror central pawn",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Support center and prepare bishop development",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Develop knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Aim the bishop toward Black's king",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Solid pawn structure",
+          "tag": "theory"
+        },
+        {
+          "san": "f4",
+          "comment": "Complete the Stonewall formation",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Counter in the center",
+          "tag": "theory"
+        },
+        {
+          "san": "c3",
+          "comment": "Stabilize d4",
+          "tag": "core"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Develop",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop knight",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Develop bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle kingside",
+          "tag": "plan"
+        },
+        {
+          "san": "O-O",
+          "comment": "Black castles prematurely without h7 defense",
+          "tag": "trap"
+        },
+        {
+          "san": "Nbd2",
+          "comment": "Prepare Ne5 or support kingside attack",
+          "tag": "plan"
+        },
+        {
+          "san": "b6",
+          "comment": "Develop queenside",
+          "tag": "theory"
+        },
+        {
+          "san": "Ne5",
+          "comment": "Jump to the key outpost",
+          "tag": "key"
+        },
+        {
+          "san": "Bb7",
+          "comment": "Develop bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "Qf3",
+          "comment": "Prepare Qh3 or support Greek Gift",
+          "tag": "trap"
+        },
+        {
+          "san": "Qc7",
+          "comment": "Connect rooks",
+          "tag": "theory"
+        },
+        {
+          "san": "g4",
+          "comment": "Begin the pawn storm, preparing g5 or Bxh7+",
+          "tag": "trap"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "The Bxh7+ sacrifice is only strong if Black's pieces are poorly coordinated"
+      ]
+    },
+    {
+      "title": "vs Queen's Gambit Declined Setup",
+      "badge": "Sideline",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Handle Black's solid e6/Be7 setup, using Ne5 and Qe2-h5 attacking themes",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Open with the queen pawn",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Symmetrical center",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Support d4 and prepare Bd3",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Develop knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Develop the light-squared bishop",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Solid pawn chain",
+          "tag": "theory"
+        },
+        {
+          "san": "Nd2",
+          "comment": "Flexible development, heading to f3 or e5",
+          "tag": "plan"
+        },
+        {
+          "san": "Be7",
+          "comment": "Develop bishop to solid square",
+          "tag": "theory"
+        },
+        {
+          "san": "f4",
+          "tag": "core",
+          "comment": "Complete the Stonewall structure"
+        },
+        {
+          "san": "O-O",
+          "tag": "theory",
+          "comment": "Castle kingside"
+        },
+        {
+          "san": "c3",
+          "tag": "core",
+          "comment": "Lock in the pawn structure"
+        },
+        {
+          "san": "c5",
+          "tag": "theory",
+          "comment": "Central strike"
+        },
+        {
+          "san": "Ngf3",
+          "comment": "Develop the second knight",
+          "tag": "plan"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Develop knight",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Complete kingside development",
+          "tag": "plan"
+        },
+        {
+          "san": "b6",
+          "comment": "Fianchetto plan",
+          "tag": "theory"
+        },
+        {
+          "san": "Qe2",
+          "comment": "Prepare Qh5 or support Ne5",
+          "tag": "plan"
+        },
+        {
+          "san": "Bb7",
+          "comment": "Complete fianchetto",
+          "tag": "theory"
+        },
+        {
+          "san": "Ne5",
+          "comment": "Occupy the strong e5 square",
+          "tag": "key"
+        },
+        {
+          "san": "Rc8",
+          "comment": "Prepare counterplay on the c-file",
+          "tag": "theory"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Against Be7 setups, Ne5 followed by Qe2 or Qf3 is the standard plan"
+      ]
+    },
+    {
+      "title": "Alternative: Early f4 Order",
+      "badge": "Flexible",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Practice the alternative move order 2.f4, showing flexibility in reaching the Stonewall",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Control the center",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Black mirrors",
+          "tag": "theory"
+        },
+        {
+          "san": "f4",
+          "comment": "Stake a claim on e5 immediately",
+          "tag": "concept"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Develop knight",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Support the center",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Solid central structure",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "tag": "plan",
+          "comment": "Develop knight to natural square"
+        },
+        {
+          "san": "c5",
+          "tag": "theory",
+          "comment": "Challenge d4"
+        },
+        {
+          "san": "c3",
+          "tag": "core",
+          "comment": "Support d4"
+        },
+        {
+          "san": "Nc6",
+          "tag": "theory",
+          "comment": "Develop knight"
+        },
+        {
+          "san": "Bd3",
+          "tag": "core",
+          "comment": "Complete the Stonewall setup"
+        },
+        {
+          "san": "Bd6",
+          "tag": "theory",
+          "comment": "Mirror bishop development"
+        },
+        {
+          "san": "O-O",
+          "tag": "plan",
+          "comment": "Castle to safety"
+        },
+        {
+          "san": "O-O",
+          "tag": "theory",
+          "comment": "Black castles"
+        }
+      ],
+      "transpositionNotes": [
+        "The 2.f4 move order can transpose to standard lines but avoids some early ...Bf5 options"
+      ],
+      "antiConfusionNotes": [
+        "After 2.f4, be prepared for 2...c5 immediately"
+      ]
+    },
+    {
+      "title": "Anti-System: Black plays ...Bg4 early",
+      "badge": "Defense",
+      "tier": 2,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Handle Black's active bishop development to g4, pinning the f3-knight",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Start with d4",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Central pawn",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Prepare Bd3",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "tag": "theory",
+          "comment": "Develop knight"
+        },
+        {
+          "san": "Bd3",
+          "tag": "core",
+          "comment": "Develop bishop"
+        },
+        {
+          "san": "c5",
+          "tag": "theory",
+          "comment": "Challenge center"
+        },
+        {
+          "san": "c3",
+          "tag": "core",
+          "comment": "Support d4"
+        },
+        {
+          "san": "Nc6",
+          "tag": "theory",
+          "comment": "Develop knight"
+        },
+        {
+          "san": "f4",
+          "tag": "core",
+          "comment": "Complete Stonewall structure"
+        },
+        {
+          "san": "Bg4",
+          "comment": "Active bishop development, pinning Nf3",
+          "tag": "key"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop despite the pin",
+          "tag": "plan"
+        },
+        {
+          "san": "e6",
+          "comment": "Solid center",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd2",
+          "comment": "Break the pin and prepare Ne5",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Develop bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle, the pin is not dangerous",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Don't fear ...Bg4; after Nf3 and Nbd2, the pin is harmless"
+      ]
+    },
+    {
+      "title": "Minority Attack Defense: Black plays ...b5",
+      "badge": "Strategy",
+      "tier": 2,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Respond to Black's queenside expansion with central and kingside focus",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Open with d4",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Mirror pawn",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Prepare Bd3",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Develop knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Develop bishop",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Challenge d4",
+          "tag": "theory"
+        },
+        {
+          "san": "c3",
+          "comment": "Support d4",
+          "tag": "core"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Develop knight",
+          "tag": "theory"
+        },
+        {
+          "san": "f4",
+          "comment": "Complete Stonewall",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Solid center",
+          "tag": "theory"
+        },
+        {
+          "san": "Nd2",
+          "comment": "Flexible knight development",
+          "tag": "plan"
+        },
+        {
+          "san": "b5",
+          "comment": "Queenside expansion",
+          "tag": "key"
+        },
+        {
+          "san": "Ngf3",
+          "comment": "Complete development",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Develop bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle and focus on kingside play",
+          "tag": "plan"
+        },
+        {
+          "san": "O-O",
+          "comment": "Black castles",
+          "tag": "theory"
+        },
+        {
+          "san": "Ne5",
+          "comment": "Seize the e5 outpost while Black expands on queenside",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Against ...b5, don't get distracted - focus on kingside attack with Ne5"
+      ]
+    },
+    {
+      "title": "Black plays ...Nc6 early (3...Nc6)",
+      "badge": "Theory",
+      "tier": 2,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Meet Black's early knight development, preparing for central tension",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Open with d4",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Central pawn",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Prepare Bd3",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Develop knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Develop bishop",
+          "tag": "core"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Early knight development",
+          "tag": "key"
+        },
+        {
+          "san": "f4",
+          "comment": "Continue with Stonewall plan",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Solid center",
+          "tag": "theory"
+        },
+        {
+          "san": "c3",
+          "comment": "Support d4",
+          "tag": "core"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Develop bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "Nd2",
+          "comment": "Develop knight",
+          "tag": "plan"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle",
+          "tag": "theory"
+        },
+        {
+          "san": "Ngf3",
+          "comment": "Complete development",
+          "tag": "plan"
+        },
+        {
+          "san": "b6",
+          "comment": "Prepare Bb7",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle kingside",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Often transposes to main lines after ...c5 or ...e6"
+      ],
+      "antiConfusionNotes": [
+        "After 3...Nc6, continue with normal Stonewall development"
+      ]
+    },
+    {
+      "title": "Pawn Storm Plan: g4-g5 Attack",
+      "badge": "Attack",
+      "tier": 1,
+      "lineStrength": "practical",
+      "trainingPurpose": "Execute the thematic g4-g5 pawn storm to drive away Black's defenders",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Start with d4",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Central pawn",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Prepare Bd3",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Develop knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Develop bishop",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Solid center",
+          "tag": "theory"
+        },
+        {
+          "san": "f4",
+          "comment": "Complete Stonewall",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Challenge d4",
+          "tag": "theory"
+        },
+        {
+          "san": "c3",
+          "tag": "core",
+          "comment": "Support d4"
+        },
+        {
+          "san": "Nc6",
+          "tag": "theory",
+          "comment": "Develop knight"
+        },
+        {
+          "san": "Nf3",
+          "tag": "plan",
+          "comment": "Develop knight"
+        },
+        {
+          "san": "Bd6",
+          "tag": "theory",
+          "comment": "Develop bishop"
+        },
+        {
+          "san": "O-O",
+          "tag": "plan",
+          "comment": "Castle kingside"
+        },
+        {
+          "san": "O-O",
+          "comment": "Black castles",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd2",
+          "comment": "Prepare Ne5",
+          "tag": "plan"
+        },
+        {
+          "san": "b6",
+          "comment": "Queenside development",
+          "tag": "theory"
+        },
+        {
+          "san": "Ne5",
+          "comment": "Occupy the e5 outpost",
+          "tag": "key"
+        },
+        {
+          "san": "Bb7",
+          "comment": "Develop bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "g4",
+          "comment": "Begin the pawn storm, preparing g5",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Don't rush g4 - establish Ne5 first, then launch the pawn storm"
+      ]
+    },
+    {
+      "title": "Rook Lift Technique: Rf3-Rh3",
+      "badge": "Attack",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Master the classic rook lift Rf3-Rh3 to support the kingside attack",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Open with d4",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Central pawn",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Prepare Bd3",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Develop knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Develop bishop",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Challenge center",
+          "tag": "theory"
+        },
+        {
+          "san": "c3",
+          "comment": "Support d4",
+          "tag": "core"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Develop knight",
+          "tag": "theory"
+        },
+        {
+          "san": "f4",
+          "tag": "core",
+          "comment": "Complete Stonewall"
+        },
+        {
+          "san": "e6",
+          "tag": "theory",
+          "comment": "Solid structure"
+        },
+        {
+          "san": "Nf3",
+          "tag": "plan",
+          "comment": "Develop knight"
+        },
+        {
+          "san": "Bd6",
+          "tag": "theory",
+          "comment": "Develop bishop"
+        },
+        {
+          "san": "O-O",
+          "tag": "plan",
+          "comment": "Castle kingside"
+        },
+        {
+          "san": "O-O",
+          "tag": "theory",
+          "comment": "Black castles"
+        },
+        {
+          "san": "Nbd2",
+          "tag": "plan",
+          "comment": "Prepare Ne5"
+        },
+        {
+          "san": "b6",
+          "tag": "theory",
+          "comment": "Prepare Bb7"
+        },
+        {
+          "san": "Ne5",
+          "tag": "key",
+          "comment": "Seize the e5 square"
+        },
+        {
+          "san": "Bb7",
+          "tag": "theory",
+          "comment": "Fianchetto the bishop"
+        },
+        {
+          "san": "Rf3",
+          "comment": "Classic rook lift to join the kingside attack",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Rf3 is typically played after Ne5 is established, preparing Rh3 or Rg3"
+      ]
+    },
+    {
+      "title": "Queen Maneuver: Qe2-Qh5",
+      "badge": "Attack",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Learn the attacking queen maneuver via e2 or e1 to h5, supporting the kingside assault",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Start with d4",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Central pawn",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Prepare Bd3",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Develop knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Develop bishop",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Solid center",
+          "tag": "theory"
+        },
+        {
+          "san": "f4",
+          "comment": "Complete Stonewall",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Challenge d4",
+          "tag": "theory"
+        },
+        {
+          "san": "c3",
+          "comment": "Support d4",
+          "tag": "core"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Develop knight",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop knight",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Develop bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle kingside",
+          "tag": "plan"
+        },
+        {
+          "san": "O-O",
+          "comment": "Black castles",
+          "tag": "theory"
+        },
+        {
+          "san": "Qe2",
+          "comment": "Prepare Qh5 or support kingside play",
+          "tag": "key"
+        },
+        {
+          "san": "b6",
+          "comment": "Prepare Bb7",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd2",
+          "comment": "Prepare Ne5",
+          "tag": "plan"
+        },
+        {
+          "san": "Bb7",
+          "comment": "Develop bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "Ne5",
+          "comment": "Occupy e5",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Qe2 prepares flexible options - Qh5, Qg4, or supporting Ne5"
+      ]
+    }
+  ]
+}

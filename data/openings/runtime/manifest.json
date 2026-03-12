@@ -1,0 +1,39 @@
+{
+  "bundleVersion": 1,
+  "compilerVersion": "1.0.0",
+  "generatedAt": "2026-03-08T09:33:41.360364+00:00",
+  "input": {
+    "sourceDir": "authoring\\openings\\generated",
+    "sourceLogDir": "authoring\\openings\\sources"
+  },
+  "summary": {
+    "systemCount": 12,
+    "lineCount": 121,
+    "nodeCount": 809,
+    "stepCount": 1499
+  },
+  "files": {
+    "systems": "systems.json",
+    "studyLines": "study_lines.json",
+    "graph": "graph.json",
+    "lookups": "lookups.json",
+    "buildReport": "build_report.json"
+  },
+  "systemIds": [
+    "alekhine",
+    "benoni_defense",
+    "bird",
+    "colle_system",
+    "kings_gambit",
+    "modern",
+    "orangutan",
+    "owens",
+    "philidor_defense",
+    "pirc_defense",
+    "stonewall_attack",
+    "trompowsky"
+  ],
+  "output": {
+    "bundleDir": "data\\openings\\runtime"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "systemId": "orangutan",
+  "name": "Orangutan Opening",
+  "sources": [
+    {
+      "title": "Sokolsky Opening - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sokolsky_Opening",
+      "type": "website",
+      "notes": "Comprehensive coverage of history, main variations including 1...e5, 1...d5, 1...c6, 1...e6, 1...Nf6. Details Exchange Variation, German Defense, Czech Defense, Outflank Variation."
+    },
+    {
+      "title": "Sokolsky/Polish Opening (1.b4) Basic Opening Theory - Chess.com",
+      "url": "https://www.chess.com/article/view/sokolskypolish-opening-1b4-basic-opening-theory2",
+      "type": "article",
+      "notes": "Strategic ideas: queenside spatial advantage, bishop to b2, plans for b5 advance with a4 and c4 support. Covers Exchange Variation and main responses."
+    },
+    {
+      "title": "Chess Opening Theory/1. b4 - Wikibooks",
+      "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._b4",
+      "type": "website",
+      "notes": "Detailed move-by-move analysis of 1.b4 e5 2.Bb2 lines including Exchange Variation analysis after 2...Bxb4 3.Bxe5. Notes on Black's compensation and evaluation."
+    },
+    {
+      "title": "The Polish Opening - Playing with the Orangutan - Chessable Blog",
+      "url": "https://www.chessable.com/blog/polish-opening/",
+      "type": "article",
+      "notes": "Covers German Defense with Qd6, main lines after 1...e5 and 1...d5, Czech Defense with 2...d6, and practical evaluation. Notes on 2...f6 weakening light squares."
+    },
+    {
+      "title": "Polish Opening - Chess.com",
+      "url": "https://www.chess.com/openings/Polish-Opening",
+      "type": "website",
+      "notes": "Popular variations: 1...e5 Exchange Variation, 1...d5 and 1...Nf6 Schiffler-Sokolsky, 1...c6 Outflank Variation. Historical context and modern usage by Magnus Carlsen."
+    },
+    {
+      "title": "Polish Opening Guide: Lines & Traps of 1. b4 - Chess Doctrine",
+      "url": "https://chessdoctrine.com/chess-openings/flank/polish-opening/",
+      "type": "article",
+      "notes": "Detailed German Defense continuation after 1.b4 d5 2.Bb2 Qd6 3.a3 e5 with options 4.e3 and 4.Nf3. Main line Exchange Variation with move sequences."
+    },
+    {
+      "title": "The Polish Opening: A Comprehensive Guide - MyChessJourney",
+      "url": "https://www.mychessjourney.com/post/the-polish-opening-a-comprehensive-guide",
+      "type": "article",
+      "notes": "Critical variations including Polish Gambit 1.b4 e5, Solid Setup 1.b4 d5 2.Bb2 Nf6, fianchetto defense structures, symmetrical response analysis."
+    },
+    {
+      "title": "Polish Opening - Chess Pathways",
+      "url": "https://chesspathways.com/chess-openings/polish-opening/",
+      "type": "article",
+      "notes": "Exchange Variation mainline continuation 4.Nf3 0-0 5.e3 d5 6.Be2 c5 7.0-0 Nc6 8.Bb2 Re8. Discusses typical development patterns."
+    },
+    {
+      "title": "The Orangutan Opening: When Real Rebels Start with 1.b4 - Attacking Chess",
+      "url": "https://www.attackingchess.com/the-orangutan-opening-when-real-rebels-start-with-1-b4/",
+      "type": "article",
+      "notes": "Strategic themes: queenside expansion, diagonal dominance with Bb2, flexibility. Modern usage by Magnus Carlsen. Sokolsky's methodical approach vs tactical variations."
+    },
+    {
+      "title": "Polish Opening 1.b4: Complete Guide - TheChessWorld",
+      "url": "https://thechessworld.com/articles/openings/polish-opening-1-b4-complete-guide/",
+      "type": "article",
+      "notes": "King's Indian Defense structures after 1.b4 Nf6 2.Bb2 g6 3.c4 Bg7. Transpositions to English Opening. Games by Carlsen and Nakamura."
+    }
+  ],
+  "generationNotes": [
+    "Created 10 practical training lines covering main theoretical branches",
+    "All lines grounded in multiple reputable sources including Wikipedia, Chess.com, Chessable, and specialized chess sites",
+    "Covered main responses: 1...e5 (Exchange Variation, Czech Defense), 1...d5 (German Defense), 1...Nf6 (Schiffler-Sokolsky), 1...c6 (Outflank), 1...e6 (French-style), and King's Indian structures",
+    "Included trap-awareness line for 1...a5 Ware Defense based on source recommendations",
+    "Balanced mix of core lines (tier 1), practical sidelines (tier 2), and trap awareness (tier 3)",
+    "Move comments focus on practical understanding for training rather than exhaustive theory",
+    "All variations supported by at least 2-3 independent sources",
+    "Sources consistently describe opening as irregular/uncommon but viable, ranked 9th in first-move popularity",
+    "Strategic themes emphasized: queenside space, Bb2 fianchetto, b5 advance plans, tactics on f6/g7 squares",
+    "Anthropic web search tool used."
+  ]
+}

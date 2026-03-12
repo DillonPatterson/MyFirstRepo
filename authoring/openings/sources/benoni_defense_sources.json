@@ -1,0 +1,78 @@
+{
+  "systemId": "benoni_defense",
+  "name": "Benoni Defense",
+  "sources": [
+    {
+      "title": "Benoni Defense - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Benoni_Defense",
+      "type": "website",
+      "notes": "Comprehensive overview of all Benoni variations including Old, Czech, Snake, and Benko. ECO codes A60-A79 for Modern Benoni."
+    },
+    {
+      "title": "Modern Benoni - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Modern_Benoni",
+      "type": "website",
+      "notes": "Detailed article covering Modern Benoni theory, Taimanov Attack, Modern Main Line, historical development, and theoretical crisis of 1980s-90s. Key source for Taimanov 8.Bb5+ and Nfd7 defense."
+    },
+    {
+      "title": "Benoni Defense - Chess.com Openings",
+      "url": "https://www.chess.com/openings/Benoni-Defense",
+      "type": "website",
+      "notes": "Practical overview of main variations including Old Benoni starting position and development patterns. Notes popularity among club players and tactical nature."
+    },
+    {
+      "title": "Benoni Defense Complete Guide - TheChessWorld",
+      "url": "https://thechessworld.com/articles/openings/the-benoni-defense-complete-guide/",
+      "type": "article",
+      "notes": "Covers Modern Benoni plans including ...b5 push, Snake Benoni with Bd6-c7-a5 maneuver, and Czech Benoni structure. Notes Tal and Gashimov as main proponents."
+    },
+    {
+      "title": "Benoni Defense Guide - ChessDoctrine",
+      "url": "https://chessdoctrine.com/chess-openings/queens-pawn/benoni-defense/",
+      "type": "article",
+      "notes": "Detailed coverage of Classical Variation with Nd2-c4 maneuver, Pawn Storm Variation with f4, and move order nuances. Explains why 3...e6 before White plays e4 is critical."
+    },
+    {
+      "title": "Benoni Defense: How to Play, Attack and Counter - Chessable",
+      "url": "https://www.chessable.com/blog/benoni-defense/",
+      "type": "article",
+      "notes": "Practical guide covering Bf4 system with 7...a6 response, typical piece placement including knight on f3 as key piece, and strategic themes."
+    },
+    {
+      "title": "Complete Modern Benoni Repertoire - Modern Chess (Mihail Marin)",
+      "url": "https://www.modern-chess.com/complete-modern-benoni-repertoire-part-1",
+      "type": "article",
+      "notes": "GM Mihail Marin's expert coverage of Classical system with Bg4 and Nd2 lines, Bf4 system analysis, and structural ideas. Notes 10...Bxf3 and 11...Qe7 as key moves."
+    },
+    {
+      "title": "Jobava's Ambitious Benoni Defense - Modern Chess",
+      "url": "https://www.modern-chess.com/course/jobavas-ambitious-benoni-defense-part-1/52679/",
+      "type": "article",
+      "notes": "GM Jobava's flexible 3...g6 move order delaying ...e6 to avoid heavy theory. Explains Fianchetto System continuation and practical approach to learning."
+    },
+    {
+      "title": "The Velimirovic's Guide to the Modern Benoni - Chess.com",
+      "url": "https://www.chess.com/article/view/the-velimirovics-guide-to-the-modern-benoni",
+      "type": "article",
+      "notes": "Explains Black's dynamic plans including queenside pawn majority supported by Bg7, semi-open e-file pressure, and potential kingside attacks."
+    },
+    {
+      "title": "Benoni Defense Guide - 365Chess",
+      "url": "https://www.365chess.com/chess-openings/Benoni-Defense",
+      "type": "website",
+      "notes": "Covers Czech Benoni plans with ...f5 or ...b5 breaks, characteristic pawn structure (White pawns e4/d5, Black pawns c5/d6), and explains Benoni leads to sharp double-edged positions."
+    }
+  ],
+  "generationNotes": [
+    "All 10 lines are grounded in the searched sources with specific move sequences and plans verified",
+    "Prioritized practical training value: included core Modern Benoni lines (Classical, Taimanov, Fianchetto, Bf4), alternative systems (Czech, Old, Snake), and modern move orders (3.Nf3 transposition, Jobava's 3...g6)",
+    "Taimanov Attack is well-documented as causing theoretical crisis in 1980s-90s, with 8...Nfd7 as the only correct response",
+    "Move order 1.d4 Nf6 2.c4 e6 3.Nf3 c5 explicitly noted by sources as preferred by GMs like Topalov to avoid Taimanov",
+    "Czech Benoni and Snake Benoni included as practical sidelines with clear strategic differences from Modern Benoni",
+    "Jobava's 3...g6 move order is modern repertoire approach emphasizing understanding over memorization",
+    "All key strategic themes verified: queenside pawn majority, Bg7 as soul of position, semi-open e-file pressure, ...b5 expansion, Nd2-c4 maneuver",
+    "Historical context included where relevant (Tal, Fischer, Kasparov as main practitioners; Frank Marshall invented 1927; theoretical crisis 1980s)",
+    "Source coverage is comprehensive from reputable chess education sites, Wikipedia articles, and expert GM analyses",
+    "Anthropic web search tool used."
+  ]
+}

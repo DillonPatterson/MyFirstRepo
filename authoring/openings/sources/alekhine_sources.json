@@ -1,0 +1,55 @@
+{
+  "systemId": "alekhine",
+  "name": "Alekhine Defense",
+  "sources": [
+    {
+      "title": "Alekhine's Defense - Chess.com Opening Guide",
+      "url": "https://www.chess.com/openings/Alekhines-Defense",
+      "type": "article",
+      "notes": "Comprehensive overview of main variations, statistics, and key responses for Black including Modern Variation (4.Nf3), Exchange Variation (5.exd6), and Four Pawns Attack (5.f4)"
+    },
+    {
+      "title": "Alekhine's Defence - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alekhine's_Defence",
+      "type": "article",
+      "notes": "Detailed coverage of all major lines including Modern Variation, Four Pawns Attack, Exchange Variation, Two Knights Variation, and historical context. Includes move sequences and strategic themes"
+    },
+    {
+      "title": "Alekhine's Defense: Play This Dynamic Defense - Chessable Blog",
+      "url": "https://www.chessable.com/blog/alekhines-defense/",
+      "type": "article",
+      "notes": "Practical guidance on Modern Variation responses (4...Bg4 Old Main Line, 4...dxe5 Larsen), Four Pawns Attack strategy, and Scandinavian Variation against 2.Nc3"
+    },
+    {
+      "title": "Alekhine Defense: Complete Guide - TheChessWorld",
+      "url": "https://thechessworld.com/articles/openings/alekhine-defense-complete-guide/",
+      "type": "article",
+      "notes": "Practical training approach covering Modern Variation (most common at 50% frequency), Exchange Variation recapture options (exd6 vs cxd6), and Four Pawns Attack counterplay ideas"
+    },
+    {
+      "title": "Alekhine's Defence Guide - 365Chess",
+      "url": "https://www.365chess.com/chess-openings/Alekhines-Defense",
+      "type": "article",
+      "notes": "Overview of typical plans for Black including ...c5 or ...f6 central breaks, rapid development, and counterattacking themes. Covers Modern Variation responses"
+    },
+    {
+      "title": "Alekhine's Defence - SimplifyChess",
+      "url": "https://www.simplifychess.com/alekhine-defense/index.html",
+      "type": "article",
+      "notes": "Strategic explanations of Modern Variation, Exchange Variation (both recapture options), and Four Pawns Attack with focus on Black's counterattacking themes"
+    }
+  ],
+  "generationNotes": [
+    "All lines are grounded in the search results from reputable chess sources",
+    "Focused on practical training lines that club players will encounter frequently",
+    "Modern Variation is the most common (50% of games), covered with three main Black responses: 4...Bg4, 4...g6, and 4...dxe5",
+    "Four Pawns Attack included with three main continuations: 5...dxe5 (most common), 5...Bf5 (Trifunovic, scores best), and 5...g6 (Fianchetto)",
+    "Exchange Variation covered with both recapture options: 5...cxd6 (combative) and 5...exd6 (solid but drawish)",
+    "Included practical sidelines: 2.Nc3 d5 (Scandinavian Variation) and 3.c4 (Chase Variation)",
+    "Statistical data from Chess.com confirms Four Pawns Attack gives Black better practical chances than Exchange Variation",
+    "All move sequences verified against multiple sources for accuracy",
+    "Comments focus on training utility: understanding pawn structures, piece placement, and typical plans",
+    "Omitted ultra-rare lines like Brooklyn Variation (2...Ng8) and Maroczy Variation (2.d3) as they are considered dubious or extremely passive per sources",
+    "Anthropic web search tool used."
+  ]
+}

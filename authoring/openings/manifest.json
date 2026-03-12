@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "openings": [
+    {
+      "systemId": "ruy_lopez",
+      "name": "Ruy Lopez",
+      "color": "white",
+      "priority": "high",
+      "targetLineCount": 8
+    },
+    {
+      "systemId": "italian_game",
+      "name": "Italian Game",
+      "color": "white",
+      "priority": "high",
+      "targetLineCount": 8
+    },
+    {
+      "systemId": "queens_gambit",
+      "name": "Queen's Gambit",
+      "color": "white",
+      "priority": "high",
+      "targetLineCount": 8
+    },
+    {
+      "systemId": "london_system",
+      "name": "London System",
+      "color": "white",
+      "priority": "high",
+      "targetLineCount": 7
+    },
+    {
+      "systemId": "english_opening",
+      "name": "English Opening",
+      "color": "white",
+      "priority": "medium",
+      "targetLineCount": 10
+    },
+    {
+      "systemId": "reti_opening",
+      "name": "Reti Opening",
+      "color": "white",
+      "priority": "medium",
+      "targetLineCount": 10
+    },
+    {
+      "systemId": "vienna_game",
+      "name": "Vienna Game",
+      "color": "white",
+      "priority": "medium",
+      "targetLineCount": 10
+    },
+    {
+      "systemId": "scotch_game",
+      "name": "Scotch Game",
+      "color": "white",
+      "priority": "medium",
+      "targetLineCount": 10
+    },
+    {
+      "systemId": "kings_gambit",
+      "name": "King's Gambit",
+      "color": "white",
+      "priority": "medium",
+      "targetLineCount": 10
+    },
+    {
+      "systemId": "colle_system",
+      "name": "Colle System",
+      "color": "white",
+      "priority": "medium",
+      "targetLineCount": 10
+    },
+    {
+      "systemId": "stonewall_attack",
+      "name": "Stonewall Attack",
+      "color": "white",
+      "priority": "medium",
+      "targetLineCount": 10
+    },
+    {
+      "systemId": "catalan_opening",
+      "name": "Catalan Opening",
+      "color": "white",
+      "priority": "medium",
+      "targetLineCount": 6
+    },
+    {
+      "systemId": "bird",
+      "name": "Bird Opening",
+      "color": "white",
+      "priority": "medium",
+      "targetLineCount": 10
+    },
+    {
+      "systemId": "orangutan",
+      "name": "Orangutan Opening",
+      "color": "white",
+      "priority": "medium",
+      "targetLineCount": 10
+    },
+    {
+      "systemId": "trompowsky",
+      "name": "Trompowsky Attack",
+      "color": "white",
+      "priority": "medium",
+      "targetLineCount": 10
+    },
+    {
+      "systemId": "sicilian_defense",
+      "name": "Sicilian Defense",
+      "color": "black",
+      "priority": "high",
+      "targetLineCount": 10
+    },
+    {
+      "systemId": "french_defense",
+      "name": "French Defense",
+      "color": "black",
+      "priority": "high",
+      "targetLineCount": 8
+    },
+    {
+      "systemId": "caro_kann_defense",
+      "name": "Caro-Kann Defense",
+      "color": "black",
+      "priority": "high",
+      "targetLineCount": 8
+    },
+    {
+      "systemId": "scandinavian_defense",
+      "name": "Scandinavian Defense",
+      "color": "black",
+      "priority": "medium",
+      "targetLineCount": 6
+    },
+    {
+      "systemId": "pirc_defense",
+      "name": "Pirc Defense",
+      "color": "black",
+      "priority": "medium",
+      "targetLineCount": 10
+    },
+    {
+      "systemId": "philidor_defense",
+      "name": "Philidor Defense",
+      "color": "black",
+      "priority": "medium",
+      "targetLineCount": 10
+    },
+    {
+      "systemId": "benoni_defense",
+      "name": "Benoni Defense",
+      "color": "black",
+      "priority": "medium",
+      "targetLineCount": 10
+    },
+    {
+      "systemId": "alekhine_defense",
+      "name": "Alekhine Defense",
+      "color": "black",
+      "priority": "medium",
+      "targetLineCount": 6
+    },
+    {
+      "systemId": "alekhine",
+      "name": "Alekhine Defense",
+      "color": "black",
+      "priority": "medium",
+      "targetLineCount": 10
+    },
+    {
+      "systemId": "modern_defense",
+      "name": "Modern Defense",
+      "color": "black",
+      "priority": "medium",
+      "targetLineCount": 6
+    },
+    {
+      "systemId": "modern",
+      "name": "Modern Defense",
+      "color": "black",
+      "priority": "medium",
+      "targetLineCount": 10
+    },
+    {
+      "systemId": "owens",
+      "name": "Owen's Defense",
+      "color": "black",
+      "priority": "medium",
+      "targetLineCount": 10
+    },
+    {
+      "systemId": "kings_indian_defense",
+      "name": "King's Indian Defense",
+      "color": "black",
+      "priority": "high",
+      "targetLineCount": 8
+    },
+    {
+      "systemId": "nimzo_indian_defense",
+      "name": "Nimzo-Indian Defense",
+      "color": "black",
+      "priority": "high",
+      "targetLineCount": 7
+    },
+    {
+      "systemId": "queens_indian_defense",
+      "name": "Queen's Indian Defense",
+      "color": "black",
+      "priority": "medium",
+      "targetLineCount": 6
+    },
+    {
+      "systemId": "slav_defense",
+      "name": "Slav Defense",
+      "color": "black",
+      "priority": "high",
+      "targetLineCount": 7
+    },
+    {
+      "systemId": "semi_slav_defense",
+      "name": "Semi-Slav Defense",
+      "color": "black",
+      "priority": "medium",
+      "targetLineCount": 6
+    },
+    {
+      "systemId": "grunfeld_defense",
+      "name": "Grunfeld Defense",
+      "color": "black",
+      "priority": "medium",
+      "targetLineCount": 6
+    },
+    {
+      "systemId": "dutch_defense",
+      "name": "Dutch Defense",
+      "color": "black",
+      "priority": "medium",
+      "targetLineCount": 6
+    }
+  ]
+}

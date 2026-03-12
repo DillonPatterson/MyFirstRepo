@@ -1,0 +1,796 @@
+{
+  "systemId": "owens",
+  "name": "Owen's Defense",
+  "color": "black",
+  "priority": "medium",
+  "lines": [
+    {
+      "title": "Main Line: 3.Bd3 e6 4.Nf3 c5 5.c3",
+      "badge": "Main",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "The historical main line where Black fianchettoes and attacks the center with c5. White maintains central control with c3 support.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "White claims central space",
+          "tag": "core"
+        },
+        {
+          "san": "b6",
+          "comment": "Owen's Defense - fianchetto the queenside bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "d4",
+          "comment": "White builds the ideal pawn center",
+          "tag": "core"
+        },
+        {
+          "san": "Bb7",
+          "comment": "Completing the fianchetto, pressuring e4",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Direct defense of e4, preventing c5 tricks",
+          "tag": "theory"
+        },
+        {
+          "san": "e6",
+          "comment": "Preparing kingside development and maintaining flexibility",
+          "tag": "plan"
+        },
+        {
+          "san": "Nf3",
+          "comment": "White develops naturally",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Strike at the center - hypermodern counterattack",
+          "tag": "key"
+        },
+        {
+          "san": "c3",
+          "comment": "White supports d4 and keeps the center",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Develop knight with pressure on center",
+          "tag": "plan"
+        },
+        {
+          "san": "Qe2",
+          "comment": "White protects e4 and prepares kingside castling",
+          "tag": "theory"
+        },
+        {
+          "san": "Be7",
+          "comment": "Complete kingside development, stay flexible with d-pawn",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "If White plays 5.0-0 or 5.Nc3 instead of 5.c3, Black should play 5...cxd4 transposing to a favorable Open Sicilian structure"
+      ],
+      "antiConfusionNotes": [
+        "Do not play 3...f5 immediately after 3.Bd3 - this is suicidal according to GM Bauer"
+      ]
+    },
+    {
+      "title": "3.Bd3 e6 4.Nf3 c5 - French Structure with ...d5",
+      "badge": "Practical",
+      "tier": 1,
+      "lineStrength": "practical",
+      "trainingPurpose": "Modern recommendation where Black plays ...d5 rather than ...c5, obtaining French-type structures with the bishop already developed to b7.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "b6",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bb7",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "e6",
+          "comment": "",
+          "tag": "plan"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Modern alternative to 4...c5 - strike the center directly",
+          "tag": "key"
+        },
+        {
+          "san": "e5",
+          "comment": "White gains space",
+          "tag": "theory"
+        },
+        {
+          "san": "Ba6",
+          "comment": "Trade the bad French bishop immediately - major advantage",
+          "tag": "concept"
+        }
+      ],
+      "transpositionNotes": [
+        "This gives French Advance structures but Black has already solved the problem of the bad light-squared bishop"
+      ],
+      "antiConfusionNotes": [
+        "IM Lawrence Trent suggests 4...d5 may be objectively better than 4...c5 which has been challenged by engines"
+      ]
+    },
+    {
+      "title": "3.Bd3 Nf6 4.Qe2 - French Structure",
+      "badge": "Sideline",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Alternative move order favored by Pavel Blatny. Black develops the knight first to increase e4 pressure before committing pawns.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "b6",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bb7",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Immediate pressure on e4 - Blatny's approach",
+          "tag": "theory"
+        },
+        {
+          "san": "Qe2",
+          "comment": "White defends e4",
+          "tag": "theory"
+        },
+        {
+          "san": "e6",
+          "comment": "Solid setup",
+          "tag": "plan"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Challenge the center",
+          "tag": "key"
+        },
+        {
+          "san": "e5",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nfd7",
+          "comment": "Regroup knight to attack center with ...c5",
+          "tag": "plan"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Attack White's pawn chain - typical French counterplay",
+          "tag": "concept"
+        }
+      ],
+      "transpositionNotes": [
+        "Can transpose to French Advance structures but with the queenside bishop developed"
+      ],
+      "antiConfusionNotes": []
+    },
+    {
+      "title": "3.Nc3 e6 4.Nf3 Bb4 - Nimzo-Indian Setup",
+      "badge": "Pin",
+      "tier": 1,
+      "lineStrength": "practical",
+      "trainingPurpose": "Pin the knight and pressure e4. Resembles Nimzo-Indian Defense but after 1.e4.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "b6",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bb7",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc3",
+          "comment": "White defends e4 with the knight",
+          "tag": "theory"
+        },
+        {
+          "san": "e6",
+          "comment": "Prepare to pin the knight",
+          "tag": "plan"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bb4",
+          "comment": "Pin the knight - like Nimzo-Indian with 1.e4",
+          "tag": "key"
+        },
+        {
+          "san": "Bd3",
+          "comment": "White develops and protects e4",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Double pressure on e4",
+          "tag": "plan"
+        },
+        {
+          "san": "Qe2",
+          "comment": "White maintains central pawns",
+          "tag": "theory"
+        },
+        {
+          "san": "d5",
+          "comment": "Central break - fight for equality",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [
+        "Resembles Nimzo-Indian structures but in a 1.e4 context"
+      ],
+      "antiConfusionNotes": [
+        "After 4.Nf3 Bb4, White should prefer 5.Bd3 or 5.Qe2, not 5.e5 which gives Black Ne4"
+      ]
+    },
+    {
+      "title": "3.Nc3 e6 - Carlsen's Win vs. Eljanov",
+      "badge": "GM Practice",
+      "tier": 1,
+      "lineStrength": "practical",
+      "trainingPurpose": "Solid setup that led to Magnus Carlsen's victory over Pavel Eljanov in 2017. Black accepts doubled c-pawns for activity.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "b6",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bb7",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "e6",
+          "comment": "",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "plan"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bb4",
+          "comment": "",
+          "tag": "key"
+        },
+        {
+          "san": "Qe2",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d5",
+          "comment": "Central strike",
+          "tag": "key"
+        },
+        {
+          "san": "exd5",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Qxd5",
+          "comment": "Recapture with queen - active piece play",
+          "tag": "plan"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bxc3",
+          "comment": "Trade bishop for knight to get doubled c-pawns",
+          "tag": "concept"
+        },
+        {
+          "san": "bxc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd7",
+          "comment": "Solid position with better pawn structure than White",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Carlsen successfully exploited the superior pawn structure to defeat Eljanov in Douglas 2017"
+      ],
+      "antiConfusionNotes": []
+    },
+    {
+      "title": "1.e4 e6 2.d4 b6 - English Defense Approach",
+      "badge": "Flexible",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Move order flexibility - often used to reach Owen's or English Defense structures based on White's response.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "e6",
+          "comment": "Flexible first move",
+          "tag": "theory"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "b6",
+          "comment": "Fianchetto approach - can reach Owen's or English Defense",
+          "tag": "key"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bb7",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bb4",
+          "comment": "Pin the knight, pressure e4",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Develop with threats",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Can transpose to French Defense with 2...d5 or English Defense if White plays c4",
+        "Flexible move order favored by modern players in faster time controls"
+      ],
+      "antiConfusionNotes": []
+    },
+    {
+      "title": "Transposition to English Defense via 3.Bd3 e6 4.c4",
+      "badge": "Transposition",
+      "tier": 2,
+      "lineStrength": "sideline",
+      "trainingPurpose": "When White grabs extra space with c4, Black can reach English Defense structures with counterplay via ...Bb4+ or ...Nc6-Nb4.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "b6",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bb7",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "e6",
+          "comment": "",
+          "tag": "plan"
+        },
+        {
+          "san": "c4",
+          "comment": "White grabs extra central space",
+          "tag": "theory"
+        },
+        {
+          "san": "Bb4+",
+          "comment": "Check forces White's hand",
+          "tag": "key"
+        },
+        {
+          "san": "Bd2",
+          "comment": "Most popular but not best",
+          "tag": "theory"
+        },
+        {
+          "san": "Bxd2+",
+          "comment": "Trade off White's good pieces",
+          "tag": "plan"
+        },
+        {
+          "san": "Qxd2",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Black has counterplay despite White's space advantage",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Position usually arises via 1.d4 e6 2.c4 b6 3.e4 Bb7 - English Defense transposition",
+        "White's best is 4.Bd3 followed by 5.Kf1 but this is rarely played"
+      ],
+      "antiConfusionNotes": []
+    },
+    {
+      "title": "Hippopotamus Setup: Double Fianchetto",
+      "badge": "System",
+      "tier": 2,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Flexible system where Black fianchettoes both bishops. Ultra-solid and can be played against any White setup.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "b6",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bb7",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "Double fianchetto - Hippopotamus approach",
+          "tag": "key"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bg7",
+          "comment": "Both bishops control long diagonals",
+          "tag": "concept"
+        },
+        {
+          "san": "Bc4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "e6",
+          "comment": "Solid and flexible - Black chooses pawn breaks later",
+          "tag": "plan"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Ne7",
+          "comment": "Complete development, ready for various breaks",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Used by Boris Spassky in 1966 World Championship vs. Petrosian (games 12 & 16)",
+        "Black can break with ...c5, ...d5, ...e5, or ...f5 depending on White's setup"
+      ],
+      "antiConfusionNotes": []
+    },
+    {
+      "title": "Greco's Trap - 3.Bd3 f5?! Refutation",
+      "badge": "Trap",
+      "tier": 3,
+      "lineStrength": "trap-only",
+      "trainingPurpose": "Learn to avoid the trap 3...f5 which loses by force. This has been known since the 17th century.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "b6",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bb7",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "f5",
+          "comment": "MISTAKE - premature aggression is suicidal",
+          "tag": "trap"
+        },
+        {
+          "san": "exf5",
+          "comment": "White wins material",
+          "tag": "trap"
+        },
+        {
+          "san": "Bxg2",
+          "comment": "Trying to win exchange back",
+          "tag": "trap"
+        },
+        {
+          "san": "Qh5+",
+          "comment": "Devastating check",
+          "tag": "trap"
+        },
+        {
+          "san": "g6",
+          "comment": "Forced",
+          "tag": "trap"
+        },
+        {
+          "san": "fxg6",
+          "comment": "White has overwhelming attack",
+          "tag": "trap"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "NEVER play 3...f5 after 3.Bd3 - this is simply suicidal according to GM Bauer",
+        "However, 3...g6 4.f4 f5 is acceptable after preparation",
+        "The Greco trap has been known since the 17th century"
+      ]
+    },
+    {
+      "title": "Anti-a3: Flexible Development",
+      "badge": "Anti-System",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "When White plays a3 to prevent ...Nb4, Black maintains flexibility and attacks the center with proper timing.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "b6",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bb7",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "e6",
+          "comment": "",
+          "tag": "plan"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "",
+          "tag": "key"
+        },
+        {
+          "san": "c3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "plan"
+        },
+        {
+          "san": "Qe2",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Be7",
+          "comment": "",
+          "tag": "plan"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Develop pieces",
+          "tag": "plan"
+        },
+        {
+          "san": "a3",
+          "comment": "White prevents ...Nb4",
+          "tag": "theory"
+        },
+        {
+          "san": "d5",
+          "comment": "Central break with French structure - good version for Black",
+          "tag": "key"
+        },
+        {
+          "san": "e5",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nd7",
+          "comment": "Regroup and undermine center with ...f6 or ...c4 ideas",
+          "tag": "concept"
+        }
+      ],
+      "transpositionNotes": [
+        "After 7.0-0 Nc6 8.a3, another option is 8...Na5 attacking d4 indirectly"
+      ],
+      "antiConfusionNotes": [
+        "MCO-15 gives advantage to White after 5...Nf6 6.Nbd2 Nc6 7.a3, but Black gets French structures with practical chances"
+      ]
+    }
+  ]
+}

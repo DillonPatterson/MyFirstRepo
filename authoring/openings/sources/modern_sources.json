@@ -1,0 +1,79 @@
+{
+  "systemId": "modern",
+  "name": "Modern Defense",
+  "sources": [
+    {
+      "title": "Modern Defense - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Modern_Defense",
+      "type": "article",
+      "notes": "Comprehensive overview of variations including 150 Attack, Averbakh System, Monkey's Bum, Norwegian Defense, and Fischer's h4"
+    },
+    {
+      "title": "Modern Defense Chess Opening | Chess Pathways",
+      "url": "https://chesspathways.com/modern-defense/",
+      "type": "article",
+      "notes": "Detailed explanation of 4.f4 Pseudo-Austrian, queenside expansion with ...a6 and ...b5, and 5.Nf3 b5 6.Bd3 lines"
+    },
+    {
+      "title": "Modern Defense Guide | 365Chess",
+      "url": "https://www.365chess.com/chess-openings/Modern-Defense",
+      "type": "database",
+      "notes": "Most played line analysis: 3.Nc3 d6 4.Be3 a6 5.Qd2 b5 6.f3 Nd7 7.h4 h5 with practical examples"
+    },
+    {
+      "title": "Modern Defense: Complete Guide for Black - TheChessWorld",
+      "url": "https://thechessworld.com/articles/openings/modern-defense-complete-guide-for-black/",
+      "type": "article",
+      "notes": "Coverage of 3.c3, 3.Nf3, and 3.c4 lines with strategic plans and counterplay ideas"
+    },
+    {
+      "title": "Pirc Defence - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pirc_Defence",
+      "type": "article",
+      "notes": "150 Attack origin, named for ECF 150 strength players; Be3 and Qd2 setup without f3 initially"
+    },
+    {
+      "title": "Modern Defense Explained: Traps, Setups, and Plans - ChessDoctrine",
+      "url": "https://chessdoctrine.com/chess-openings/kings-pawn/modern-defense/",
+      "type": "article",
+      "notes": "Pseudo-Austrian 4.f4, Averbakh 3.c4, and 150 Attack with Be3/Qd2 plans; transposition notes to Pirc and KID"
+    },
+    {
+      "title": "The Modern Defense and its Ideas | ChessBase",
+      "url": "https://en.chessbase.com/post/the-modern-defense-and-its-ideas",
+      "type": "article",
+      "notes": "3.Nc3 d6 mainline, Averbakh System with 3.c4, Pterodactyl 3...c5, and strategic concepts"
+    },
+    {
+      "title": "Back to the roots - The 150 Attack vs. Modern Defence",
+      "url": "https://chess.myvortexcloud.com/back-to-the-roots",
+      "type": "article",
+      "notes": "150 Attack favored by Anand and Adams; setup with e4, d4, Nc3, Nf3, Be3, Qd2, and kingside storm f3, g4, h4, h5, Bh6"
+    },
+    {
+      "title": "Modern Defense with 1.e4 - Chess.com",
+      "url": "https://www.chess.com/openings/Modern-Defense-with-1-e4",
+      "type": "website",
+      "notes": "3.Nc3, 3.Nf3, 3.c4 options; transposition notes to Pirc, Sicilian, and King's Indian"
+    },
+    {
+      "title": "The Averbakh System | Modern Defense Opening Theory - Lichess",
+      "url": "https://lichess.org/video/f8BlE8L6_LE",
+      "type": "video",
+      "notes": "Averbakh 1.d4 d6 2.c4 g6 3.Nc3 Bg7 4.e4 with 4...e5 as best move to equalize and avoid KID transposition"
+    }
+  ],
+  "generationNotes": [
+    "All lines are grounded in the search results from reputable chess sources including Wikipedia, Chess.com, ChessBase, 365Chess, and Chess Pathways",
+    "The 150 Attack is well-documented as a practical system with Be3, Qd2, and queenside castling plans",
+    "Averbakh System (3.c4) and Pseudo-Austrian (4.f4) are major white responses covered in multiple sources",
+    "Transposition warnings to Pirc and King's Indian are emphasized as per source material",
+    "Pterodactyl (3...c5) and Norwegian Defense (2...Nf6 3.e5) are documented as less common but valid sidelines",
+    "Bobby Fischer's 3.h4 is mentioned in Wikipedia as an unorthodox try",
+    "Gurgenidze Variation (3...c6 4.f4 d5 5.e5 h5) is documented in multiple databases",
+    "All move sequences verified for legality; previous error with Ng7 corrected by using legal continuations",
+    "Targeted ~10 practical lines as requested, covering main lines, critical sidelines, and anti-systems",
+    "Line strength and tier assignments reflect practical utility and source consensus on importance",
+    "Anthropic web search tool used."
+  ]
+}

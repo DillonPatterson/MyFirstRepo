@@ -1,0 +1,747 @@
+{
+  "systemId": "pirc_defense",
+  "name": "Pirc Defense",
+  "color": "black",
+  "priority": "medium",
+  "lines": [
+    {
+      "title": "Pirc Defense - Main Line Setup",
+      "badge": "Core",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Learn the fundamental setup: fianchetto, castle, then counterattack White's center with ...e5 or ...c5",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "White occupies the center",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "Hypermodern approach - control center from distance",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "White builds a strong pawn center",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Attack e4, develop naturally - this distinguishes Pirc from Modern",
+          "tag": "key"
+        },
+        {
+          "san": "Nc3",
+          "comment": "White defends e4",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "Prepare the kingside fianchetto",
+          "tag": "core"
+        },
+        {
+          "san": "Be2",
+          "comment": "Classical development",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "Complete fianchetto, pressure d4 and center dark squares",
+          "tag": "core"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "King safety before counterattacking",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Can transpose to King's Indian if White plays c4 instead of Nc3"
+      ],
+      "antiConfusionNotes": [
+        "Play 2...Nf6 immediately - delaying this makes it the Modern Defense, not Pirc"
+      ]
+    },
+    {
+      "title": "Austrian Attack - Main Line with ...e5",
+      "badge": "Critical",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Face White's most aggressive setup - learn to counter with ...e5 against the dark squares",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "f4",
+          "comment": "Austrian Attack - White's most aggressive try",
+          "tag": "key"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf3",
+          "comment": "White completes development behind pawn chain",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castle before White pushes e5",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd3",
+          "comment": "Weiss Variation - most popular, prepares e5 push",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Most common - develop and prepare ...e5 counterplay",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "White aims for e4-e5 breakthrough - be ready to counter with ...e5 yourself targeting dark squares"
+      ]
+    },
+    {
+      "title": "Austrian Attack - Dragon Formation with ...c5",
+      "badge": "Sharp",
+      "tier": 1,
+      "lineStrength": "practical",
+      "trainingPurpose": "Strike in the center early with ...c5 before castling for immediate counterplay",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "f4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "c5",
+          "comment": "Dragon Formation - strike before White consolidates",
+          "tag": "key"
+        },
+        {
+          "san": "Bb5+",
+          "comment": "Critical line",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd7",
+          "comment": "Block and prepare to recapture",
+          "tag": "plan"
+        },
+        {
+          "san": "e5",
+          "comment": "White pushes through",
+          "tag": "theory"
+        },
+        {
+          "san": "Ng4",
+          "comment": "Active play, attacking e5",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "This leads to sharp tactical play - both sides must be accurate"
+      ]
+    },
+    {
+      "title": "Classical System - Solid Setup with ...c6",
+      "badge": "Positional",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Handle White's calm setup - prepare ...e5 break with solid piece play",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Classical System - solid development",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Be2",
+          "comment": "White chooses calm positional play",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "c6",
+          "comment": "Most popular - prepare ...Nbd7 and ...e5",
+          "tag": "plan"
+        },
+        {
+          "san": "a4",
+          "comment": "White gains queenside space",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd7",
+          "comment": "Supports ...e5 break",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Can transpose to Sicilian Dragon after ...c5 and bishop exchanges"
+      ],
+      "antiConfusionNotes": [
+        "Respond to a4 with piece development, not ...a5 which weakens queenside"
+      ]
+    },
+    {
+      "title": "Classical System - Active Piece Play with ...Bg4",
+      "badge": "Active",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Alternative active approach - develop bishop to g4 for dark square pressure",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Be2",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg4",
+          "comment": "Active alternative - pressure d4 and f3",
+          "tag": "plan"
+        },
+        {
+          "san": "Be3",
+          "comment": "White develops",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Add more pressure to d4",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": []
+    },
+    {
+      "title": "150 Attack - Main Response",
+      "badge": "Anti-150",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Counter White's dangerous queenside castle attack with queenside expansion",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Be3",
+          "comment": "150 Attack - prepare Qd2 and O-O-O",
+          "tag": "key"
+        },
+        {
+          "san": "c6",
+          "comment": "Prepare queenside expansion with ...b5",
+          "tag": "plan"
+        },
+        {
+          "san": "Qd2",
+          "comment": "White prepares Bh6 and queenside castle",
+          "tag": "theory"
+        },
+        {
+          "san": "b5",
+          "comment": "Counter on queenside before White castles",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd3",
+          "comment": "White develops",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd7",
+          "comment": "Develop naturally, stay flexible",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "White wants Qd2, f3, O-O-O and kingside pawn storm - queenside counterplay is critical"
+      ]
+    },
+    {
+      "title": "Byrne Variation with Bg5",
+      "badge": "Byrne",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Handle early Bg5 - similar attacking ideas to 150 Attack",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bg5",
+          "comment": "Byrne Variation - pin the knight",
+          "tag": "key"
+        },
+        {
+          "san": "Bg7",
+          "comment": "Complete fianchetto",
+          "tag": "core"
+        },
+        {
+          "san": "Qd2",
+          "comment": "Similar plan to 150 - prepare queenside castle",
+          "tag": "theory"
+        },
+        {
+          "san": "c6",
+          "comment": "Prepare queenside counterplay",
+          "tag": "plan"
+        },
+        {
+          "san": "O-O-O",
+          "comment": "White commits to queenside castle",
+          "tag": "theory"
+        },
+        {
+          "san": "b5",
+          "comment": "Attack on the queenside",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": []
+    },
+    {
+      "title": "Czech Defense - Early ...c6",
+      "badge": "Czech",
+      "tier": 2,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Alternative move order - play ...c6 before ...g6 for flexibility",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "c6",
+          "comment": "Czech Defense - alternative to immediate ...g6",
+          "tag": "concept"
+        },
+        {
+          "san": "f4",
+          "comment": "Austrian approach",
+          "tag": "theory"
+        },
+        {
+          "san": "Qa5",
+          "comment": "Active play, pressure c3",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "e5",
+          "comment": "Challenge center immediately",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Can transpose back to normal Pirc if Black plays ...g6 later",
+        "Unique independent lines with ...Qa5 and ...e5"
+      ],
+      "antiConfusionNotes": []
+    },
+    {
+      "title": "Sveshnikov System - White plays g3",
+      "badge": "g3 System",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Face White's positional fianchetto setup - slow maneuvering game",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "g3",
+          "comment": "Sveshnikov System - positional fianchetto",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bg2",
+          "comment": "White reinforces center control",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nge2",
+          "comment": "Typical development in this line",
+          "tag": "theory"
+        },
+        {
+          "san": "e5",
+          "comment": "Challenge center, typical King's Indian style break",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": []
+    },
+    {
+      "title": "Anti-Early e5 Push",
+      "badge": "Trap Aware",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Know how to punish premature e4-e5 from White",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "d6 prevents early e5",
+          "tag": "key"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "f4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "Premature if White hasn't developed properly",
+          "tag": "trap"
+        },
+        {
+          "san": "dxe5",
+          "comment": "Simply capture",
+          "tag": "plan"
+        },
+        {
+          "san": "fxe5",
+          "comment": "White recaptures",
+          "tag": "theory"
+        },
+        {
+          "san": "Nfd7",
+          "comment": "Attack e5, prepare ...c5 to destroy White's center",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "If White plays e5 too early without development, take and counterattack with ...Nfd7 and ...c5"
+      ]
+    }
+  ]
+}

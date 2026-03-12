@@ -1,0 +1,628 @@
+{
+  "systemId": "trompowsky",
+  "name": "Trompowsky Attack",
+  "color": "white",
+  "priority": "medium",
+  "lines": [
+    {
+      "title": "Main Line: 2...Ne4 3.Bf4 c5 Benoni Structure",
+      "badge": "Most Popular",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Black's most common reply. Master the sharp Benoni-type structure arising after f3 and d5.",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Starting the queen's pawn opening",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Black develops the knight to f6",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg5",
+          "comment": "The Trompowsky Attack - attacking the knight immediately",
+          "tag": "key"
+        },
+        {
+          "san": "Ne4",
+          "comment": "Black's most popular response - attacking the bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "Bf4",
+          "comment": "Safest retreat, maintaining the bishop",
+          "tag": "core"
+        },
+        {
+          "san": "c5",
+          "comment": "Striking at the center immediately",
+          "tag": "plan"
+        },
+        {
+          "san": "f3",
+          "comment": "Kicking the knight, preparing e4",
+          "tag": "key"
+        },
+        {
+          "san": "Qa5+",
+          "comment": "Forcing White to block the check",
+          "tag": "theory"
+        },
+        {
+          "san": "c3",
+          "comment": "Blocking the check, solidifying the center",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Knight retreats to its natural square",
+          "tag": "theory"
+        },
+        {
+          "san": "d5",
+          "comment": "Expanding in the center, creating a Benoni structure",
+          "tag": "plan"
+        },
+        {
+          "san": "Qb6",
+          "comment": "Attacking b2 and pressuring d4",
+          "tag": "concept"
+        },
+        {
+          "san": "Bc1",
+          "comment": "Strange but best! Defends b2 without weaknesses. 7.Qd2 fails to 7...Nxd5",
+          "tag": "trap"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Do not play 7.Qd2 - the queen is overloaded and loses material to 7...Nxd5"
+      ]
+    },
+    {
+      "title": "2...Ne4 3.Bf4 d5 Positional Setup",
+      "badge": "Solid",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Alternative main line where Black fixes the center. Learn typical knight maneuvers with Nd2.",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Starting position",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Black develops",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg5",
+          "comment": "Trompowsky Attack",
+          "tag": "key"
+        },
+        {
+          "san": "Ne4",
+          "comment": "Most popular defense",
+          "tag": "theory"
+        },
+        {
+          "san": "Bf4",
+          "comment": "Main retreat",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "Fixing the center, solid approach",
+          "tag": "plan"
+        },
+        {
+          "san": "Nd2",
+          "comment": "Attacking the e4-knight",
+          "tag": "key"
+        },
+        {
+          "san": "Bf5",
+          "comment": "Defending the knight and preparing ...e6",
+          "tag": "theory"
+        },
+        {
+          "san": "Nxe4",
+          "comment": "Exchanging knights",
+          "tag": "plan"
+        },
+        {
+          "san": "Bxe4",
+          "comment": "Recapturing",
+          "tag": "theory"
+        },
+        {
+          "san": "f3",
+          "comment": "Kicking the bishop, preparing kingside pawn storm",
+          "tag": "concept"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "From here White often castles queenside and pushes kingside pawns"
+      ]
+    },
+    {
+      "title": "Raptor Variation: 2...Ne4 3.h4",
+      "badge": "Aggressive",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Sharpest option - defending the bishop with h4. Leads to wild positions if Black takes on g5.",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Starting position",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Black develops",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg5",
+          "comment": "Trompowsky Attack",
+          "tag": "key"
+        },
+        {
+          "san": "Ne4",
+          "comment": "Challenging the bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "h4",
+          "comment": "Raptor Variation - defending the bishop aggressively",
+          "tag": "key"
+        },
+        {
+          "san": "c5",
+          "comment": "Best response - striking at the center",
+          "tag": "plan"
+        },
+        {
+          "san": "dxc5",
+          "comment": "Accepting the challenge",
+          "tag": "theory"
+        },
+        {
+          "san": "Na6",
+          "comment": "Retrieving the pawn",
+          "tag": "concept"
+        },
+        {
+          "san": "Nd2",
+          "comment": "Natural development",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Black should NOT play 3...Nxg5 as 4.hxg5 opens the h-file for the rook with a devastating attack"
+      ]
+    },
+    {
+      "title": "2...d5 Classical: 3.Bxf6 exf6",
+      "badge": "Classical",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Black allows doubled pawns to keep the bishop pair. Learn to exploit the superior pawn structure.",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Starting position",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Black develops",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg5",
+          "comment": "Trompowsky Attack",
+          "tag": "key"
+        },
+        {
+          "san": "d5",
+          "comment": "Black grabs the center, allowing doubled pawns",
+          "tag": "plan"
+        },
+        {
+          "san": "Bxf6",
+          "comment": "True Trompowsky spirit - damaging Black's structure",
+          "tag": "core"
+        },
+        {
+          "san": "exf6",
+          "comment": "Most common recapture - opens diagonals for pieces",
+          "tag": "theory"
+        },
+        {
+          "san": "e3",
+          "comment": "Solid development, preparing c4",
+          "tag": "plan"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Developing the dark-squared bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "c4",
+          "comment": "Challenging the center",
+          "tag": "key"
+        },
+        {
+          "san": "dxc4",
+          "comment": "Accepting the challenge",
+          "tag": "theory"
+        },
+        {
+          "san": "Bxc4",
+          "comment": "Recapturing with tempo",
+          "tag": "plan"
+        },
+        {
+          "san": "O-O",
+          "comment": "Black castles kingside",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc3",
+          "comment": "Developing, aiming for central control",
+          "tag": "concept"
+        },
+        {
+          "san": "c6",
+          "comment": "Supporting d5 control",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Completing development",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Black places pawns on light squares to complement the bishop pair; White puts central pawns on dark squares"
+      ]
+    },
+    {
+      "title": "2...e6 Pin Exploitation: 3.e4",
+      "badge": "Tactical",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "When Black plays ...e6, exploit the pin with immediate e4. Queen defends knight but White seizes the center.",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Starting position",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Black develops",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg5",
+          "comment": "Trompowsky Attack",
+          "tag": "key"
+        },
+        {
+          "san": "e6",
+          "comment": "Black avoids doubled pawns - queen defends knight",
+          "tag": "plan"
+        },
+        {
+          "san": "e4",
+          "comment": "Taking advantage of the pin - knight cannot capture",
+          "tag": "key"
+        },
+        {
+          "san": "h6",
+          "comment": "Asking the question of the bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "Bxf6",
+          "comment": "Trading bishop for knight",
+          "tag": "plan"
+        },
+        {
+          "san": "Qxf6",
+          "comment": "Recapturing with queen",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc3",
+          "comment": "Developing with ideal pawn center already established",
+          "tag": "concept"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "White has established the ideal d4-e4 pawn center while Black has the bishop pair and intact structure"
+      ]
+    },
+    {
+      "title": "2...c5 Vaganian Gambit: 3.d5 Qb6",
+      "badge": "Sharp",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Critical sharp line where Black attacks b2. Learn the key 5.Bd2 resource creating huge initiative.",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Starting position",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Black develops",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg5",
+          "comment": "Trompowsky Attack",
+          "tag": "key"
+        },
+        {
+          "san": "c5",
+          "comment": "Immediately attacking the center",
+          "tag": "plan"
+        },
+        {
+          "san": "d5",
+          "comment": "Most principled - advancing in the center",
+          "tag": "core"
+        },
+        {
+          "san": "Qb6",
+          "comment": "Attacking b2, typical counterplay",
+          "tag": "concept"
+        },
+        {
+          "san": "Nc3",
+          "comment": "Developing and preparing the trap",
+          "tag": "key"
+        },
+        {
+          "san": "Qxb2",
+          "comment": "Black accepts the gambit",
+          "tag": "theory"
+        },
+        {
+          "san": "Bd2",
+          "comment": "Key resource! Threatens Rb1 followed by Nb5-c7 fork",
+          "tag": "trap"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "White gets huge initiative and compensation for the b-pawn with Rb1 and Nb5 threats"
+      ]
+    },
+    {
+      "title": "2...c5 3.Bxf6 gxf6 Structure",
+      "badge": "Dynamic",
+      "tier": 2,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Alternative to 3.d5. Black accepts doubled pawns to build strong center and activate pieces.",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Starting position",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Black develops",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg5",
+          "comment": "Trompowsky Attack",
+          "tag": "key"
+        },
+        {
+          "san": "c5",
+          "comment": "Challenging the center",
+          "tag": "plan"
+        },
+        {
+          "san": "Bxf6",
+          "comment": "Alternative to d5 - accepting doubled pawns battle",
+          "tag": "plan"
+        },
+        {
+          "san": "gxf6",
+          "comment": "Recapturing toward the center, opening g-file",
+          "tag": "theory"
+        },
+        {
+          "san": "d5",
+          "comment": "Establishing space advantage",
+          "tag": "concept"
+        },
+        {
+          "san": "Qb6",
+          "comment": "Typical b2 attack - weak dark squares after Bg5 trade",
+          "tag": "key"
+        },
+        {
+          "san": "Qc1",
+          "comment": "Defending b2 while maintaining flexibility",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Black has doubled f-pawns but strong center and open g-file for counterplay"
+      ]
+    },
+    {
+      "title": "2...g6 Fianchetto: 3.Bxf6 exf6",
+      "badge": "Positional",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Black ignores the threat, fianchettoing the bishop. Accept the challenge and double the pawns.",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Starting position",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Black develops",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg5",
+          "comment": "Trompowsky Attack",
+          "tag": "key"
+        },
+        {
+          "san": "g6",
+          "comment": "Ignoring the threat, preparing fianchetto",
+          "tag": "plan"
+        },
+        {
+          "san": "Bxf6",
+          "comment": "Accepting the challenge - doubling pawns",
+          "tag": "core"
+        },
+        {
+          "san": "exf6",
+          "comment": "Recapturing",
+          "tag": "theory"
+        },
+        {
+          "san": "e4",
+          "comment": "Seizing the center with the knight removed from f6",
+          "tag": "key"
+        },
+        {
+          "san": "Bg7",
+          "comment": "Completing the fianchetto",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc3",
+          "comment": "Developing, preparing central expansion or queenside attack",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "White plans either Bg2 with queenside attack or immediate c4 expansion"
+      ]
+    },
+    {
+      "title": "Anti-Confusion: 2...Ne4 3.Nf3 Blunder",
+      "badge": "Warning",
+      "tier": 3,
+      "lineStrength": "trap-only",
+      "trainingPurpose": "Avoid the amateur mistake 3.Nf3. Black wins material with 3...Nxg5 4.Nxg5 e5!",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Starting position",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Black develops",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg5",
+          "comment": "Trompowsky Attack",
+          "tag": "key"
+        },
+        {
+          "san": "Ne4",
+          "comment": "Black attacks the bishop",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "MISTAKE - rarely seen except among amateurs",
+          "tag": "trap"
+        },
+        {
+          "san": "Nxg5",
+          "comment": "Black takes the bishop",
+          "tag": "trap"
+        },
+        {
+          "san": "Nxg5",
+          "comment": "Forced recapture",
+          "tag": "trap"
+        },
+        {
+          "san": "e5",
+          "comment": "Discovered attack! Black regains lost time and liquidates the center",
+          "tag": "trap"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "White has no compensation for the bishop pair. Always play 3.Bf4, 3.Bh4, or 3.h4 instead"
+      ]
+    },
+    {
+      "title": "2...c6 Trap Line: 3.e3 Blunder",
+      "badge": "Warning",
+      "tier": 3,
+      "lineStrength": "trap-only",
+      "trainingPurpose": "Avoid the shortest master loss. After 2...c6, never play 3.e3 due to 3...Qa5+ winning the bishop.",
+      "moves": [
+        {
+          "san": "d4",
+          "comment": "Starting position",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Black develops",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg5",
+          "comment": "Trompowsky Attack",
+          "tag": "key"
+        },
+        {
+          "san": "c6",
+          "comment": "Offbeat line threatening ...Qa5+",
+          "tag": "concept"
+        },
+        {
+          "san": "e3",
+          "comment": "BLUNDER - shortest ever loss by a master",
+          "tag": "trap"
+        },
+        {
+          "san": "Qa5+",
+          "comment": "Check wins the bishop on g5",
+          "tag": "trap"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Always play 3.Bxf6 or 3.Nf3 against 2...c6. Never block with c3 or e3 without securing the bishop"
+      ]
+    }
+  ]
+}

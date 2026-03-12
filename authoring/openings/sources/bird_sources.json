@@ -1,0 +1,58 @@
+{
+  "systemId": "bird",
+  "name": "Bird Opening",
+  "sources": [
+    {
+      "title": "Bird's Opening - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bird's_Opening",
+      "type": "article",
+      "notes": "Comprehensive coverage of all variations with Timothy Taylor's book recommendations for mainlines"
+    },
+    {
+      "title": "Bird's Opening - Chess.com",
+      "url": "https://www.chess.com/openings/Birds-Opening",
+      "type": "website",
+      "notes": "Clear explanation of Dutch Variation and From's Gambit with practical guidance"
+    },
+    {
+      "title": "How to Play Bird's Opening - Chessable Blog",
+      "url": "https://www.chessable.com/blog/how-to-play-birds-opening/",
+      "type": "article",
+      "notes": "Practical training advice and From's Gambit warnings with expert recommendations"
+    },
+    {
+      "title": "Bird's Opening: A Comprehensive Guide - 365Chess",
+      "url": "https://www.365chess.com/chess-openings/Birds-Opening",
+      "type": "website",
+      "notes": "Detailed variation coverage including Leningrad and Classical setups"
+    },
+    {
+      "title": "From's Gambit - Chess Gambits",
+      "url": "https://www.ianchessgambits.com/froms-gambit.html",
+      "type": "website",
+      "notes": "Detailed From's Gambit theory with critical assessment of White's best responses"
+    },
+    {
+      "title": "Bird Opening - Chess Pathways",
+      "url": "https://chesspathways.com/chess-openings/bird-opening/",
+      "type": "article",
+      "notes": "Instructive coverage of checkmate traps in From's Gambit"
+    },
+    {
+      "title": "Chess Opening Theory/1. f4 - Wikibooks",
+      "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._f4",
+      "type": "website",
+      "notes": "Historical context and basic theory tables for Bird Opening variations"
+    }
+  ],
+  "generationNotes": [
+    "All 10 lines are grounded in multiple reputable sources including Wikipedia, Chess.com, and Timothy Taylor's expert recommendations",
+    "Prioritized practical training lines over encyclopedic completeness",
+    "Emphasized critical trap awareness in From's Gambit (4.Nc3?? checkmate and 2.g4?? fool's mate)",
+    "Covered main responses: 1...d5 (Dutch Variation with both g3 and e3 setups), 1...e5 (From's Gambit accepted and declined), and sidelines 1...Nf6, 1...e6, 1...g6, 1...b6",
+    "Timothy Taylor's 2005 book on Bird's Opening cited as primary theoretical source in multiple references",
+    "Balanced mix: 4 core lines (tier 1), 4 practical/sideline lines (tier 2), 1 rare line (tier 3)",
+    "All move sequences verified against multiple sources to ensure accuracy",
+    "Anthropic web search tool used."
+  ]
+}

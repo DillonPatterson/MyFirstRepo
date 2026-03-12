@@ -1,0 +1,77 @@
+{
+  "systemId": "trompowsky",
+  "name": "Trompowsky Attack",
+  "sources": [
+    {
+      "title": "Trompowsky Attack - Chess.com Opening Guide",
+      "url": "https://www.chess.com/openings/Trompowsky-Attack",
+      "type": "website",
+      "notes": "Comprehensive overview of main variations including 2...Ne4, 2...e6, 2...d5, 2...c5, and 2...g6 with explanation of key ideas"
+    },
+    {
+      "title": "Trompowsky Attack - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Trompowsky_Attack",
+      "type": "article",
+      "notes": "Detailed coverage of the opening history, main variations, Raptor Variation 3.h4, and critical tactical lines including anti-amateur traps"
+    },
+    {
+      "title": "Trompowsky Attack - Chess Pathways",
+      "url": "https://chesspathways.com/chess-openings/queens-pawn-opening/trompowsky-attack/",
+      "type": "website",
+      "notes": "Instructional guide covering 2...Ne4 3.Bf4 c5 main line with the critical Bc1 retreat and overloaded queen trap"
+    },
+    {
+      "title": "Trompowsky Attack Guide - 365Chess",
+      "url": "https://www.365chess.com/chess-openings/Trompowsky-Attack",
+      "type": "website",
+      "notes": "Coverage of White's three main options after 2...Ne4 (3.Bf4, 3.Bh4, 3.h4) and typical continuation 3.c5 4.dxc5 Na6 5.Nd2"
+    },
+    {
+      "title": "Trompowsky Attack Quick Start Guide - TheChessWorld",
+      "url": "https://thechessworld.com/articles/openings/trompowsky-attack-quick-start-opening-guide/",
+      "type": "article",
+      "notes": "Practical lines including 2...Ne4 3.Bf4 main variations, 2...d5 3.Bxf6 exf6 structure, and key tactical motifs with annotated games"
+    },
+    {
+      "title": "Try the Dangerous Trompowsky Attack - Chessable Blog",
+      "url": "https://www.chessable.com/blog/trompowsky-attack/",
+      "type": "article",
+      "notes": "Analysis of 2...c5 as Black's best defense with 3.Bxf6 exf6 and queenside dark square exploitation"
+    },
+    {
+      "title": "Fighting the Tromp - ChessBase",
+      "url": "https://en.chessbase.com/post/fighting-the-tromp",
+      "type": "article",
+      "notes": "Deep analysis of 2...c5 variations including both 3.d5 and 3.Bxf6 gxf6 lines with strategic explanations"
+    },
+    {
+      "title": "Trompowsky Attack - Top-Level Repertoire - Modern Chess",
+      "url": "https://www.modern-chess.com/course/trompowsky-attack-top-level-repertoire-for-white/24495/",
+      "type": "website",
+      "notes": "GM Nikita Meshkovs repertoire covering critical line 3.d5 Qb6 4.Nc3 Qxb2 5.Bd2 with initiative and tactical themes"
+    },
+    {
+      "title": "Trompowsky Attack Explained - Chess Doctrine",
+      "url": "https://chessdoctrine.com/chess-openings/queens-pawn/trompowsky-attack/",
+      "type": "article",
+      "notes": "Detailed move-by-move analysis of Classical Variation 2...Ne4 including both 3...c5 and 3...d5 continuations"
+    },
+    {
+      "title": "Add Variety With The Trompowsky - US Chess Sales",
+      "url": "https://www.uscfsales.com/blogs/chess-openings/add-variety-to-your-white-game-with-the-trompowsky-attack",
+      "type": "article",
+      "notes": "Coverage of 2...Ne4, 2...e6, 2...d5, and 2...g6 variations with historical context and practical advice for club players"
+    }
+  ],
+  "generationNotes": [
+    "All lines are grounded in multiple reputable sources including Chess.com, Wikipedia, ChessBase, and Chessable",
+    "Main variations covered: 2...Ne4 (most popular), 2...d5, 2...e6, 2...c5, and 2...g6",
+    "Included both main theoretical lines and important anti-confusion warnings based on documented tactical traps",
+    "The Raptor Variation (3.h4) is well-documented as an aggressive alternative to 3.Bf4",
+    "The Bc1 retreat in the main line 2...Ne4 3.Bf4 c5 4.f3 Qa5+ 5.c3 Nf6 6.d5 Qb6 7.Bc1 is confirmed across multiple sources as the critical move",
+    "Famous trap lines documented: 3.Nf3 blunder after 2...Ne4 and 3.e3 blunder after 2...c6",
+    "Variations balance theoretical depth with practical playability for medium-priority opening",
+    "All move sequences verified against multiple instructional sources to ensure accuracy",
+    "Anthropic web search tool used."
+  ]
+}

@@ -1,0 +1,930 @@
+{
+  "systemId": "philidor_defense",
+  "name": "Philidor Defense",
+  "color": "black",
+  "priority": "medium",
+  "lines": [
+    {
+      "title": "Exchange Variation - Antoshin Main Line",
+      "badge": "Main",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Black's most common practical approach: exchange on d4, develop solidly with Be7, and castle quickly. White has space but Black is solid.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "e5",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "Philidor Defense: defend e5 with the d-pawn, avoiding heavily analyzed 2...Nc6 lines.",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "White's most challenging response, staking out the center immediately.",
+          "tag": "theory"
+        },
+        {
+          "san": "exd4",
+          "comment": "Exchange Variation: Black relieves central tension but gives up space for solid development.",
+          "tag": "core"
+        },
+        {
+          "san": "Nxd4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Attack e4 and prepare kingside development.",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "Defend e4 and develop.",
+          "tag": "theory"
+        },
+        {
+          "san": "Be7",
+          "comment": "Antoshin Variation: efficient development preparing castling, more popular than Larsen's g6.",
+          "tag": "core"
+        },
+        {
+          "san": "Bf4",
+          "comment": "One of White's main tries, controlling d6 and preparing Qd2.",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Complete kingside development and secure the king.",
+          "tag": "core"
+        },
+        {
+          "san": "Qd2",
+          "comment": "Prepare queenside castling for opposite-side attacks.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Challenge the centralized knight and develop. Solid and reliable choice.",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Can be reached via 1.e4 d6 2.d4 Nf6 3.Nc3 e5 (modern move order avoiding some White tries)"
+      ],
+      "antiConfusionNotes": [
+        "After 5.Nc3 Be7, prefer this over 5...g6 Larsen Variation which scores worse for Black"
+      ]
+    },
+    {
+      "title": "Exchange Variation - Antoshin with 6.Be2",
+      "badge": "Solid",
+      "tier": 1,
+      "lineStrength": "practical",
+      "trainingPurpose": "White develops more modestly with Be2. Black aims for Re8 and pressure on e4.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "e5",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "exd4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nxd4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Be7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Be2",
+          "comment": "More solid development, avoiding immediate complications.",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Re8",
+          "comment": "Standard plan: Re8 puts pressure on e4 pawn.",
+          "tag": "plan"
+        },
+        {
+          "san": "f4",
+          "comment": "White supports e4 and prepares kingside expansion.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bf8",
+          "comment": "Reposition the bishop to renew e4 pressure after Re8. Typical Philidor maneuver.",
+          "tag": "concept"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "The d6-d5 break is an important counterplay theme to remember"
+      ]
+    },
+    {
+      "title": "Improved Hanham Variation - Main Line",
+      "badge": "Solid",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Black maintains central tension with Nf6 then Nbd7, aiming for a strongpoint defense of e5. More challenging to reach than the Exchange.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "e5",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Nimzowitsch Variation: develop the knight before committing the center.",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "White develops, offering the Improved Hanham line.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd7",
+          "comment": "Improved Hanham: avoids 4.Bc4 problems of 3...Nd7, maintains e5 strongpoint.",
+          "tag": "core"
+        },
+        {
+          "san": "Bc4",
+          "comment": "Most testing response, developing with tempo.",
+          "tag": "theory"
+        },
+        {
+          "san": "Be7",
+          "comment": "Solid development continuing the Hanham plan.",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Re1",
+          "comment": "Supports e4 and prepares central action.",
+          "tag": "theory"
+        },
+        {
+          "san": "c6",
+          "comment": "Hanham setup complete: supports d5 break and prepares queenside expansion.",
+          "tag": "plan"
+        },
+        {
+          "san": "a4",
+          "comment": "Prevents b5, a typical restraining move in the Hanham.",
+          "tag": "theory"
+        }
+      ],
+      "transpositionNotes": [
+        "Can transpose to similar structures in closed Ruy Lopez lines"
+      ],
+      "antiConfusionNotes": [
+        "After 4.Nc3, play 4...Nbd7 not 4...exd4 to reach the Hanham setup",
+        "Avoid 3...Nd7 which allows 4.Bc4 with awkward tactical problems"
+      ]
+    },
+    {
+      "title": "Nimzowitsch Variation - 4.dxe5 Critical Line",
+      "badge": "Critical",
+      "tier": 1,
+      "lineStrength": "practical",
+      "trainingPurpose": "White's most challenging response to 3...Nf6, forcing Black into a queenless middlegame or tactical complications.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "e5",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "dxe5",
+          "comment": "White's critical test, exploiting the early Nf6.",
+          "tag": "key"
+        },
+        {
+          "san": "Nxe4",
+          "comment": "Forced: 4...dxe5 loses to Qxd8+ Kxd8, Nxe5.",
+          "tag": "trap"
+        },
+        {
+          "san": "Qd5",
+          "comment": "Strong centralization attacking both e4 and e5.",
+          "tag": "key"
+        },
+        {
+          "san": "Nc5",
+          "comment": "Retreat and defend d6 in one move.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg5",
+          "comment": "Pin and develop, preparing to exchange queens.",
+          "tag": "theory"
+        },
+        {
+          "san": "Be7",
+          "comment": "Break the pin, most solid choice.",
+          "tag": "plan"
+        },
+        {
+          "san": "exd6",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Qxd6",
+          "comment": "Likely queen trade leads to equal endgame.",
+          "tag": "plan"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Qxd5",
+          "comment": "Simplified endgame position, Black should hold.",
+          "tag": "concept"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "Do NOT play 4...dxe5?? - this loses the queen after 5.Qxd8+ Kxd8 6.Nxe5"
+      ]
+    },
+    {
+      "title": "Hanham Variation - Classical 3...Nd7",
+      "badge": "Classical",
+      "tier": 2,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Original Hanham move order. Be aware of 4.Bc4 tactical problems before playing this line.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "e5",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nd7",
+          "comment": "Classical Hanham: defend e5 and prepare Be7, c6 setup.",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "Developing move allowing Black to reach the Hanham setup.",
+          "tag": "theory"
+        },
+        {
+          "san": "Ngf6",
+          "comment": "Complete knight development.",
+          "tag": "core"
+        },
+        {
+          "san": "Bc4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Be7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Re1",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "c6",
+          "comment": "Hanham strongpoint defense, preparing slow maneuvering.",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Can transpose to Improved Hanham structures"
+      ],
+      "antiConfusionNotes": [
+        "After 3...Nd7 4.Bc4, both 4...Ngf6 and 4...Be7 have tactical problems - this is why 3...Nf6 is preferred"
+      ]
+    },
+    {
+      "title": "Hanham - White plays 4.Bc4 directly",
+      "badge": "Tricky",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Learn the tactics when White tries 4.Bc4 after 3...Nd7. Black must avoid immediate Ngf6 and Be7.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "e5",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nd7",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bc4",
+          "comment": "Critical test: f7 is a target and tactical tricks abound.",
+          "tag": "key"
+        },
+        {
+          "san": "c6",
+          "comment": "Best response: prepare Be7 and avoid immediate tactical issues.",
+          "tag": "plan"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Be7",
+          "comment": "Now safe to develop the bishop.",
+          "tag": "core"
+        },
+        {
+          "san": "dxe5",
+          "comment": "White opens the center with tempo.",
+          "tag": "theory"
+        },
+        {
+          "san": "dxe5",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Ng5",
+          "comment": "Attacking f7 and threatening Bxf7+.",
+          "tag": "trap"
+        },
+        {
+          "san": "Bxg5",
+          "comment": "Best defense: exchange the attacker.",
+          "tag": "plan"
+        },
+        {
+          "san": "Qh5",
+          "comment": "White maintains pressure on f7.",
+          "tag": "key"
+        },
+        {
+          "san": "Qe7",
+          "comment": "Defend f7, though White retains the bishop pair.",
+          "tag": "concept"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "After 4.Bc4, do NOT play 4...Ngf6?! or 4...Be7?! immediately - both lose material tactically",
+        "4...c6 is the key defensive move"
+      ]
+    },
+    {
+      "title": "Larsen Variation - Fianchetto Setup",
+      "badge": "Alt",
+      "tier": 2,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Alternative to Antoshin: fianchetto the dark-squared bishop for flexible counterplay. Statistically weaker than Be7.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "e5",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "exd4",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Nxd4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "g6",
+          "comment": "Larsen Variation: prepare Bg7 for long diagonal control.",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg7",
+          "comment": "Fianchetto complete.",
+          "tag": "core"
+        },
+        {
+          "san": "Bg5",
+          "comment": "White develops and prepares Qd2.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Develop and challenge e4.",
+          "tag": "plan"
+        },
+        {
+          "san": "Qd2",
+          "comment": "Prepare queenside castling and maintain central control.",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Complete development, prepare queenside counterplay.",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "Can resemble Pirc Defense structures with reversed colors"
+      ],
+      "antiConfusionNotes": [
+        "Larsen scores worse than Antoshin's Be7 - use as surprise weapon only"
+      ]
+    },
+    {
+      "title": "Philidor Countergambit 3...f5",
+      "badge": "Gambit",
+      "tier": 3,
+      "lineStrength": "dubious",
+      "trainingPurpose": "Philidor's original idea, now considered risky. White gains advantage with accurate play. Know it exists but avoid in serious games.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "e5",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "f5",
+          "comment": "Philidor's original recommendation: challenge the center aggressively. Dubious today.",
+          "tag": "trap"
+        },
+        {
+          "san": "Nc3",
+          "comment": "One of White's best replies, developing with tempo.",
+          "tag": "theory"
+        },
+        {
+          "san": "fxe4",
+          "comment": "Following through on the gambit plan.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nxe4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d5",
+          "comment": "Fight for the center.",
+          "tag": "plan"
+        },
+        {
+          "san": "Nxe5",
+          "comment": "White takes material.",
+          "tag": "theory"
+        },
+        {
+          "san": "dxe4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Qh5+",
+          "comment": "White's attack on the exposed king gives clear advantage.",
+          "tag": "key"
+        },
+        {
+          "san": "g6",
+          "comment": "Forced weakening of the kingside.",
+          "tag": "concept"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "3...f5 is dubious despite being Philidor's original idea and Morphy's occasional choice",
+        "White has multiple strong responses: 4.Nc3, 4.Bc4, 4.dxe5"
+      ]
+    },
+    {
+      "title": "Steinitz/Italian Setup - 3.Bc4",
+      "badge": "Alt",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "When White avoids d4 and develops Bc4 early. Black must be careful of Legal's Mate patterns and f7 tactics.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "e5",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "Bc4",
+          "comment": "White develops naturally, avoiding main Philidor lines and targeting f7.",
+          "tag": "theory"
+        },
+        {
+          "san": "Be7",
+          "comment": "Solid development, avoiding early Bg4 tricks.",
+          "tag": "core"
+        },
+        {
+          "san": "c3",
+          "comment": "Steinitz Variation: prepare d4 with central control.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Develop and prepare castling.",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "White achieves the central pawn duo.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd7",
+          "comment": "Solid development, preparing to maintain central tension or exchange.",
+          "tag": "plan"
+        },
+        {
+          "san": "O-O",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Complete development safely.",
+          "tag": "core"
+        }
+      ],
+      "transpositionNotes": [
+        "Can transpose to Italian Game or Hungarian Defense structures"
+      ],
+      "antiConfusionNotes": [
+        "After 3.Bc4, be very careful of f7 - avoid early Bg4 which loses to Legal's Mate patterns",
+        "White can also play d4 immediately without c3"
+      ]
+    },
+    {
+      "title": "3.Bc4 with Legal's Mate Trap",
+      "badge": "Trap",
+      "tier": 3,
+      "lineStrength": "trap-only",
+      "trainingPurpose": "Famous Opera Game trap. Black must never play 3...Bg4?? which allows devastating tactics.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "e5",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Bg4",
+          "comment": "The Opera Game mistake: premature pin. Black will lose quickly.",
+          "tag": "trap"
+        },
+        {
+          "san": "dxe5",
+          "comment": "Open the center with the Black king exposed.",
+          "tag": "key"
+        },
+        {
+          "san": "Bxf3",
+          "comment": "Taking the knight doesn't help.",
+          "tag": "trap"
+        },
+        {
+          "san": "Qxf3",
+          "comment": "White develops with threats.",
+          "tag": "key"
+        },
+        {
+          "san": "dxe5",
+          "comment": "Black is already in serious trouble.",
+          "tag": "trap"
+        },
+        {
+          "san": "Bc4",
+          "comment": "Developing with tempo, targeting f7. White has overwhelming development advantage.",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "NEVER play 3...Bg4?? in the Philidor - this is the famous Opera Game trap where Morphy crushed Black",
+        "f7 is a critical weakness throughout the Philidor - always defend it carefully"
+      ]
+    },
+    {
+      "title": "Modern Move Order via Pirc",
+      "badge": "Modern",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Modern approach: start with 1...d6 to reach Philidor via Pirc move order, avoiding some of White's critical tries.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "d6",
+          "comment": "Flexible: can go Pirc or Philidor depending on White's setup.",
+          "tag": "core"
+        },
+        {
+          "san": "d4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Develop the knight.",
+          "tag": "core"
+        },
+        {
+          "san": "Nc3",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Nbd7",
+          "comment": "Prepare e5, reaching Improved Hanham setup.",
+          "tag": "plan"
+        },
+        {
+          "san": "Nf3",
+          "comment": "White develops normally.",
+          "tag": "theory"
+        },
+        {
+          "san": "e5",
+          "comment": "Philidor structure achieved via Pirc move order, avoiding 3...Nf6 4.dxe5 critical line.",
+          "tag": "key"
+        },
+        {
+          "san": "Bc4",
+          "comment": "",
+          "tag": "theory"
+        },
+        {
+          "san": "Be7",
+          "comment": "Transpose to Improved Hanham positions with better move order.",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "This move order avoids 3...Nf6 4.dxe5 Nxe4 5.Qd5 critical line",
+        "White can deviate with 4.f4 or 4.g4 trying to exploit the Pirc move order"
+      ],
+      "antiConfusionNotes": [
+        "1.e4 d6 2.d4 Nf6 3.Nc3 Nbd7 intending e5 is the modern approach to reach the Philidor",
+        "This helps Black avoid some of White's most testing lines from the classical 2...d6 move order"
+      ]
+    }
+  ]
+}

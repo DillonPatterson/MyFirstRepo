@@ -1,0 +1,677 @@
+{
+  "systemId": "kings_gambit",
+  "name": "King's Gambit",
+  "color": "white",
+  "priority": "medium",
+  "lines": [
+    {
+      "title": "King's Gambit Accepted: Main Line with 3.Nf3",
+      "badge": "Main",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "The most popular continuation after Black accepts the gambit. White develops the knight to prevent Qh4+ while preparing rapid development and kingside attack.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "Control the center and open lines for pieces.",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "Black mirrors with central control.",
+          "tag": "theory"
+        },
+        {
+          "san": "f4",
+          "comment": "The King's Gambit - sacrifice a pawn to divert Black's e5-pawn and open the f-file.",
+          "tag": "key"
+        },
+        {
+          "san": "exf4",
+          "comment": "Black accepts the gambit, winning material but allowing White central control.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Most popular move. Develops the knight and prevents Qh4+.",
+          "tag": "core"
+        },
+        {
+          "san": "d6",
+          "comment": "Modern approach: Black returns the pawn for rapid development (Fischer Defense setup).",
+          "tag": "theory"
+        },
+        {
+          "san": "Bc4",
+          "comment": "Target f7, White's main weakness. Prepares castling and attack on the weak square.",
+          "tag": "plan"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Natural development.",
+          "tag": "theory"
+        },
+        {
+          "san": "d4",
+          "comment": "Build a strong center now that Black's e-pawn is gone. Ideal pawn structure for White.",
+          "tag": "concept"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "After 3.Nf3, do not immediately play d4 - develop Bc4 first to maximize pressure on f7.",
+        "The Fischer Defense (3...d6) is Black's most solid response; be prepared for a more positional battle."
+      ]
+    },
+    {
+      "title": "King's Gambit Accepted: Classical Variation",
+      "badge": "Classical",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Black's most ambitious try to hold the f4 pawn with g5. White must know h4 to undermine Black's pawn chain.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "Opening the position.",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "Symmetrical center.",
+          "tag": "theory"
+        },
+        {
+          "san": "f4",
+          "comment": "The gambit.",
+          "tag": "key"
+        },
+        {
+          "san": "exf4",
+          "comment": "Accepting the challenge.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Preventing Qh4+.",
+          "tag": "core"
+        },
+        {
+          "san": "g5",
+          "comment": "Most popular response - Black defends the f4 pawn and threatens g4.",
+          "tag": "theory"
+        },
+        {
+          "san": "h4",
+          "comment": "Immediately attacking Black's pawn chain at its base. This is the main line.",
+          "tag": "key"
+        },
+        {
+          "san": "g4",
+          "comment": "Practically forced. Black pushes forward.",
+          "tag": "theory"
+        },
+        {
+          "san": "Ne5",
+          "comment": "The Kieseritzky Gambit - considered the main line. Knight goes to strong central square.",
+          "tag": "core"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "4.h4 is critical - don't allow Black to consolidate with ...Bg7 and ...h6.",
+        "After 5.Ne5, White has sacrificed time to gain central control and attacking chances."
+      ]
+    },
+    {
+      "title": "King's Gambit Accepted: Kieseritzky Gambit - Berlin Defense",
+      "badge": "Sharp",
+      "tier": 1,
+      "lineStrength": "core",
+      "trainingPurpose": "Main theoretical line of the Kieseritzky. Black develops the knight to f6, leading to complex tactical positions.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "Standard opening.",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "Meeting in the center.",
+          "tag": "theory"
+        },
+        {
+          "san": "f4",
+          "comment": "Gambit offer.",
+          "tag": "key"
+        },
+        {
+          "san": "exf4",
+          "comment": "Material grab.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Development and control.",
+          "tag": "core"
+        },
+        {
+          "san": "g5",
+          "comment": "Holding the pawn.",
+          "tag": "theory"
+        },
+        {
+          "san": "h4",
+          "comment": "Undermining the chain.",
+          "tag": "key"
+        },
+        {
+          "san": "g4",
+          "comment": "Pushing forward.",
+          "tag": "theory"
+        },
+        {
+          "san": "Ne5",
+          "comment": "Centralizing the knight.",
+          "tag": "core"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Berlin Defense - the main response, developing and counterattacking.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bc4",
+          "comment": "Targeting f7 immediately. Sharp and aggressive.",
+          "tag": "plan"
+        },
+        {
+          "san": "d5",
+          "comment": "Black strikes back in the center.",
+          "tag": "theory"
+        },
+        {
+          "san": "exd5",
+          "comment": "Opening lines and maintaining tension.",
+          "tag": "concept"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "This is considered the main theoretical line after 3...g5.",
+        "The position remains sharp and tactical - both sides must play accurately."
+      ]
+    },
+    {
+      "title": "King's Gambit Accepted: Modern Defense (d5 early)",
+      "badge": "Modern",
+      "tier": 1,
+      "lineStrength": "practical",
+      "trainingPurpose": "Black returns the pawn immediately for rapid development. White gets central majority and active pieces.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "Opening move.",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "Standard response.",
+          "tag": "theory"
+        },
+        {
+          "san": "f4",
+          "comment": "The gambit.",
+          "tag": "key"
+        },
+        {
+          "san": "exf4",
+          "comment": "Accepting.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Development.",
+          "tag": "core"
+        },
+        {
+          "san": "d5",
+          "comment": "The modern way - Black returns the pawn for active piece play.",
+          "tag": "theory"
+        },
+        {
+          "san": "exd5",
+          "comment": "Accepting the return to maintain central majority.",
+          "tag": "concept"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Developing and attacking d5.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bc4",
+          "comment": "Active bishop placement targeting f7.",
+          "tag": "plan"
+        },
+        {
+          "san": "Nxd5",
+          "comment": "Regaining the pawn.",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "Castling quickly to bring the rook into the attack.",
+          "tag": "key"
+        },
+        {
+          "san": "Be7",
+          "comment": "Solid development.",
+          "tag": "theory"
+        },
+        {
+          "san": "d4",
+          "comment": "Strong center and space advantage - roughly equal position.",
+          "tag": "concept"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "This practical approach leads to more balanced positions than holding the gambit pawn.",
+        "White maintains space advantage but Black has easy development."
+      ]
+    },
+    {
+      "title": "Bishop's Gambit: 3.Bc4",
+      "badge": "Alternative",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Alternative to 3.Nf3. White develops the bishop first and is willing to lose castling rights for rapid development after Qh4+.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "Center control.",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "Symmetrical.",
+          "tag": "theory"
+        },
+        {
+          "san": "f4",
+          "comment": "The gambit offer.",
+          "tag": "key"
+        },
+        {
+          "san": "exf4",
+          "comment": "Black accepts.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bc4",
+          "comment": "Bishop's Gambit - develop bishop before knight, aiming at f7.",
+          "tag": "core"
+        },
+        {
+          "san": "Qh4+",
+          "comment": "Most testing - checking the king.",
+          "tag": "theory"
+        },
+        {
+          "san": "Kf1",
+          "comment": "Accepting the loss of castling rights. White will gain tempo with Nf3.",
+          "tag": "plan"
+        },
+        {
+          "san": "d6",
+          "comment": "Cozio Variation - solid development.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Gaining tempo on the queen and developing.",
+          "tag": "concept"
+        },
+        {
+          "san": "Qh5",
+          "comment": "Queen retreats but stays active.",
+          "tag": "theory"
+        },
+        {
+          "san": "d4",
+          "comment": "Building a strong center to compensate for king safety issues.",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "The Bishop's Gambit was favored by Bobby Fischer as an alternative approach."
+      ],
+      "antiConfusionNotes": [
+        "White accepts Kf1 to gain development and central control - not as risky as it appears.",
+        "After Nf3, White gains tempo on the queen and rapid piece deployment compensates for king position."
+      ]
+    },
+    {
+      "title": "Muzio Gambit: Piece Sacrifice",
+      "badge": "Aggressive",
+      "tier": 3,
+      "lineStrength": "dubious",
+      "trainingPurpose": "Ultra-sharp line where White sacrifices a knight for massive development and attacking chances. For must-win scenarios or surprise value.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "Start.",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "Reply.",
+          "tag": "theory"
+        },
+        {
+          "san": "f4",
+          "comment": "Gambit.",
+          "tag": "key"
+        },
+        {
+          "san": "exf4",
+          "comment": "Accept.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Develop.",
+          "tag": "core"
+        },
+        {
+          "san": "g5",
+          "comment": "Hold pawn.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bc4",
+          "comment": "Alternative move order - developing bishop.",
+          "tag": "plan"
+        },
+        {
+          "san": "g4",
+          "comment": "Attacking the knight.",
+          "tag": "theory"
+        },
+        {
+          "san": "O-O",
+          "comment": "The Muzio Gambit! White castles, allowing knight capture for rapid development.",
+          "tag": "trap"
+        },
+        {
+          "san": "gxf3",
+          "comment": "Black wins the piece.",
+          "tag": "theory"
+        },
+        {
+          "san": "Qxf3",
+          "comment": "White has three pieces aiming at f7 and Black's pieces are undeveloped.",
+          "tag": "key"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "This is objectively unsound but extremely dangerous if Black is unprepared.",
+        "Only use in rapid/blitz or when needing a win at all costs - not recommended for serious games."
+      ]
+    },
+    {
+      "title": "Falkbeer Countergambit",
+      "badge": "Declined",
+      "tier": 1,
+      "lineStrength": "practical",
+      "trainingPurpose": "Most popular way to decline the King's Gambit. Black strikes back in the center with d5, exploiting White's weakened kingside.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "Standard start.",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "Central pawn.",
+          "tag": "theory"
+        },
+        {
+          "san": "f4",
+          "comment": "King's Gambit offer.",
+          "tag": "key"
+        },
+        {
+          "san": "d5",
+          "comment": "Falkbeer Countergambit - Black declines and counterattacks the center.",
+          "tag": "theory"
+        },
+        {
+          "san": "exd5",
+          "comment": "Accepting the countergambit to open lines.",
+          "tag": "concept"
+        },
+        {
+          "san": "e4",
+          "comment": "Black's pawn advances to obstruct White's development.",
+          "tag": "theory"
+        },
+        {
+          "san": "d3",
+          "comment": "Breaking the bind and opening the position.",
+          "tag": "key"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Development and attacking d5.",
+          "tag": "theory"
+        },
+        {
+          "san": "dxe4",
+          "comment": "Opening the center further.",
+          "tag": "concept"
+        },
+        {
+          "san": "Nxe4",
+          "comment": "Black gets active piece play as compensation.",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "This is the modern way to decline - more critical than 2...Bc5.",
+        "White must play d3 to break the bind created by Black's e4 pawn."
+      ]
+    },
+    {
+      "title": "Falkbeer: Modern Variation with 3...c6",
+      "badge": "Modern",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Alternative Falkbeer approach. Black aims for piece activity rather than holding pawns. White gets better structure.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "Opening.",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "Standard.",
+          "tag": "theory"
+        },
+        {
+          "san": "f4",
+          "comment": "Gambit.",
+          "tag": "key"
+        },
+        {
+          "san": "d5",
+          "comment": "Countergambit.",
+          "tag": "theory"
+        },
+        {
+          "san": "exd5",
+          "comment": "Accept.",
+          "tag": "concept"
+        },
+        {
+          "san": "c6",
+          "comment": "Nimzowitsch-Marshall - modern alternative focusing on activity over material.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nc3",
+          "comment": "Natural development.",
+          "tag": "plan"
+        },
+        {
+          "san": "exf4",
+          "comment": "Now Black takes.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Continue developing.",
+          "tag": "concept"
+        },
+        {
+          "san": "Bd6",
+          "comment": "Active bishop placement.",
+          "tag": "theory"
+        },
+        {
+          "san": "d4",
+          "comment": "Strong center. White has better pawn structure, Black has piece activity.",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "White typically gets the gambited pawn back with better structure.",
+        "Black relies on piece activity for compensation."
+      ]
+    },
+    {
+      "title": "King's Gambit Declined: Classical with 2...Bc5",
+      "badge": "Classical Declined",
+      "tier": 2,
+      "lineStrength": "practical",
+      "trainingPurpose": "Classical way to decline - Black develops the bishop to prevent White from castling and controls key diagonals.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "Center.",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "Reply.",
+          "tag": "theory"
+        },
+        {
+          "san": "f4",
+          "comment": "Gambit.",
+          "tag": "key"
+        },
+        {
+          "san": "Bc5",
+          "comment": "Classical Decline - bishop controls a7-g1 diagonal and prevents castling.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Developing and attacking e5. Cannot take on e5 due to Qh4+.",
+          "tag": "concept"
+        },
+        {
+          "san": "d6",
+          "comment": "Defending the e5 pawn solidly.",
+          "tag": "theory"
+        },
+        {
+          "san": "Bc4",
+          "comment": "Mirror bishop setup, targeting f7.",
+          "tag": "plan"
+        },
+        {
+          "san": "Nc6",
+          "comment": "Development.",
+          "tag": "theory"
+        },
+        {
+          "san": "d3",
+          "comment": "Slow build-up preparing c3 and later d4, or can use Nc3-a4 to trade bishops.",
+          "tag": "plan"
+        }
+      ],
+      "transpositionNotes": [
+        "This can transpose to Italian Game-like structures with f4 inserted."
+      ],
+      "antiConfusionNotes": [
+        "Cannot play 3.fxe5 due to Qh4+ winning material.",
+        "White often plays Nc3-a4 to trade the annoying c5-bishop."
+      ]
+    },
+    {
+      "title": "King's Gambit Declined: 2...Nf6 Sharp Line",
+      "badge": "Tactical",
+      "tier": 3,
+      "lineStrength": "sideline",
+      "trainingPurpose": "Unusual but tactical decline. Black develops the knight and after fxe5 Nxe4, positions become complex immediately.",
+      "moves": [
+        {
+          "san": "e4",
+          "comment": "Standard.",
+          "tag": "core"
+        },
+        {
+          "san": "e5",
+          "comment": "Reply.",
+          "tag": "theory"
+        },
+        {
+          "san": "f4",
+          "comment": "Gambit offer.",
+          "tag": "key"
+        },
+        {
+          "san": "Nf6",
+          "comment": "Unusual decline - Black counterattacks e4 immediately.",
+          "tag": "theory"
+        },
+        {
+          "san": "fxe5",
+          "comment": "Best - taking the pawn.",
+          "tag": "concept"
+        },
+        {
+          "san": "Nxe4",
+          "comment": "Counter-sacrifice.",
+          "tag": "theory"
+        },
+        {
+          "san": "Nf3",
+          "comment": "Development.",
+          "tag": "plan"
+        },
+        {
+          "san": "Ng5",
+          "comment": "Sharp tactics - knight goes to active square.",
+          "tag": "theory"
+        },
+        {
+          "san": "d4",
+          "comment": "Central control. Complex tactical position arises.",
+          "tag": "concept"
+        }
+      ],
+      "transpositionNotes": [],
+      "antiConfusionNotes": [
+        "This leads to highly tactical sharp play - both sides must be prepared.",
+        "Less common than Falkbeer or Classical, but viable."
+      ]
+    }
+  ]
+}
